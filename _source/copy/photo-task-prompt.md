@@ -110,12 +110,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 
 ### Enroll App (Priority 1)
 
-- [ ] **Sharper copy · Phone first**
-  - Caption on the site: “The same three steps, designed for phone first.”
-  - What to make: The three steps at phone width (Personal, Business, Communication). Send the three raw phone screens and I'll arrange them in a row; today's file is a 1604 px composite with baked-in phones.
-  - Now: `enroll-newemployer-05-phones-dark.png`, 1604 × 978 px, shown 1200 px wide
-  - Send as: `enroll-05-phone-personal.png, enroll-05-phone-business.png, enroll-05-phone-communication.png`
-  - Size: Raw phone screen, 780 × 1688 (390 × 844 at 2x). No device frame: the site adds it. Three files.
 - [ ] **Add · Eligibility results**
   - Caption on the site: “Results first, in plain language.”
   - What to make: The eligibility results screen at phone width, for Chris Smith: the result at the top in plain language (can shop for plans; qualifies for tax credits or other help), then one clear next-step button.
