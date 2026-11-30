@@ -110,36 +110,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 
 ### Enroll App (Priority 1)
 
-- [ ] **Sharper copy · New employer sign-up**
-  - Caption on the site: “Step one asks only for the account holder's details.”
-  - What to make: Step one, Personal Information, filled in with the sample person Chris Smith. Re-export from Figma as a raw screen so the site can frame it; today's file has the frame baked in and is only 1060 px wide.
-  - Now: `enroll-newemployer-01b-personal-dark.png`, 1060 × 774 px, shown 580 px wide
-  - Send as: `enroll-01-personal.png`
-  - Size: Raw desktop screen, about 2880 px wide (2x of 1440). No device, frame or background: the site adds the browser frame.
-- [ ] **Sharper copy · New employer sign-up**
-  - Caption on the site: “Legal name, FEIN, entity type and office locations get a step of their own.”
-  - What to make: Step two, Business Information, with legal name, FEIN, entity type and one office location filled in. Raw re-export.
-  - Now: `enroll-newemployer-02-business-dark.png`, 1060 × 774 px, shown 580 px wide
-  - Send as: `enroll-02-business.png`
-  - Size: Raw desktop screen, about 2880 px wide (2x of 1440). No device, frame or background: the site adds the browser frame.
-- [ ] **Sharper copy · New employer sign-up**
-  - Caption on the site: “Employers choose electronic, paper or both for official notices.”
-  - What to make: Step three, Communication, with one notice option selected. Raw re-export.
-  - Now: `enroll-newemployer-03-communication-dark.png`, 1060 × 774 px, shown 580 px wide
-  - Send as: `enroll-03-communication.png`
-  - Size: Raw desktop screen, about 2880 px wide (2x of 1440). No device, frame or background: the site adds the browser frame.
-- [ ] **Sharper copy · New employer sign-up**
-  - Caption on the site: “A clear finish: a confirmation email follows once the account is approved.”
-  - What to make: The Complete screen. Raw re-export.
-  - Now: `enroll-newemployer-04-complete-dark.png`, 1060 × 774 px, shown 580 px wide
-  - Send as: `enroll-04-complete.png`
-  - Size: Raw desktop screen, about 2880 px wide (2x of 1440). No device, frame or background: the site adds the browser frame.
-- [ ] **Sharper copy · New employer sign-up**
-  - Caption on the site: “One long form became three focused steps.”
-  - What to make: The 'After' beside the old form: the new step one on a laptop. Today's file is only 600 px wide. A crop of the new hero render works, or the raw Personal Information screen and I'll frame it.
-  - Now: `enroll-newemployer-desktop.png`, 600 × 400 px, shown 580 px wide
-  - Send as: `enroll-after.png`
-  - Size: At least 1600 px wide.
 - [ ] **Sharper copy · Phone first**
   - Caption on the site: “The same three steps, designed for phone first.”
   - What to make: The three steps at phone width (Personal, Business, Communication). Send the three raw phone screens and I'll arrange them in a row; today's file is a 1604 px composite with baked-in phones.
@@ -202,7 +172,7 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 - [ ] **Sharper copy · A result you can't misread**
   - Caption on the site: “Come in, or stay home. Nothing in between.”
   - What to make: The OK to Enter and STOP screens. Export each on its own from Figma (you'll need them for the Work tile and homepage anyway) and I'll place them side by side.
-  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 0 px wide
+  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 700 px wide
   - Send as: `workradar-ok.png, workradar-stop.png`
   - Size: Raw phone screen, 780 × 1688 (390 × 844 at 2x). No device frame: the site adds it. Two files.
 - [ ] **Add · A brand for an anxious moment**
