@@ -14,7 +14,7 @@ I'm Alex Rekas, a product designer rebuilding my portfolio site, alexrekas.com. 
    - **AI context photos plus compositing:** generate a scene with a blank screen, then place my real screenshot onto the screen in Photoshop or Figma.
    - **Upscaling and re-exports:** older images that are the right content but too small.
    - **Digging through archives:** things I may or may not still have.
-2. **Order by dependency.** For example, the WorkRadar OK to Enter and STOP screens are used on the case study page and the Work tile, so export them first. The same goes for the upscaled RegSearch screen, which the homepage photo, Work tile and hero all need.
+2. **Order by dependency.** For example, the WorkRadar OK to Enter and STOP screens are used on the case study page and the Work tile, so export them first. The same goes for the upscaled RegSearch screen, which the Work tile and hero both need.
 3. **Within that, order by priority:** Priority 1 is the four featured projects (Enroll App, WorkRadar, RegSearch and CDC), the four homepage cards and the Work page tiles. Priority 2 is Vitae 27, TakeCare, the CRE project, IdeaCrew Rebrand and CrossFit. Priority 3 is older work.
 4. **Each task is a checkbox** with: what to make (specific enough that I don't have to come back and ask), the source (which file, app or screen), the export size, the filename to send it as, and a rough time estimate.
 5. **End with a "send to Claude" checklist:** every filename, so I can tick them off as I hand files over. My site Claude will place them, frame them and check them.
@@ -40,13 +40,11 @@ Keep it in plain language. Don't add new image ideas or new slots; work only fro
 - No readable fake text in AI photos (papers, screens, signs).
 - Client-owned material (Marriott photos, IdeaCrew CI screenshots) needs permission before it goes on a public site.
 
-## AI photo prompts for the two remaining homepage cards
+## AI photo prompt for the last homepage card
 
-The Enroll App card (MacBook and iPhone renders) and the WorkRadar card (lobby photo) are done.
+The Enroll App, WorkRadar and RegSearch cards are done.
 
 Use these as the starting prompt; place the real screen afterward.
-
-**RegSearch:** Candid photo of a woman in her 50s with reading glasses at a tidy government-office desk in soft afternoon light, leaning slightly toward an open laptop, focused. Beside the laptop: a thick printed binder open to a dense page, and a yellow highlighter. Muted, natural colors, shallow depth of field, 35mm. The laptop screen faces the camera at about 30 degrees, plain solid white, fully visible. Wide 3:2, laptop in the right half, calm lower left. *Avoid:* text on screen, logos, flags, watermark, distorted hands.
 
 **CDC:** Overhead three-quarter photo of a clean wooden desk in soft daylight with an open laptop, a printed multi-page report with red pen marks, a few yellow sticky notes and a coffee cup. The laptop screen is plain solid white, fully visible, angled toward the camera. Calm, natural colors, shallow depth of field. Wide 3:2, laptop right of center, open space lower left. *Avoid:* readable text on screen or paper, logos, government seals, watermark, hands.
 
@@ -57,11 +55,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 
 ### Homepage featured work (Priority 1)
 
-- [ ] **Replace · Homepage card: RegSearch**
-  - What to make: Context photo: a woman in her 50s with reading glasses at a tidy office desk in soft afternoon light, leaning toward an open laptop, a thick printed binder and a yellow highlighter beside it. The laptop shows the new RegSearch reading pane with yellow search highlights. Make the scene with a blank white laptop screen, then place the RegSearch screen onto it. The screen source is only 1000 px wide: upscale it first (Upscayl is free) or rebuild it in Figma at 2x. Today's image is that 1000 px screenshot fitted into the wide card, so it's soft and letterboxed.
-  - Now: `regsearch-new3.png`, 1000 × 650 px, shown 588 px wide
-  - Send as: `regsearch-home.jpg`
-  - Size: Landscape 3:2, 2400 × 1600 JPG. Keep the bottom-left third calm: the project name, tagline and tags sit there on a dark shade.
 - [ ] **Replace · Homepage card: CDC Public Health Law**
   - What to make: Context photo of the evaluation itself, not the CDC's brand: a three-quarter overhead view of a wooden desk in daylight with an open laptop, a printed report with red pen marks, yellow sticky notes and a coffee cup. The laptop shows one of your annotated cdc.gov pages with red callout circles (cdc-1). No readable text on paper, no government seals. Today's image is a 400 px stock photo of a child with the CDC logo, stretched to fill the card, so it's blurry and shows the client's brand instead of your work.
   - Now: `thumbnail400x400.png`, 400 × 400 px, shown 588 px wide
