@@ -49,19 +49,6 @@ All four homepage cards are done (Enroll App renders, and photos for WorkRadar, 
 Status key: **Add** = empty slot; **Replace** = the current image is the wrong kind, make something new; **Sharper copy** = the right image, export it again bigger. Slots marked "Done", "Keep" or "Claude does it" (re-crops my site Claude will handle) are left out of both this list and the PDF.
 
 
-### Work page tiles (Priority 1)
-
-- [ ] **Add · Work tile: Vitae 27**
-  - What to make: Three iPhones fanned out, the middle one forward, each showing the same Enroll screen in a different state brand: DC, Maine and Massachusetts. One layout with three color identities is the whole point of Vitae 27. Take the three screens from the Vitae Storybook or app at phone width (780 × 1688 each).
-  - Now: empty placeholder
-  - Send as: `vitae-tile.png`
-  - Size: Square 1:1, 1600 × 1600. Device render on #1E2024 (the site's tile color) or a transparent PNG.
-- [ ] **Replace · Work tile: CrossFit Metropolis**
-  - What to make: An iPhone at an angle showing the new CrossFit Metropolis homepage hero (the athlete photo with 'Health. Happiness. Fitness.'), or a crop of one of your shoot photos with the phone in a hand. Today's tile is the 400 px gym logo on a grunge texture from the old site.
-  - Now: `CFM1.png`, 400 × 400 px, shown 373 px wide
-  - Send as: `crossfit-tile.png`
-  - Size: Square 1:1, 1600 × 1600. Device render on #1E2024 (the site's tile color) or a transparent PNG.
-
 ### Enroll App (Priority 1)
 
 - [ ] **Add · Eligibility results**
@@ -117,12 +104,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
   - Now: `workradar-00-hero-v2.png`, 2008 × 1189 px, shown 1200 px wide
   - Send as: `workradar-hero.png`
   - Size: 16:9, 2400 × 1350, on #1E2024 or transparent.
-- [ ] **Sharper copy · A result you can't misread**
-  - Caption on the site: “Come in, or stay home. Nothing in between.”
-  - What to make: The OK to Enter and STOP screens. Export each on its own from Figma (you'll need them for the Work tile and homepage anyway) and I'll place them side by side.
-  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 0 px wide
-  - Send as: `workradar-ok.png, workradar-stop.png`
-  - Size: Raw phone screen, 780 × 1688 (390 × 844 at 2x). No device frame: the site adds it. Two files.
 - [ ] **Add · A brand for an anxious moment**
   - Caption on the site: “The employee check-in, from the interactive prototype.”
   - What to make: A recording of the employee check-in prototype at phone size: Home, the two questions, the summary, then the OK to Enter result.
@@ -132,11 +113,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 
 ### Vitae 27 (Priority 2)
 
-- [ ] **Add · Hero image (top of the page)**
-  - What to make: The same Enroll screen in the DC, Maine and Massachusetts brands, side by side. Send the three raw screens and I'll lay them out, or a finished composite.
-  - Now: empty placeholder
-  - Send as: `vitae-hero-dc.png, vitae-hero-me.png, vitae-hero-ma.png`
-  - Size: Raw desktop screen, about 2880 px wide (2x of 1440). No device, frame or background: the site adds the browser frame. Three files.
 - [ ] **Add · One system, three brands**
   - Caption on the site: “One token set, three brands, light and dark.”
   - What to make: One component (a card or a form block with a button) in each brand, in light and dark mode: six crops of the same size. I'll assemble the 3 × 2 grid.
@@ -296,14 +272,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
   - Now: `ideacrew-in-use.png`, 1330 × 669 px, shown 1200 px wide
   - Send as: `ideacrew-in-use.png`
   - Size: At least 2400 px wide.
-
-### CrossFit Metropolis (Priority 2)
-
-- [ ] **Add · Photography that sells the feeling**
-  - What to make: Two or three photos from the professional shoot, showing the four themes: fitter New Yorkers, a program that works for me, community, health and happiness.
-  - Now: empty placeholder
-  - Send as: `crossfit-photo-1.jpg … crossfit-photo-3.jpg`
-  - Size: Landscape, at least 1600 px wide.
 
 ## Not for me (my site Claude handles these)
 

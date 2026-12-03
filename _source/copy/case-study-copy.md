@@ -86,9 +86,9 @@ Not everyone fits the main path. Guests can screen without an account, and anyon
 *Images:* Home (last screening and Begin) · Symptoms question · Review and attest · Guest check-in
 
 **A result you can't misread**
-A check-in is only useful if the answer is obvious from across a lobby. OK to Enter fills the screen in green with a checkmark and a QR code to show at the door. Stop fills it in red with an X, then turns to what to do next: CDC resources and a self-isolation date worked out for them.
+A check-in is only useful if the answer is obvious from across a lobby. Good to Go fills the screen in green with a checkmark and a QR code to show at the door. Do Not Enter fills it in red with an X, then turns to what to do next: CDC resources and a self-isolation date worked out for them.
 
-*Images:* OK to Enter and Stop side by side
+*Images:* Good to Go and Do Not Enter side by side
 
 **Management dashboard**
 Managers needed two pictures at once: what was happening in their community and what was happening on their own team. The dashboard pairs public-health trends for DC, Virginia and Maryland with the organization's screening results, and lists every employee's latest status with filters by facility, status and division.
@@ -344,14 +344,14 @@ The brand launched across marketing documents, document and slide templates, and
 **Tagline:** A simpler gym site for members and newcomers
 
 **Facts**
-- Years: 2015
+- Years: 2018
 - Client: CrossFit Metropolis, New York
 - Company: Freelance
 - Role: Designer
 - Services: Web design, Content strategy, Art direction
 
 **Overview**
-In 2015 I redesigned the website for CrossFit Metropolis, a gym in New York City, working directly with its owners. The old site buried what people came for under a long, text-heavy homepage. I cut it down to the workout of the day, a short answer to "what is CrossFit?" and a simpler path to sign up, and built the look around professional photography.
+In 2018 I redesigned the website for CrossFit Metropolis, a gym in New York City, working directly with its owners. The old site buried what people came for under a long, text-heavy homepage. I cut it down to the workout of the day, a short answer to "what is CrossFit?" and a simpler path to sign up, and built the look around professional photography.
 
 **One homepage for two audiences**
 Members check the site every day for the workout of the day; newcomers want to know what CrossFit is and how to start. I talked with the owners, took a class myself and moved the most-used content into the hero and just below the fold. Old workouts went to an archive and low-traffic links moved to the footer.
