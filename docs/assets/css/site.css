@@ -421,10 +421,10 @@ html[data-lens="achroma"] .case picture img, html[data-lens="achroma"] .case vid
 }
 .feature-name { font-size: 24px; font-weight: 400; line-height: 1.3; letter-spacing: -.015em; }
 .feature-name a { color: #FFFFFF; text-decoration: none; }
-.feature-name a::after { content: ""; position: absolute; inset: 0; border-radius: 16px; z-index: 1; }
+/* the link covers the whole card: on desktop the text block is positioned, so the hit area reaches up past it and the card clips it */
+.feature-name a::after { content: ""; position: absolute; inset: -2000px 0 0 0; z-index: 1; }
 .feature-name a:focus-visible { outline: none; }
 .feature:focus-within { outline: 2px solid var(--accent); outline-offset: -2px; }
-.feature:focus-within .feature-name a::after { box-shadow: inset 0 0 0 4px var(--accent); }
 .feature-tagline { margin: 0; font-size: 16px; line-height: 1.4; color: rgba(255,255,255,.9); }
 .feature .tags { margin-top: 14px; gap: 8px; font-size: 11px; color: #FFFFFF; }
 .feature .tags li { padding: 6px 12px; border-color: rgba(255,255,255,.55); line-height: 1.2; }
