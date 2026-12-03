@@ -51,11 +51,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 
 ### Work page tiles (Priority 1)
 
-- [ ] **Replace · Work tile: WorkRadar**
-  - What to make: Two iPhones, front-facing in a slight fan: OK to Enter (all green, checkmark, QR code) in front, STOP (all red, X) behind and to one side. Both screens already exist in workradar-03-results-v2.png; export each one alone at 780 × 1688 and render. Today's tile is a tall 4:5 image fitted into the square, so it sits small with empty space around it.
-  - Now: `workradar-tile-interim.png`, 1600 × 2000 px, shown 373 px wide
-  - Send as: `workradar-tile.png`
-  - Size: Square 1:1, 1600 × 1600. Device render on #1E2024 (the site's tile color) or a transparent PNG.
 - [ ] **Add · Work tile: Vitae 27**
   - What to make: Three iPhones fanned out, the middle one forward, each showing the same Enroll screen in a different state brand: DC, Maine and Massachusetts. One layout with three color identities is the whole point of Vitae 27. Take the three screens from the Vitae Storybook or app at phone width (780 × 1688 each).
   - Now: empty placeholder
@@ -135,7 +130,7 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 - [ ] **Sharper copy · A result you can't misread**
   - Caption on the site: “Come in, or stay home. Nothing in between.”
   - What to make: The OK to Enter and STOP screens. Export each on its own from Figma (you'll need them for the Work tile and homepage anyway) and I'll place them side by side.
-  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 0 px wide
+  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 700 px wide
   - Send as: `workradar-ok.png, workradar-stop.png`
   - Size: Raw phone screen, 780 × 1688 (390 × 844 at 2x). No device frame: the site adds it. Two files.
 - [ ] **Add · A brand for an anxious moment**
