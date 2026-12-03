@@ -56,16 +56,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
   - Now: empty placeholder
   - Send as: `vitae-tile.png`
   - Size: Square 1:1, 1600 × 1600. Device render on #1E2024 (the site's tile color) or a transparent PNG.
-- [ ] **Replace · Work tile: RegSearch**
-  - What to make: A MacBook at a three-quarter angle showing the new RegSearch reading pane: the slim table of contents on the left, the wide document with yellow search highlights, the purple header. Upscale or rebuild the 1000 px screen first. Today's tile is the 400 px purple wordmark tile from the old site.
-  - Now: `regsearch-thumbnail.png`, 400 × 400 px, shown 373 px wide
-  - Send as: `regsearch-tile.png`
-  - Size: Square 1:1, 1600 × 1600. Device render on #1E2024 (the site's tile color) or a transparent PNG.
-- [ ] **Replace · Work tile: Major CRE Firm**
-  - What to make: A MacBook at a three-quarter angle showing the tagged CRM wireframe (cre-wireframe-tagged), with the blue backlog tags as the visual hook. Nothing that names the client. Today's tile is the old 400 px '[REDACTED]' over a photo of skyscrapers.
-  - Now: `website-ProjectThumbnail-redacted.jpg`, 400 × 400 px, shown 373 px wide
-  - Send as: `cre-tile.png`
-  - Size: Square 1:1, 1600 × 1600. Device render on #1E2024 (the site's tile color) or a transparent PNG.
 - [ ] **Replace · Work tile: CrossFit Metropolis**
   - What to make: An iPhone at an angle showing the new CrossFit Metropolis homepage hero (the athlete photo with 'Health. Happiness. Fitness.'), or a crop of one of your shoot photos with the phone in a hand. Today's tile is the 400 px gym logo on a grunge texture from the old site.
   - Now: `CFM1.png`, 400 × 400 px, shown 373 px wide
@@ -130,7 +120,7 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 - [ ] **Sharper copy · A result you can't misread**
   - Caption on the site: “Come in, or stay home. Nothing in between.”
   - What to make: The OK to Enter and STOP screens. Export each on its own from Figma (you'll need them for the Work tile and homepage anyway) and I'll place them side by side.
-  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 700 px wide
+  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 0 px wide
   - Send as: `workradar-ok.png, workradar-stop.png`
   - Size: Raw phone screen, 780 × 1688 (390 × 844 at 2x). No device frame: the site adds it. Two files.
 - [ ] **Add · A brand for an anxious moment**
@@ -180,11 +170,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 
 ### RegSearch (Priority 1)
 
-- [ ] **Replace · Hero image (top of the page)**
-  - What to make: The same MacBook render as the Work tile, composed wider. Today's hero is the 1000 px screenshot, so it can't fill the page width.
-  - Now: `regsearch-new3.png`, 1000 × 650 px, shown 1000 px wide
-  - Send as: `regsearch-hero.png`
-  - Size: 16:9, 2400 × 1350.
 - [ ] **Add · Two kinds of research**
   - What to make: Only if you can find them: screens of search within search, bookmarks or document sets. If you can't, tell Claude to remove this slot.
   - Now: empty placeholder
@@ -255,11 +240,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 
 ### Major CRE Firm (Priority 2)
 
-- [ ] **Add · Hero image (top of the page)**
-  - What to make: The same MacBook render as the Work tile (the tagged wireframe), composed wider. No client name anywhere.
-  - Now: empty placeholder
-  - Send as: `cre-hero.png`
-  - Size: 16:9, 2400 × 1350.
 - [ ] **Sharper copy · Learning a process nobody knew**
   - Caption on the site: “Requirements for the debt workflow, gathered into one working document.”
   - What to make: Shows: A spreadsheet of debt-workflow requirements with columns for each requirement, notes and status. It's 960 px wide but shown 960 px wide, so it's soft. Re-export the same image from the original wireframe file (keep the client name out) at 1920 px wide or more.
