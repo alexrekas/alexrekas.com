@@ -307,9 +307,3 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 
 ## Not for me (my site Claude handles these)
 
-- Work page tiles: TakeCare. The white TakeCare wordmark and three dots on violet is right. It's a 4:5 file cropped to a square, so I'll re-lay it out as a true square myself. Optional upgrade from you: a real application (a lanyard badge or a phone showing a program page) angled in one corner.
-- Work page tiles: Extras. The 2 × 2 logo grid (Herndon Farm to Table, Champions in Action, Rampage F.C., Pizza King) is right, but it's laid out 4:5 and fitted into the square. I'll rebuild it as a square from the logo files you already gave me.
-- Work page tiles: SNOWATCH. A crop of the SNOWATCH hero. I can make a sharper square crop from the 2000 px hero myself.
-- Work page tiles: ERGO. A crop of the ERGO hero. Sharp enough; I'll re-crop it as a true square.
-- Work page tiles: London. A crop of the London fountain render. Sharp enough; I'll re-crop it as a true square.
-- Work page tiles: BEN. A crop of the BEN bench photo. Sharp enough; I'll re-crop it as a true square.
