@@ -40,26 +40,14 @@ Keep it in plain language. Don't add new image ideas or new slots; work only fro
 - No readable fake text in AI photos (papers, screens, signs).
 - Client-owned material (Marriott photos, IdeaCrew CI screenshots) needs permission before it goes on a public site.
 
-## AI photo prompt for the last homepage card
+## Homepage photos
 
-The Enroll App, WorkRadar and RegSearch cards are done.
-
-Use these as the starting prompt; place the real screen afterward.
-
-**CDC:** Overhead three-quarter photo of a clean wooden desk in soft daylight with an open laptop, a printed multi-page report with red pen marks, a few yellow sticky notes and a coffee cup. The laptop screen is plain solid white, fully visible, angled toward the camera. Calm, natural colors, shallow depth of field. Wide 3:2, laptop right of center, open space lower left. *Avoid:* readable text on screen or paper, logos, government seals, watermark, hands.
+All four homepage cards are done (Enroll App renders, and photos for WorkRadar, RegSearch and CDC), so no AI photo prompts are needed.
 
 ## The inventory
 
 Status key: **Add** = empty slot; **Replace** = the current image is the wrong kind, make something new; **Sharper copy** = the right image, export it again bigger. Slots marked "Done", "Keep" or "Claude does it" (re-crops my site Claude will handle) are left out of both this list and the PDF.
 
-
-### Homepage featured work (Priority 1)
-
-- [ ] **Replace · Homepage card: CDC Public Health Law**
-  - What to make: Context photo of the evaluation itself, not the CDC's brand: a three-quarter overhead view of a wooden desk in daylight with an open laptop, a printed report with red pen marks, yellow sticky notes and a coffee cup. The laptop shows one of your annotated cdc.gov pages with red callout circles (cdc-1). No readable text on paper, no government seals. Today's image is a 400 px stock photo of a child with the CDC logo, stretched to fill the card, so it's blurry and shows the client's brand instead of your work.
-  - Now: `thumbnail400x400.png`, 400 × 400 px, shown 588 px wide
-  - Send as: `cdc-home.jpg`
-  - Size: Landscape 3:2, 2400 × 1600 JPG. Keep the bottom-left third calm: the project name, tagline and tags sit there on a dark shade.
 
 ### Work page tiles (Priority 1)
 
@@ -77,11 +65,6 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
   - What to make: A MacBook at a three-quarter angle showing the new RegSearch reading pane: the slim table of contents on the left, the wide document with yellow search highlights, the purple header. Upscale or rebuild the 1000 px screen first. Today's tile is the 400 px purple wordmark tile from the old site.
   - Now: `regsearch-thumbnail.png`, 400 × 400 px, shown 373 px wide
   - Send as: `regsearch-tile.png`
-  - Size: Square 1:1, 1600 × 1600. Device render on #1E2024 (the site's tile color) or a transparent PNG.
-- [ ] **Replace · Work tile: CDC Public Health Law**
-  - What to make: A MacBook at a three-quarter angle showing one of your annotated cdc.gov pages with the red callout circles (cdc-1 or cdc-2). Today's tile is the same blurry 400 px stock photo as the homepage card.
-  - Now: `thumbnail400x400.png`, 400 × 400 px, shown 373 px wide
-  - Send as: `cdc-tile.png`
   - Size: Square 1:1, 1600 × 1600. Device render on #1E2024 (the site's tile color) or a transparent PNG.
 - [ ] **Replace · Work tile: Major CRE Firm**
   - What to make: A MacBook at a three-quarter angle showing the tagged CRM wireframe (cre-wireframe-tagged), with the blue backlog tags as the visual hook. Nothing that names the client. Today's tile is the old 400 px '[REDACTED]' over a photo of skyscrapers.
@@ -152,7 +135,7 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 - [ ] **Sharper copy · A result you can't misread**
   - Caption on the site: “Come in, or stay home. Nothing in between.”
   - What to make: The OK to Enter and STOP screens. Export each on its own from Figma (you'll need them for the Work tile and homepage anyway) and I'll place them side by side.
-  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 700 px wide
+  - Now: `workradar-03-results-v2.png`, 1150 × 1052 px, shown 0 px wide
   - Send as: `workradar-ok.png, workradar-stop.png`
   - Size: Raw phone screen, 780 × 1688 (390 × 844 at 2x). No device frame: the site adds it. Two files.
 - [ ] **Add · A brand for an anxious moment**
