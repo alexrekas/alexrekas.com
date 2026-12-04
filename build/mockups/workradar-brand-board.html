@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap">
+<style>
+html,body{margin:0} body{width:2204px;height:1089px;background:#1E2024;position:relative;overflow:hidden;color:#EDEDEE;font-family:Roboto,sans-serif}
+.abs{position:absolute}
+.label{font:500 15px 'Roboto Mono',monospace;letter-spacing:.12em;color:#3F8DFF;text-transform:uppercase}
+.rule{height:1px;background:#3A3D43}
+.cap{font:400 16px 'Roboto Mono',monospace;color:#A6A8AD}
+.sw{width:161px;height:120px;border-radius:7px}
+.nm{font:700 19px Roboto;color:#EDEDEE}
+.hx,.ds{font:400 15.5px 'Roboto Mono',monospace;color:#A6A8AD}
+.tl{font:400 15.5px 'Roboto Mono',monospace;color:#A6A8AD}
+</style>
+<div class="abs label" style="left:61px;top:58px">Logo</div><div class="abs rule" style="left:61px;top:86px;width:2080px"></div>
+<img class="abs" src="brand-board-big.png" style="left:56px;top:180px">
+<div class="abs" style="left:61px;top:376px;font:400 28px Roboto;color:#D4D6DA">The chevron points inward: a return to the workplace, to normalcy, to each other.</div>
+<img class="abs" src="brand-board-dark.png" style="left:1290px;top:132px"><div class="abs cap" style="left:1294px;top:268px">On Dark Navy · #242830</div>
+<img class="abs" src="brand-board-white.png" style="left:1290px;top:308px"><div class="abs cap" style="left:1294px;top:444px">On White · #FFFFFF</div>
+<div class="abs label" style="left:61px;top:511px">Color</div><div class="abs rule" style="left:61px;top:539px;width:1025px"></div>
+<div class="abs label" style="left:1117px;top:511px">Type · Roboto</div><div class="abs rule" style="left:1117px;top:539px;width:1024px"></div>
+<div id="sw"></div>
+<div class="abs tl" style="left:1117px;top:633px">Light 300 · 64 px</div>
+<div class="abs tl" style="left:1117px;top:729px">Bold 700 · 32 px</div>
+<div class="abs tl" style="left:1117px;top:808px">Regular 400 · 20 px</div>
+<div class="abs" style="left:1469px;top:582px;font:300 64px Roboto">Good to Go!</div>
+<div class="abs" style="left:1469px;top:712px;font:700 32px Roboto">Begin Workplace Health Screening</div>
+<div class="abs" style="left:1469px;top:800px;font:400 20px Roboto">Please continue to monitor your symptoms throughout the day.</div>
+<script>
+const S=[['Dark Navy','#242830','Primary / Nav'],['Brand Blue','#3F8DFF','Accent / CTA'],['White','#FFFFFF','Surfaces'],['Light Gray','#EFEFEF','Page background'],
+['OK Green','#4CC584','Good to Go'],['Stop Red','#ED6464','Do Not Enter'],['Progress Blue','#2FAEDE','Check-in progress'],['Divider','#C4C4C4','Borders']];
+const X=[61,326,590,855], Y=[589,825]; let h='';
+S.forEach(([n,c,d],i)=>{const x=X[i%4], y=Y[i>>2];
+ h+=`<div class="abs sw" style="left:${x}px;top:${y}px;background:${c};${n==='Dark Navy'?'box-shadow:inset 0 0 0 1.5px #3A3D43':''}"></div>
+ <div class="abs nm" style="left:${x}px;top:${y+136}px">${n}</div><div class="abs hx" style="left:${x}px;top:${y+166}px">${c}</div><div class="abs ds" style="left:${x}px;top:${y+185}px">${d}</div>`;});
+document.getElementById('sw').innerHTML=h;
+</script>
