@@ -46,50 +46,62 @@ All four homepage cards are done (Enroll App renders, and photos for WorkRadar, 
 
 ## The inventory
 
-Status key: **Add** = empty slot; **Replace** = the current image is the wrong kind, make something new; **Sharper copy** = the right image, export it again bigger. Slots marked "Done", "Keep" or "Claude does it" (re-crops my site Claude will handle) are left out of both this list and the PDF.
+Status key: **Review** = made before the Vitae 27 progress-step update, re-export with the new step indicator; **Add** = empty slot; **Replace** = the current image is the wrong kind, make something new; **Sharper copy** = the right image, export it again bigger. Slots marked "Staged", "Done", "Keep" or "Claude does it" (re-crops my site Claude will handle) are left out of both this list and the PDF.
 
+
+### Homepage featured work (Priority 1)
+
+- [ ] **Review · Homepage card: Enroll App**
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness.
+  - Now: `enroll-home-mockup.png`, 2400 × 1600 px, shown 588 px wide
+
+### Work page tiles (Priority 1)
+
+- [ ] **Review · Work tile: Enroll App**
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness.
+  - Now: `enroll-tile-mockup.png`, 1600 × 1600 px, shown 373 px wide
 
 ### Enroll App (Priority 1)
 
-- [ ] **Add · Eligibility results**
+- [ ] **Review · Hero image (top of the page)**
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness. The phone is the most noticeable here, since the hero is full width.
+  - Now: `enroll-hero-mockup.png`, 2400 × 1350 px, shown 1200 px wide
+- [ ] **Review · New employer sign-up**
+  - Caption on the site: “Step one asks only for the account holder's details.”
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - Now: `enroll-employer-personal.png`, 2000 × 1450 px, shown 452 px wide
+- [ ] **Review · New employer sign-up**
+  - Caption on the site: “Legal name, FEIN, entity type and office locations get a step of their own.”
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - Now: `enroll-employer-business.png`, 2000 × 1450 px, shown 452 px wide
+- [ ] **Review · New employer sign-up**
+  - Caption on the site: “Employers choose electronic, paper or both for official notices.”
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - Now: `enroll-employer-communication.png`, 2000 × 1450 px, shown 452 px wide
+- [ ] **Review · New employer sign-up**
+  - Caption on the site: “A clear finish: a confirmation email follows once the account is approved.”
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - Now: `enroll-employer-complete.png`, 2000 × 1450 px, shown 452 px wide
+- [ ] **Review · New employer sign-up**
+  - Caption on the site: “One long form became three focused steps.”
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - Now: `enroll-employer-personal.png`, 2000 × 1450 px, shown 580 px wide
+- [ ] **Review · Phone first**
+  - Caption on the site: “The same three steps, designed for phone first.”
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new mobile employer screens in phone frames.
+  - Now: `enroll-employer-mobile-steps.png`, 2400 × 1532 px, shown 1200 px wide
+- [ ] **Review · Phone first**
+  - Caption on the site: “The full mobile flow, start to finish.”
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: all four mobile screens at full length, side by side.
+  - Now: `enroll-employer-mobile-flow.png`, 2400 × 1322 px, shown 1200 px wide
+- [ ] **Review · Eligibility results**
   - Caption on the site: “Results first, in plain language.”
-  - What to make: The eligibility results screen at phone width, for Chris Smith: the result at the top in plain language (can shop for plans; qualifies for tax credits or other help), then one clear next-step button.
-  - Now: empty placeholder
-  - Send as: `enroll-06-results-phone.png`
-  - Size: Raw phone screen, 780 × 1688 (390 × 844 at 2x). No device frame: the site adds it.
-- [ ] **Add · Eligibility results**
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Ready and saved, goes live with the next scheduled push (8:59 am or 6:31 pm Eastern). Your Eligibility Results screen (financial assistance version) in a phone frame.
+  - Now: `enroll-eligibility-phone.png`, 1450 × 2005 px, shown 580 px wide
+- [ ] **Review · Eligibility results**
   - Caption on the site: “One clear next step.”
-  - What to make: The screen people land on after tapping the next-step button on the results screen: plan shopping, or a confirmation. Phone width.
-  - Now: empty placeholder
-  - Send as: `enroll-07-next-step.png`
-  - Size: Raw phone screen, 780 × 1688 (390 × 844 at 2x). No device frame: the site adds it.
-- [ ] **Add · Help on every screen**
-  - What to make: The language switch opened, showing English, Español and Amharic. A crop around the header and the open menu is enough.
-  - Now: empty placeholder
-  - Send as: `enroll-08-language.png`
-  - Size: Detail crop, at least 1600 px wide, no frame.
-- [ ] **Add · Help on every screen**
-  - What to make: The help line with the TTY number, cropped from the footer or help area.
-  - Now: empty placeholder
-  - Send as: `enroll-09-help.png`
-  - Size: Detail crop, at least 1600 px wide, no frame.
-- [ ] **Add · Help on every screen**
-  - What to make: The SSN field with the 'I don't have an SSN' option visible, ideally checked so the field is shown as not required. Check the exact label in the app: the site quotes it as 'I don't have an SSN'; tell Claude if the app says something else.
-  - Now: empty placeholder
-  - Send as: `enroll-10-ssn.png`
-  - Size: Detail crop, at least 1600 px wide, no frame.
-- [ ] **Add · Accessible by default**
-  - Caption on the site: “Focus, error and disabled states meet WCAG 2.1 AA contrast.”
-  - What to make: One image showing a text field and a button in their default, focus, error and disabled states side by side, from the Figma design system, with the focus ring and error message visible.
-  - Now: empty placeholder
-  - Send as: `enroll-11-states.png`
-  - Size: At least 2400 px wide, from Figma, on a plain background.
-- [ ] **Add · Accessible by default**
-  - Caption on the site: “Accessibility rules live in the system, so new screens inherit them.”
-  - What to make: The design system's color and type tokens page from Figma: swatches with names and hex values, and the type scale.
-  - Now: empty placeholder
-  - Send as: `enroll-12-tokens.png`
-  - Size: At least 2400 px wide, from Figma.
+  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Ready and saved, goes live with the next scheduled push (8:59 am or 6:31 pm Eastern). Your household step (the screen after Continue to Shop for Plans) in a phone frame.
+  - Now: `enroll-household-phone.png`, 1450 × 2005 px, shown 580 px wide
 - [ ] **Add · Rolling it out**
   - Caption on the site: “The new employer flow, from the interactive prototype.”
   - What to make: A screen recording of the new employer prototype in Figma, from Personal Information through Complete, at a steady pace with no cursor wandering.
@@ -114,23 +126,11 @@ Status key: **Add** = empty slot; **Replace** = the current image is the wrong k
 ### Vitae 27 (Priority 2)
 
 - [ ] **Add · One system, three brands**
-  - Caption on the site: “One token set, three brands, light and dark.”
-  - What to make: One component (a card or a form block with a button) in each brand, in light and dark mode: six crops of the same size. I'll assemble the 3 × 2 grid.
-  - Now: empty placeholder
-  - Send as: `vitae-dc-light.png … vitae-ma-dark.png (6 files)`
-  - Size: Same crop for all six, at least 1200 px wide each, from Storybook.
-- [ ] **Add · One system, three brands**
   - Caption on the site: “Brands differ only in their tokens.”
   - What to make: A table of the token values per brand: color, type and spacing side by side. A screenshot of the token docs page in Storybook works.
   - Now: empty placeholder
   - Send as: `vitae-tokens.png`
   - Size: At least 2400 px wide.
-- [ ] **Add · From Figma to production**
-  - Caption on the site: “Figma is the source; Storybook shows what ships.”
-  - What to make: The same component in Figma and on its Storybook page. Two raw screenshots; I'll frame and pair them.
-  - Now: empty placeholder
-  - Send as: `vitae-figma.png, vitae-storybook.png`
-  - Size: Raw desktop screen, about 2880 px wide (2x of 1440). No device, frame or background: the site adds the browser frame. Two files.
 - [ ] **Add · Accessibility on every change**
   - Caption on the site: “Every change is checked before it ships.”
   - What to make: A CI run with the accessibility and visual-regression jobs passing (green checks). Crop to the job list. Make sure nothing private shows (repo secrets, internal URLs, colleagues' names), and that IdeaCrew is OK with it being public.

@@ -49,7 +49,7 @@ When an application is finished, the results screen tells people what they quali
 *Images:* Results screen on phone and desktop · The next step after results (plan choice or confirmation)
 
 **Help on every screen**
-People applying for coverage are often stressed, short on time or reading in a second language. Every screen carries a language switch for English, Español and Amharic, and a help line with a TTY number, so help is never more than a glance away. An "I don't have an SSN" option keeps people without one from getting stuck at a required field, instead of abandoning the application.
+People applying for coverage are often stressed, short on time or reading in a second language. Every screen carries a language switch for English, Español and Français, and a help line with a TTY number, so help is never more than a glance away. An "I don't have an SSN" option keeps people without one from getting stuck at a required field, instead of abandoning the application.
 
 *Images:* Language switch open · Help line and TTY in the footer · The "I don't have an SSN" option
 
