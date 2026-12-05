@@ -52,56 +52,40 @@ Status key: **Review** = made before the Vitae 27 progress-step update, re-expor
 ### Homepage featured work (Priority 1)
 
 - [ ] **Review · Homepage card: Enroll App**
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness.
+  - What to make: Review: the desktop progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness.
   - Now: `enroll-home-mockup.png`, 2400 × 1600 px, shown 588 px wide
 
 ### Work page tiles (Priority 1)
 
 - [ ] **Review · Work tile: Enroll App**
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness.
+  - What to make: Review: the desktop progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness.
   - Now: `enroll-tile-mockup.png`, 1600 × 1600 px, shown 373 px wide
 
 ### Enroll App (Priority 1)
 
 - [ ] **Review · Hero image (top of the page)**
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness. The phone is the most noticeable here, since the hero is full width.
+  - What to make: Review: the desktop progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your MacBook and iPhone renders from Shots.so, composited on the site's dark tile color. Optional at the end: 2x exports of both renders for extra sharpness. The phone is the most noticeable here, since the hero is full width.
   - Now: `enroll-hero-mockup.png`, 2400 × 1350 px, shown 1200 px wide
 - [ ] **Review · New employer sign-up**
   - Caption on the site: “Step one asks only for the account holder's details.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - What to make: Review: the desktop progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
   - Now: `enroll-employer-personal.png`, 2000 × 1450 px, shown 452 px wide
 - [ ] **Review · New employer sign-up**
   - Caption on the site: “Legal name, FEIN, entity type and office locations get a step of their own.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - What to make: Review: the desktop progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
   - Now: `enroll-employer-business.png`, 2000 × 1450 px, shown 452 px wide
 - [ ] **Review · New employer sign-up**
   - Caption on the site: “Employers choose electronic, paper or both for official notices.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - What to make: Review: the desktop progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
   - Now: `enroll-employer-communication.png`, 2000 × 1450 px, shown 452 px wide
 - [ ] **Review · New employer sign-up**
   - Caption on the site: “A clear finish: a confirmation email follows once the account is approved.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - What to make: Review: the desktop progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
   - Now: `enroll-employer-complete.png`, 2000 × 1450 px, shown 452 px wide
 - [ ] **Review · New employer sign-up**
   - Caption on the site: “One long form became three focused steps.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
+  - What to make: Review: the desktop progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new employer screen in the redesigned style, framed by the site.
   - Now: `enroll-employer-personal.png`, 2000 × 1450 px, shown 580 px wide
-- [ ] **Review · Phone first**
-  - Caption on the site: “The same three steps, designed for phone first.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: your new mobile employer screens in phone frames.
-  - Now: `enroll-employer-mobile-steps.png`, 2400 × 1532 px, shown 1200 px wide
-- [ ] **Review · Phone first**
-  - Caption on the site: “The full mobile flow, start to finish.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Done: all four mobile screens at full length, side by side.
-  - Now: `enroll-employer-mobile-flow.png`, 2400 × 1322 px, shown 1200 px wide
-- [ ] **Review · Eligibility results**
-  - Caption on the site: “Results first, in plain language.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Ready and saved, goes live with the next scheduled push (8:59 am or 6:31 pm Eastern). Your Eligibility Results screen (financial assistance version) in a phone frame.
-  - Now: `enroll-eligibility-phone.png`, 1450 × 2005 px, shown 580 px wide
-- [ ] **Review · Eligibility results**
-  - Caption on the site: “One clear next step.”
-  - What to make: Review: the progress steps were updated in Vitae 27 after this was made. Re-export it with the new step indicator. Ready and saved, goes live with the next scheduled push (8:59 am or 6:31 pm Eastern). Your household step (the screen after Continue to Shop for Plans) in a phone frame.
-  - Now: `enroll-household-phone.png`, 1450 × 2005 px, shown 580 px wide
 - [ ] **Add · Rolling it out**
   - Caption on the site: “The new employer flow, from the interactive prototype.”
   - What to make: A screen recording of the new employer prototype in Figma, from Personal Information through Complete, at a steady pace with no cursor wandering.
