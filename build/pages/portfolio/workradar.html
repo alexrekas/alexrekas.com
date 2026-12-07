@@ -4,13 +4,13 @@
   "title": "WorkRadar",
   "description": "WorkRadar: a daily health check-in and management dashboard for returning to the office during COVID-19, designed by Alex Rekas from concept through interactive prototype, including the brand.",
   "share": "assets/share/workradar.jpg",
-  "intro": "WorkRadar helped employers decide when it was safe to bring people back to the office during COVID-19. Employees and guests answered a short daily health check-in, and managers saw local public-health data and their team's check-ins on one dashboard. I designed the employee app, the manager dashboard and the brand, from first concept through interactive prototype, in 2020–2021. It reached evaluation with a regional bank, then was shelved as restrictions eased.",
+  "intro": "WorkRadar helped employers decide when it was safe to bring people back to the office during COVID-19. Employees and guests answered a short daily health check-in, and managers saw their team's check-ins, facility status and staffing on one dashboard. I designed the employee app, the manager dashboard and the brand, from first concept through interactive prototype, in 2020–2021. It reached evaluation with a regional bank, then was shelved as restrictions eased.",
   "role": "Design Lead",
   "company": "IdeaCrew",
   "services": ["Product design", "Brand", "Mobile", "Dashboard"],
   "years": "2020–2021",
-  "hero": "workradar-00-hero-v2.png",
-  "hero_alt": "The WorkRadar management dashboard on a desktop screen, with the phone version of the overview beside it.",
+  "hero": "workradar-hero.png",
+  "hero_alt": "The redesigned WorkRadar Overview in a desktop browser, with alerts ranked by severity above four status cards, and the same Overview on a phone in front of it.",
   "next": {"title": "Vitae 27", "url": "/portfolio/vitae-27/"}
 }-->
 <section class="section" aria-labelledby="s-checkin">
@@ -36,21 +36,17 @@
 <section class="section" aria-labelledby="s-dashboard">
 <div class="section-text">
 <h2 id="s-dashboard">Management dashboard</h2>
-<p>Managers needed two pictures at once: what was happening in their community and what was happening on their own team. The dashboard pairs public-health trends for DC, Virginia and Maryland with the organization's screening results, and lists every employee's latest status with filters by facility, status and division.</p>
-<p>Early on, the CEO wanted the employee list as cards. I pushed for a table instead, because managers needed to compare a lot of employees quickly, and a table makes that easy. Cards might have looked nicer, but this was a call to put UX above UI, and the table made it into the final design.</p>
+<p>Managers needed to know at a glance whether anything needed their attention and whether each facility could stay open. The Overview leads with alerts ranked by severity, then four cards: attestation, facility status, employees by status and employees out. Each shows today's counts and a three-week trend projected a week ahead, against the closure threshold.</p>
 </div>
-<div class="figs">
-<figure><x-img src="workradar-04-cards-v2.png" alt="Two dashboard panels side by side: Attestation, charting the team's no-response and symptomatic rates over 28 days, and Public Health, charting case trends for DC, Virginia and Maryland."><figcaption>Team screening results beside local public-health trends.</figcaption></figure>
-<figure><x-img src="workradar-05-employees-v2.png" alt="The Employees table listing name, last attestation, facility, status and division, with a filter panel for date range, facility, status and division."><figcaption>Every employee's latest status in one sortable, filterable table.</figcaption></figure>
-</div>
+<x-shot src="workradar-overview-desktop.png" frame="browser" alt="The WorkRadar Overview: two alerts ranked by severity, a legend for chart lines and status colors, then four cards (Attestation, Facility status, Employees by current status and Employees out), each with a status bar, today's counts and a three-week trend projected seven days ahead." caption="Alerts first, then four status cards, each with a trend projected a week ahead.">
 </section>
 
 <section class="section" aria-labelledby="s-go">
 <div class="section-text">
 <h2 id="s-go">On the go</h2>
-<p>Managers aren't always at a desk, so the same overview works on a phone: a response timeline and the day's totals for screenings, symptoms, exposures and no-responses, with the full employee list a tap away.</p>
+<p>Managers aren't always at a desk, so the same Overview works on a phone: alerts come first, and each card collapses to its status bar, with counts and trends a tap away.</p>
 </div>
-<div class="phone-row"><figure class="fit-tile phone"><x-img src="workradar-06-overview.png" sizes="(min-width: 700px) 300px, 42vw" alt="The manager overview on a phone: a response timeline chart and a table of employee screening totals."><figcaption>The manager overview on a phone.</figcaption></figure></div>
+<div class="phone-row"><figure class="fit-tile phone"><x-img src="workradar-overview-phone.png" sizes="(min-width: 700px) 300px, 42vw" alt="The Overview on a phone: alerts ranked by severity with the high alert expanded, then a legend of status colors."><figcaption>The manager overview on a phone.</figcaption></figure></div>
 </section>
 
 <section class="section" aria-labelledby="s-brand">

@@ -1,0 +1,36 @@
+<!doctype html><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=IBM+Plex+Mono&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}body{background:#1E2024;padding:28px;width:1240px;box-sizing:border-box;font-family:Inter,system-ui,sans-serif}
+.card{background:#F6F9FC;border-radius:12px;padding:28px 30px 22px;color:#1B1F24}
+h1{font-size:22px;margin:0 0 4px;font-weight:600}p.sub{margin:0 0 18px;color:#4A5059;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:13.5px}
+th{text-align:left;font-weight:600;padding:9px 12px;border-bottom:2px solid #C9CED6;font-size:14px}
+td{padding:9px 12px;border-bottom:1px solid #DDE1E7;vertical-align:top}
+td.k,td.v{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:12.5px}
+td.k{color:#1B1F24;width:250px}td.v{color:#3A4049}
+td.v.t{color:#0B5D3B;font-weight:600}
+.src{margin-top:14px;font-size:12px;color:#4A5059}
+</style>
+<body><div class="card"><h1>Client settings, side by side</h1><p class="sub">The same tokens, set per client. Components read the values, so one codebase serves all three brands.</p>
+<table id="t"><thead><tr><th>Token</th><th>MA Health Connector</th><th>DC Health Link</th><th>CoverME.gov</th></tr></thead><tbody></tbody></table>
+<div class="src">From the Vitae 27 Storybook: Foundations, Client settings</div></div>
+<script>
+const R=[
+['progress.connector-gapped','true','false','true'],
+['filter.show-healthy-dc-plan','false','true','false'],
+['filter.show-clear-choice-plan','false','false','true'],
+['filter.network-local','Massachusetts / Regional','DC Metro','Maine / Regional'],
+['fieldset.address-line-1-label','Address line 1','Address line 1 (number, street, quadrant)','Address line 1'],
+['fieldset.show-county','false','false','true'],
+['login.show-official-banner','true','false','false'],
+['login.official-domain-title','Official websites use .mass.gov','Official websites use .dc.gov','Official websites use .maine.gov'],
+['login.show-system-notice','false','true','false'],
+['login.help-phone','1-888-813-9220','(855) 532-5465 / TTY: 711','(866) 636-0355 / TTY 711'],
+['client.tagline','Massachusetts’ Health Insurance Marketplace','The District’s Health Insurance Marketplace','Maine’s Health Insurance Marketplace'],
+['header.show-employee-portal','false','true','true'],
+['nav.show-notices','true','true','false'],
+['footer.show-rights','true','false','true']];
+const tb=document.querySelector('tbody');
+for(const r of R){tb.insertAdjacentHTML('beforeend','<tr><td class="k">'+r[0]+'</td>'+r.slice(1).map(v=>'<td class="v'+(v==='true'?' t':'')+'">'+v+'</td>').join('')+'</tr>')}
+</script>

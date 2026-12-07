@@ -1,19 +1,21 @@
 <!--{
   "url": "/portfolio/cdc/",
   "template": "case",
-  "title": "CDC Public Health Law",
-  "description": "CDC Public Health Law: Alex Rekas ran a two-week heuristic evaluation of the Public Health Law section of cdc.gov, rating every issue by severity.",
-  "share": "assets/share/default.jpg",
-  "intro": "In May 2020 I ran a two-week heuristic evaluation of the Public Health Law section of cdc.gov, working with the agency Viscid. The section runs on CDC's sitewide content management design system, so problems found here were likely repeated across the site. I rated every issue by severity, so CDC's team could fix the worst first.",
+  "title": "CDC Heuristic Evaluation",
+  "description": "CDC Heuristic Evaluation: Alex Rekas ran a two-week heuristic evaluation of three CDC websites, rating every issue by severity.",
+  "share": "assets/share/cdc.jpg",
+  "intro": "In May 2020 I ran a two-week heuristic evaluation of three CDC websites (the Public Health Professionals Gateway, the Public Health Associate Program and the Public Health Law Professionals site), working with the agency Viscid. The sites run on CDC's sitewide content management design system, so problems found here were likely repeated across cdc.gov. I rated every issue by severity, so CDC's team could fix the worst first.",
   "rows": [["Role", "Product &amp; UX Designer (contract)"], ["Company", "Viscid"], ["Client", "Centers for Disease Control and Prevention"], ["Services", ["Heuristic evaluation", "Information architecture", "Visual review"]], ["Years", "2020"]],
-  "hero_todo": "Hero image for this project",
+  "hero": "cdc-hero.png",
+  "hero_alt": "Two annotated pages from the evaluation report. Left: the Becoming a Host Site webinars page, with numbered red callouts on its blue banner, on-page navigation, indented webinar list and downloads box. Right: the Public Health Law About Us page, with callouts on its navigation, partner list and links.",
   "next": {"title": "TakeCare", "url": "/portfolio/takecare/"}
 }-->
 <section class="section" aria-labelledby="s-how">
 <div class="section-text">
 <h2 id="s-how">How I evaluated</h2>
-<p>I reviewed each page against eight heuristics: consistency, standardization, cognitive load, navigational effort, aesthetic integrity, information architecture, recognition and linguistic clarity. Each finding was rated low, moderate or high priority by how much it got in the way of someone looking for public health law resources, not how hard it would be to fix.</p>
+<p>I reviewed each page against eight heuristics: consistency, standardization, cognitive load, navigational effort, aesthetic integrity, information architecture, recognition and linguistic clarity. Each finding was rated low, moderate or high priority by how much it got in the way of the people using the sites, not how hard it would be to fix. The report covered 32 findings: 5 that applied across all three sites and 27 on specific pages.</p>
 </div>
+<figure><x-img src="cdc-report-page.png" alt="A page from the evaluation report, PLAW Evaluation #1, Information Architecture of Landing Page, high priority. Two numbered findings on the left, about the landing page not linking to the most visited content such as vaccination and about adding a newsletter sign-up, sit beside a screenshot of the Public Health Law landing page with matching numbered red callouts, and tags for the heuristics it breaks below."><figcaption>Each finding: numbered callouts, the heuristics it breaks and its priority.</figcaption></figure>
 </section>
 
 <section class="section" aria-labelledby="s-high">
@@ -21,7 +23,7 @@
 <h2 id="s-high">High priority: pages too dense to scan</h2>
 <p>Long pages packed sections tightly together, with little space between a heading and the content around it, so it was hard to tell where one topic ended and the next began. Splitting long pages and adding space between headings and content would let people find what they came for faster.</p>
 </div>
-<figure><x-img src="cdc-1.png" alt="Three tall cdc.gov Public Health Law pages side by side, with a red circle marking a dense block of text that runs together."><figcaption>Long, tightly packed pages made it hard to see where sections begin and end.</figcaption></figure>
+<figure><x-img src="cdc-overload.png" alt="Three tall cdc.gov pages side by side, a map-and-list page and two long article pages, with a red circle marking where dense text runs together with little space between sections."><figcaption>Long, tightly packed pages made it hard to see where sections begin and end.</figcaption></figure>
 </section>
 
 <section class="section" aria-labelledby="s-moderate">
@@ -29,7 +31,7 @@
 <h2 id="s-moderate">Moderate priority: heavy modules</h2>
 <p>On the About page, the office directory's heavy styling competed with the content it was meant to support, and numbers set as images would be hard to update.</p>
 </div>
-<figure><x-img src="cdc-3b.png" alt="The CDC About page with numbered callouts on its heavy, blue office-directory modules and numbers set as images."><figcaption>Heavy modules pulled attention away from the most important resource.</figcaption></figure>
+<figure><x-img src="cdc-about-directory.png" alt="The CDC About page with numbered callouts on its heavy, blue office-directory modules and numbers set as images."><figcaption>Heavy modules pulled attention away from the most important resource.</figcaption></figure>
 </section>
 
 <section class="section" aria-labelledby="s-low">
@@ -37,7 +39,7 @@
 <h2 id="s-low">Low priority: small polish</h2>
 <p>A CSS error left gaps in rounded card corners: a one-line fix with an outsized effect on how polished the site feels.</p>
 </div>
-<figure><x-img src="cdc-2.png" alt="Close-ups of cdc.gov cards with callouts magnifying gaps in their rounded corners."><figcaption>A one-line CSS fix for a visible rendering bug.</figcaption></figure>
+<figure><x-img src="cdc-css-corners.png" alt="Close-ups of cdc.gov cards with callouts magnifying gaps in their rounded corners."><figcaption>A one-line CSS fix for a visible rendering bug.</figcaption></figure>
 </section>
 
 <section class="section" aria-labelledby="s-outcome">

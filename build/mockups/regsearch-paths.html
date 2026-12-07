@@ -1,0 +1,17 @@
+<!doctype html><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}body{background:#1E2024;width:1200px;box-sizing:border-box;padding:56px 64px;font-family:'IBM Plex Sans',sans-serif;color:#EDEDEE}
+.row{display:grid;grid-template-columns:110px repeat(3,1fr) 170px;align-items:center;margin:0 0 36px;position:relative}
+.row:last-child{margin-bottom:0}
+.row::before{content:"";position:absolute;left:110px;right:170px;top:50%;height:3px;background:#6B7079;transform:translateY(-50%)}
+.u{background:#EDEDEE;color:#15171A;font-weight:600;font-size:17px;border-radius:10px;height:88px;display:flex;align-items:center;justify-content:center;position:relative;z-index:1}
+.s{justify-self:center;width:176px;height:84px;border:2px solid #6B7079;background:#2A2D33;border-radius:10px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:18px;font-weight:500;line-height:1.25;position:relative;z-index:1}
+.p{background:#8FB4FF;color:#0F1012;border-color:#8FB4FF;width:170px;justify-self:end;font-weight:600}
+.e{visibility:hidden}
+</style>
+<body>
+<div class="row"><div class="u">User 1</div><div class="s">Browse<br>document</div><div class="s">Search<br>documents</div><div class="s e"></div><div class="s p">Print<br>document</div></div>
+<div class="row"><div class="u">User 2</div><div class="s">Search<br>documents</div><div class="s">Browse<br>results</div><div class="s">Search<br>document</div><div class="s p">Print<br>document</div></div>
+<div class="row"><div class="u">User 3</div><div class="s e"></div><div class="s e"></div><div class="s e"></div><div class="s p">Print<br>document</div></div>
+</body>

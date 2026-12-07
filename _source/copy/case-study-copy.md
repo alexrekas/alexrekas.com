@@ -76,7 +76,7 @@ I present designs directly to the state marketplaces and turn their feedback and
 - Services: Product design, Brand, Mobile, Dashboard
 
 **Overview**
-WorkRadar helped employers decide when it was safe to bring people back to the office during COVID-19. Employees and guests answered a short daily health check-in, and managers saw local public-health data and their team's check-ins on one dashboard. I designed the employee app, the manager dashboard and the brand, from first concept through interactive prototype, in 2020–2021. It reached evaluation with a regional bank, then was shelved as restrictions eased.
+WorkRadar helped employers decide when it was safe to bring people back to the office during COVID-19. Employees and guests answered a short daily health check-in, and managers saw their team's check-ins, facility status and staffing on one dashboard. I designed the employee app, the manager dashboard and the brand, from first concept through interactive prototype, in 2020–2021. It reached evaluation with a regional bank, then was shelved as restrictions eased.
 
 **Daily check-in**
 Every morning, employees answer two questions before coming in: have they been in close contact with someone with COVID-19 since their last screening, and do they have any of the listed symptoms. The questions are plain yes-or-no, based on CDC attestation guidance, and a summary lets people review and attest before they submit.
@@ -91,14 +91,12 @@ A check-in is only useful if the answer is obvious from across a lobby. Good to 
 *Images:* Good to Go and Do Not Enter side by side
 
 **Management dashboard**
-Managers needed two pictures at once: what was happening in their community and what was happening on their own team. The dashboard pairs public-health trends for DC, Virginia and Maryland with the organization's screening results, and lists every employee's latest status with filters by facility, status and division.
+Managers needed to know at a glance whether anything needed their attention and whether each facility could stay open. The Overview leads with alerts ranked by severity, then four cards: attestation, facility status, employees by status and employees out. Each shows today's counts and a three-week trend projected a week ahead, against the closure threshold.
 
-Early on, the CEO wanted the employee list as cards. I pushed for a table instead, because managers needed to compare a lot of employees quickly, and a table makes that easy. Cards might have looked nicer, but this was a call to put UX above UI, and the table made it into the final design.
-
-*Images:* Attestation and Public Health panels · Employee table with filters
+*Images:* The Overview (alerts and four status cards) in a browser frame
 
 **On the go**
-Managers aren't always at a desk, so the same overview works on a phone: a response timeline and the day's totals for screenings, symptoms, exposures and no-responses, with the full employee list a tap away.
+Managers aren't always at a desk, so the same Overview works on a phone: alerts come first, and each card collapses to its status bar, with counts and trends a tap away.
 
 *Images:* Phone overview
 
@@ -125,7 +123,7 @@ Vitae 27 is how IdeaCrew's Enroll platform themes three state brands, DC, Maine 
 **One system, three brands**
 Each state has its own brand, but they all run the same product. Maintaining three sets of components would mean every fix happening three times, and the states slowly drifting apart. Instead, the brands differ only in their tokens for color, type and spacing. A fix made once shows up in every market, in light and dark mode.
 
-*Images:* One component in each brand, light and dark (a 3×2 grid) · Token table per brand
+*Images:* One component in each brand, light and dark (a 3×2 grid) · Semantic color roles side by side · Client settings side by side
 
 **From Figma to production**
 The system runs in one line from Figma to Storybook to the Rails components engineers ship. I directed the agent to build that pipeline and the components in it. My job was the part that needs a designer: deciding what each component should do, writing the rules and reviewing every result against the Figma source before it shipped.
@@ -175,6 +173,11 @@ Researchers dig deep into one topic across many documents. Case workers cross-ch
 
 *Images:* (FILL IN: any screens of search within search, bookmarks or document sets)
 
+**Comparing versions**
+Regulations change, and researchers often need to know exactly what changed between two versions of a document. I designed a compare view: pick any two dated versions from a document's history, then read them side by side with the differences highlighted.
+
+*Images:* Version history with two dates selected · The two versions side by side, differences highlighted
+
 **Sign-in**
 The old sign-in page was a small form surrounded by blocks of text on a yellow background. The new one asks only for what's needed, in a single centered card.
 
@@ -187,9 +190,9 @@ I also designed a new RegSearch logo, repositioning the product as a modern rese
 
 ---
 
-## 5. CDC Public Health Law
+## 5. CDC Heuristic Evaluation
 
-**Tagline:** A usability review of cdc.gov's Public Health Law section
+**Tagline:** A usability review of three cdc.gov sites
 
 **Facts**
 - Years: 2020
@@ -199,10 +202,12 @@ I also designed a new RegSearch logo, repositioning the product as a modern rese
 - Services: Heuristic evaluation, Information architecture, Visual review
 
 **Overview**
-In May 2020 I ran a two-week heuristic evaluation of the Public Health Law section of cdc.gov, working with the agency Viscid. The section runs on CDC's sitewide content management design system, so problems found here were likely repeated across the site. I rated every issue by severity, so CDC's team could fix the worst first.
+In May 2020 I ran a two-week heuristic evaluation of three CDC websites (the Public Health Professionals Gateway, the Public Health Associate Program and the Public Health Law Professionals site), working with the agency Viscid. The sites run on CDC's sitewide content management design system, so problems found here were likely repeated across cdc.gov. I rated every issue by severity, so CDC's team could fix the worst first.
 
 **How I evaluated**
-I reviewed each page against eight heuristics: consistency, standardization, cognitive load, navigational effort, aesthetic integrity, information architecture, recognition and linguistic clarity. Each finding was rated low, moderate or high priority by how much it got in the way of someone looking for public health law resources, not how hard it would be to fix.
+I reviewed each page against eight heuristics: consistency, standardization, cognitive load, navigational effort, aesthetic integrity, information architecture, recognition and linguistic clarity. Each finding was rated low, moderate or high priority by how much it got in the way of the people using the sites, not how hard it would be to fix. The report covered 32 findings: 5 that applied across all three sites and 27 on specific pages.
+
+*Images:* One page from the report (PLAW Evaluation #1)
 
 **High priority: pages too dense to scan**
 Long pages packed sections tightly together, with little space between a heading and the content around it, so it was hard to tell where one topic ended and the next began. Splitting long pages and adding space between headings and content would let people find what they came for faster.
@@ -296,6 +301,8 @@ An experience audit of the existing CRM turned up usability problems outside the
 
 **Outcome**
 The client came away with a clear integration plan: a prioritized backlog backed by interactive wireframes, ready for development to build the debt workflow into the existing CRM.
+
+*Images:* The debt home screen
 
 ---
 
