@@ -3,7 +3,7 @@
   "template": "case",
   "title": "Vitae 27",
   "description": "Vitae 27: how IdeaCrew's Enroll platform themes three state brands from one codebase. Alex Rekas built it by directing an AI coding agent, making the design decisions and reviewing every result.",
-  "share": "assets/share/vitae-27.jpg",
+  "share": "assets/share/default.jpg",
   "intro": "Vitae 27 is how IdeaCrew's Enroll platform themes three state brands, DC, Maine and Massachusetts, from one codebase. I built it by directing an AI coding agent: I made the design decisions and reviewed every result, and the agent wrote the code. One token set switches between the three brands in light and dark mode, and every change is checked for accessibility automatically before it reaches a state's marketplace.",
   "role": "Design Lead",
   "company": "IdeaCrew",
@@ -38,9 +38,9 @@
 <h2 id="s-a11y">Accessibility on every change</h2>
 <p>WCAG 2.1 AA checks and visual-regression tests run automatically in CI. If a change breaks contrast, focus states or layout in any brand, it's caught before it reaches a state. That turns accessibility from a review step into something the system enforces on its own.</p>
 </div>
-<div class="pair">
-<figure><x-img src="vitae-ci-run.png" alt="The build-and-check job of a GitHub Actions run, succeeded in 13 minutes 12 seconds, with every step marked complete: building tokens for all themes, a version gate, a WCAG AA contrast gate, design-source, Rails parity, Code Connect and Figma link gates, publishing to Figma Dev Mode and Chromatic, and a story gate that renders every Vitae 27 story and runs axe WCAG 2.1 A/AA checks in all clients and modes." cols="2"><figcaption>Every change is checked before it ships.</figcaption></figure>
-<figure><x-img src="vitae-visual-diff.png" alt="A visual-regression report for the Progress step card in the Massachusetts brand, shown three ways. Baseline: light teal markers for the upcoming Employees and Review and submit steps. Now: those markers are a darker grey and the completed Business Information link is underlined. Difference: the changed progress rail, link underline and two markers are highlighted in red." cols="2"><figcaption>Visual changes get flagged before they reach a state.</figcaption></figure>
+<div class="pair match r-114">
+<figure class="p-black"><x-img src="vitae-ci-run.png" alt="The build-and-check job of a GitHub Actions run, succeeded in 13 minutes 12 seconds, with every step marked complete: building tokens for all themes, a version gate, a WCAG AA contrast gate, design-source, Rails parity, Code Connect and Figma link gates, publishing to Figma Dev Mode and Chromatic, and a story gate that renders every Vitae 27 story and runs axe WCAG 2.1 A/AA checks in all clients and modes." cols="2"><figcaption>Every change is checked before it ships.</figcaption></figure>
+<figure class="p-dark"><x-img src="vitae-visual-diff.png" alt="A visual-regression report for the Progress step card in the Massachusetts brand, shown three ways. Baseline: light teal markers for the upcoming Employees and Review and submit steps. Now: those markers are a darker grey and the completed Business Information link is underlined. Difference: the changed progress rail, link underline and two markers are highlighted in red." cols="2"><figcaption>Visual changes get flagged before they reach a state.</figcaption></figure>
 </div>
 </section>
 

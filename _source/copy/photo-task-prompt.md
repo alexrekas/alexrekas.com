@@ -49,41 +49,5 @@ All four homepage cards are done (Enroll App renders, and photos for WorkRadar, 
 Status key: **Review** = made before the Vitae 27 progress-step update, re-export with the new step indicator; **Add** = empty slot; **Replace** = the current image is the wrong kind, make something new; **Sharper copy** = the right image, export it again bigger. Slots marked "Staged", "Done", "Keep" or "Claude does it" (re-crops my site Claude will handle) are left out of both this list and the PDF.
 
 
-### Enroll App (Priority 1)
-
-- [ ] **Add · Rolling it out**
-  - Caption on the site: “The new employer flow, from the interactive prototype.”
-  - What to make: A screen recording of the new employer prototype in Figma, from Personal Information through Complete, at a steady pace with no cursor wandering.
-  - Now: empty placeholder
-  - Send as: `enroll-flow.mp4 + enroll-flow-poster.png`
-  - Size: MP4 (H.264), 1920 × 1080 or larger, muted, 20–30 seconds, under 5 MB, plus a PNG of the first frame.
-
-### WorkRadar (Priority 1)
-
-- [ ] **Add · A brand for an anxious moment**
-  - Caption on the site: “The employee check-in, from the interactive prototype.”
-  - What to make: A recording of the employee check-in prototype at phone size: Home, the two questions, the summary, then the OK to Enter result.
-  - Now: empty placeholder
-  - Send as: `workradar-checkin.mp4 + poster PNG`
-  - Size: MP4 (H.264), portrait phone size, muted, 20–30 seconds, under 5 MB, plus a PNG of the first frame.
-
-### Major CRE Firm (Priority 2)
-
-- [ ] **Sharper copy · Learning a process nobody knew**
-  - Caption on the site: “Requirements for the debt workflow, gathered into one working document.”
-  - What to make: Shows: A spreadsheet of debt-workflow requirements with columns for each requirement, notes and status. It's 960 px wide but shown 960 px wide, so it's soft. Re-export the same image from the original wireframe file (keep the client name out) at 1920 px wide or more.
-  - Now: `cre-requirements.png`, 960 × 550 px, shown 960 px wide
-  - Send as: `cre-requirements.png`
-  - Size: At least 1920 px wide.
-
-### IdeaCrew Rebrand (Priority 2)
-
-- [ ] **Sharper copy · Research**
-  - Caption on the site: “Six themes to explore, from light to health care.”
-  - What to make: Shows: Four photos for the themes explored: hanging lightbulbs, glowing circuitry, a large ampersand and the Washington Monument. It's 864 px wide but shown 580 px wide, so it's soft. Re-export the same image from the rebrand deck or Figma file at 1160 px wide or more.
-  - Now: `ideacrew-themes.png`, 864 × 868 px, shown 580 px wide
-  - Send as: `ideacrew-themes.png`
-  - Size: At least 1160 px wide.
-
 ## Not for me (my site Claude handles these)
 

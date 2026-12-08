@@ -296,6 +296,8 @@ mark.review { display: inline-block; margin-top: 6px; font-size: 12px; line-heig
   .frame-phone img { border-radius: 24px; }
 }
 .narrow-tall { max-width: 480px; }
+.square-mid { max-width: 760px; }
+.native-960 { max-width: 960px; }
 
 /* work filters (shown only when JavaScript runs) */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 32px; }
@@ -466,3 +468,30 @@ html[data-lens="achroma"] .case picture img, html[data-lens="achroma"] .case vid
 @media (max-width: 760px) { .resume-intro { row-gap: 20px; } .resume-intro > div:last-child { order: -1; } }
 .about-list .resume-body li:first-child { padding-top: 0; }
 .about-list .resume-body ul { list-style: disc; }
+
+/* Same-size rows: images in one row sit in boxes of one shape; leftover space takes the panel color */
+.match picture { display: block; aspect-ratio: var(--r, 3 / 2); }
+.case .match picture img { width: 100%; height: 100%; object-fit: contain; background: var(--panel, var(--tile)); }
+.case .match.cover picture img { object-fit: cover; }
+.r-1x1 { --r: 1; } .r-3x2 { --r: 3 / 2; } .r-4x5 { --r: 4 / 5; } .r-138 { --r: 1.38; } .r-148 { --r: 1.48; }
+.r-114 { --r: 1.14; } .r-091 { --r: 0.91; } .r-231 { --r: 2.31; } .r-065 { --r: 0.65; }
+.p-white { --panel: #FFFFFF; } .p-f2 { --panel: #F2F2F2; } .p-f7 { --panel: #F7FAFD; } .p-dark { --panel: #1E2024; } .p-black { --panel: #000000; } .p-cfm { --panel: #1C1C1C; }
+
+/* A section whose only image is narrow: text on the left, image on the right */
+.section.side { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: 64px; align-items: start; }
+.section.side > .section-text { grid-template-columns: minmax(0, 1fr); margin-bottom: 0; }
+.section.side > .section-text > *, .section.side > .section-text > h2 { grid-column: 1; grid-row: auto; }
+.section.side > figure, .section.side > .phone-row { margin: 0; max-width: none; }
+.section.side > .phone-row { grid-template-columns: minmax(0, 1fr); }
+/* A narrow image among full-width ones lines up with the text column */
+.to-text { margin-left: calc((100% - 64px) / 3 + 64px); max-width: calc((100% - 64px) * 2 / 3); }
+.to-text.tall { max-width: 480px; }
+@media (max-width: 860px) {
+  .section.side { grid-template-columns: minmax(0, 1fr); }
+  .section.side > .section-text { margin-bottom: var(--text-gap); }
+  .to-text { margin-left: 0; max-width: none; }
+}
+
+/* Phone-sized screen recordings */
+.video-phone { max-width: 340px; }
+@media (max-width: 860px) { .video-phone { max-width: 300px; } }

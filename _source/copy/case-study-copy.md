@@ -41,7 +41,7 @@ Each step asks about one thing, and Continue only unlocks once the required fiel
 **Phone first**
 A large share of marketplace users only have a phone, and the old app didn't work on one. Every step of the new flow was designed at phone width first, then expanded for desktop. Fields stack in a single column, the main action stays at the bottom of each step, and nothing needs horizontal scrolling.
 
-*Images:* Three phones: Personal Information, Business Information, Communication · The full seven-screen mobile flow
+*Images:* Three phones: Personal Information, Business Information, Communication
 
 **Eligibility results**
 When an application is finished, the results screen tells people what they qualify for: whether they can shop for plans, and whether they qualify for tax credits or other financial help. In the old version, elements on the screen competed for attention, and the most valuable information sat low on the page or was hidden in an accordion. I reorganized the screen so the results come first, rewrote it in plain language and ended it with one clear next step, so people know what they qualify for and what to do about it.
@@ -51,7 +51,7 @@ When an application is finished, the results screen tells people what they quali
 **Help on every screen**
 People applying for coverage are often stressed, short on time or reading in a second language. Every screen carries a language switch for English, Español and Français, and a help line with a TTY number, so help is never more than a glance away. An "I don't have an SSN" option keeps people without one from getting stuck at a required field, instead of abandoning the application.
 
-*Images:* Language switch open · Help line and TTY in the footer · The "I don't have an SSN" option
+*Images:* Help line, TTY and languages in the footer · The "I don't have an SSN" option
 
 **Accessible by default**
 The audit found federal accessibility violations, so patching screens one at a time wasn't going to work. I built WCAG 2.1 AA and Section 508 requirements into the design system's foundations: color, type, components and every interaction state. Focus, error and disabled states all meet contrast requirements, so any new screen built from the system starts out accessible instead of being fixed later.
@@ -171,7 +171,7 @@ Picking which documents to search used to mean working through a dense table of 
 **Two kinds of research**
 Researchers dig deep into one topic across many documents. Case workers cross-check a specific rule under time pressure. Both used to copy text out or print whole documents to do their jobs. Search within search, document type filters, bookmarks, PDF export and shareable document sets now handle that work inside the tool.
 
-*Images:* (FILL IN: any screens of search within search, bookmarks or document sets)
+*Images:* Task paths through the old tool, all ending in a printout
 
 **Comparing versions**
 Regulations change, and researchers often need to know exactly what changed between two versions of a document. I designed a compare view: pick any two dated versions from a document's history, then read them side by side with the differences highlighted.
@@ -227,7 +227,6 @@ A CSS error left gaps in rounded card corners: a one-line fix with an outsized e
 **Outcome**
 I wasn't involved in implementation, so I can't confirm which recommendations were adopted. On cdc.gov today, many of the patterns I flagged, especially content density and visual hierarchy, appear to have been addressed. The full evaluation is available on request.
 
-(FILL IN: Your resume also lists cdc.gov wireframes aligned with new federal design guidelines, and storyboards for digital content. Were those part of this engagement? If so, they could be a section here.)
 
 ---
 
@@ -263,7 +262,7 @@ TakeCare isn't one campaign; it's an umbrella over many programs. The system ext
 **Imagery**
 Photography mixes stock and associate images to reflect Marriott's global workforce, art-directed to stay warm and uncluttered.
 
-*Images:* (FILL IN: three or four photos from the image library, cropped to one size)
+*Images:* Four photos from the image library: bartender, wok chef, hotel associate, three colleagues
 
 **Brand book and templates**
 A brand book, digital templates, an icon set and a curated image library let Marriott's teams make new materials without starting from scratch.
@@ -294,7 +293,7 @@ No one on the platform side had worked with debt transactions before, so the fir
 **Wireframes tied to the backlog**
 I designed interactive wireframes inside the client's existing design system, and tagged every part of each screen with the backlog item that would build it. A developer could start from any requirement and find exactly where it lived in the design, and a stakeholder could see what each backlog item actually meant on screen.
 
-*Images:* Tagged wireframe · The full set of debt wireframes
+*Images:* Tagged wireframe · Six debt-transaction screens
 
 **Beyond the scope**
 An experience audit of the existing CRM turned up usability problems outside the acquisition work. Those went into the backlog too, giving the client a roadmap for improvements beyond the immediate project.
@@ -327,7 +326,7 @@ I started by mapping themes the brand could draw on: light, development and tech
 **Exploration**
 Shape and font pairing ran through lightning bolts, brackets, interlocking letters and dozens of lightbulbs, each tested against different wordmarks. The strongest directions moved on to color themes, lockups and mockups on shirts, letterhead and mugs.
 
-*Images:* Interlocking I and C marks · Bolts and brackets · Modern bulbs · Color lockups · Four finalist directions
+*Images:* Interlocking I and C marks · Bolts and brackets · Modern bulbs · Color lockups · My four favorite directions
 
 **The decision**
 Leadership's feedback was clear: keep the lightbulb. So the new mark is an evolution, not a revolution. The incandescent bulb, old technology, became a simpler modern outline, and the ampersand inside it became a plus that reads as both “and” and health care. Colors were darkened for higher contrast.
@@ -370,7 +369,7 @@ Text alone couldn't carry the gym's culture, so the design leans on professional
 
 Members said the new homepage felt cleaner and made it easier to find what they needed, though some longtime members needed time to adjust to the change.
 
-*Images:* (FILL IN: two or three photos from the shoot)
+*Images:* Four photos from the shoot, one per theme
 
 ---
 

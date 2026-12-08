@@ -9,7 +9,8 @@ const path = require("path");
 const { chromium } = require("playwright");
 
 const DOCS = path.resolve(__dirname, "..", "docs");
-const BASE = "/alexrekas.com";
+// Preview builds live under /alexrekas.com/ on GitHub Pages; a launched build (docs/CNAME) is served from the domain root.
+const BASE = fs.existsSync(path.join(DOCS, "CNAME")) ? "" : "/alexrekas.com";
 const SHOTS = process.env.SHOTS;
 const TYPES = { ".html": "text/html", ".css": "text/css", ".js": "text/javascript", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".svg": "image/svg+xml", ".woff2": "font/woff2", ".pdf": "application/pdf", ".mp4": "video/mp4", ".txt": "text/plain", ".xml": "application/xml" };
 
@@ -84,6 +85,25 @@ function allPages() {
       const strays = await page.evaluate(() => [...document.querySelectorAll("main > :not(.wrap), body > :not(.skip-link):not(.site-header):not(main):not(.site-footer):not(script):not(.lens):not(.lens-defs)")].map((e) => e.tagName + (e.className ? "." + e.className : "")));
       strays.forEach((s) => issues.push(`element outside the page wrapper: ${s}`));
       if (overflow > 0) issues.push(`horizontal overflow ${overflow}px`);
+      // images that sit side by side in one row must render at the same size
+      const rows = await page.evaluate(() => {
+        const out = [];
+        document.querySelectorAll("main .pair, main .triple, main .quad, main .phone-row").forEach((g) => {
+          const boxes = [...g.querySelectorAll("img")].map((i) => i.getBoundingClientRect()).filter((r) => r.width > 0);
+          const byRow = {};
+          boxes.forEach((r) => { const k = Math.round(r.top / 4); (byRow[k] = byRow[k] || []).push(r); });
+          Object.values(byRow).forEach((row) => {
+            if (row.length < 2) return;
+            const hs = row.map((r) => Math.round(r.height)), ws = row.map((r) => Math.round(r.width));
+            if (Math.max(...hs) - Math.min(...hs) > 2 || Math.max(...ws) - Math.min(...ws) > 2) {
+              const src = g.querySelector("img").currentSrc.split("/").pop();
+              out.push(`${src}: ${ws.map((w, i) => w + "x" + hs[i]).join(" vs ")}`);
+            }
+          });
+        });
+        return out;
+      });
+      rows.forEach((r) => issues.push(`images in one row differ in size (${r})`));
       const broken = await page.evaluate(() => [...document.images].filter((i) => !i.complete || i.naturalWidth === 0).map((i) => i.currentSrc || i.src));
       broken.forEach((b) => issues.push(`broken image ${b}`));
       failed.forEach((f) => issues.push(`404 ${f}`));

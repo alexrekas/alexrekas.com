@@ -3,7 +3,7 @@
   "template": "case",
   "title": "Enroll App",
   "description": "Enroll App: Alex Rekas led the mobile-first, WCAG 2.1 AA and Section 508 compliant redesign of the enrollment experience behind state health insurance marketplaces, now live in Maine's Individual Market.",
-  "share": "assets/share/enroll-app.jpg",
+  "share": "assets/share/default.jpg",
   "intro": "Enroll App runs the health insurance marketplaces for Washington, DC, Maine and Massachusetts. It's where people apply for coverage, find out what help they qualify for, and pick a plan, and where small businesses set up coverage for their employees. The app was built on Bootstrap 3 with no real mobile support, and an accessibility audit found problems serious enough to stop some people with disabilities from enrolling at all. I was design lead on a $1M+ modernization that moved the platform to Bootstrap 4 and 5, and I led the redesign of the enrollment experience on top of it: mobile-first, WCAG 2.1 AA and Section 508 compliant, and built on a new Figma design system. The redesign is live in Maine's Individual Market, and DC's migration is planned for 2026–2027.",
   "role": "Design Lead",
   "company": "IdeaCrew",
@@ -27,12 +27,12 @@
 </div>
 <div class="pair">
 <x-shot src="enroll-employer-communication.png" alt="Step three, Communication: radio buttons for electronic, paper, or both electronic and paper notices." frame="browser" cols="2" caption="Employers choose electronic, paper or both for official notices.">
-<x-shot src="enroll-employer-complete.png" alt="The Complete screen, congratulating the employer and saying an email will follow once the account is confirmed, with a Return Home button." frame="browser" cols="2" caption="A clear finish: a confirmation email follows once the account is approved.">
+<x-shot src="enroll-employer-complete.png" alt="The Complete screen, congratulating the employer and saying an email will follow once the account is confirmed, with a Return Home button." frame="browser" cols="2" caption="A clear finish: an email follows once the account is confirmed.">
 </div>
 <figure>
-<div class="pair before-after">
-<div><p class="kicker">Before</p><x-img src="Enroll-NewEmployer-old.png" alt="The old employer form: Personal Information, Employer Information, office location, phone and notice preferences on one long page, ending in a red Confirm button." cols="2"></div>
-<div><p class="kicker">After</p><x-img src="enroll-employer-personal.png" alt="The redesigned first step: Personal Information only, with a progress rail for the three steps." class="tile" cols="2"></div>
+<div class="pair before-after match r-138">
+<div class="p-f2"><p class="kicker">Before</p><x-img src="Enroll-NewEmployer-old.png" alt="The old employer form: Personal Information, Employer Information, office location, phone and notice preferences on one long page, ending in a red Confirm button." cols="2"></div>
+<div class="p-white"><p class="kicker">After</p><x-img src="enroll-employer-personal.png" alt="The redesigned first step: Personal Information only, with a progress rail for the three steps." class="tile" cols="2"></div>
 </div>
 <figcaption>One long form became three focused steps.</figcaption>
 </figure>
@@ -65,9 +65,9 @@
 <h2 id="s-help">Help on every screen</h2>
 <p>People applying for coverage are often stressed, short on time or reading in a second language. Every screen carries a language switch for English, Español and Français, and a help line with a TTY number, so help is never more than a glance away. An “I don't have an SSN” option keeps people without one from getting stuck at a required field, instead of abandoning the application.</p>
 </div>
-<div class="pair">
-<figure><x-img src="enroll-help-footer.png" alt="The bottom of an Enroll App screen on a phone: a footer with the help line and TTY number, a Get Help button, and a language row reading English, Español and Français." cols="2"></figure>
-<figure><x-img src="enroll-ssn-phone.png" alt="The Personal Information step on a phone: the Social Security No. field is grayed out and no longer required because the I don't have an SSN box is checked, with Previous and Continue to Marketplace buttons below." cols="2"></figure>
+<div class="pair match r-148">
+<figure class="p-dark"><x-img src="enroll-help-footer.png" alt="The bottom of an Enroll App screen on a phone: a footer with the help line and TTY number, a Get Help button, and a language row reading English, Español and Français." cols="2"></figure>
+<figure class="p-dark"><x-img src="enroll-ssn-phone.png" alt="The Personal Information step on a phone: the Social Security No. field is grayed out and no longer required because the I don't have an SSN box is checked, with Previous and Continue to Marketplace buttons below." cols="2"></figure>
 </div>
 </section>
 
@@ -76,19 +76,19 @@
 <h2 id="s-access">Accessible by default</h2>
 <p>The audit found federal accessibility violations, so patching screens one at a time wasn't going to work. I built WCAG 2.1 AA and Section 508 requirements into the design system's foundations: color, type, components and every interaction state. Focus, error and disabled states all meet contrast requirements, so any new screen built from the system starts out accessible instead of being fixed later.</p>
 </div>
-<div class="pair">
-<figure><x-img src="enroll-field-states.png" alt="A First Name field and a button in four states: default with a gray border; focused, with a navy border and a dashed outline around both; error, with a red border, the message Use letters only. and a red Remove Attachment button; and disabled, grayed out." cols="2" class="tile"><figcaption>Focus, error and disabled states meet WCAG 2.1 AA contrast.</figcaption></figure>
-<figure><x-img src="enroll-color-tokens-actions.png" alt="Four color token cards from the design system: action/cta #00884D, action/destructive #A21E1F, action/cta-text #00663A and action/disabled #DBE0E5, each listing its contrast ratio against the page, white, black and the brand colors, with a pass or fail rating for each." cols="2"><figcaption>Accessibility rules live in the system, so new screens inherit them.</figcaption></figure>
+<div class="pair match r-4x5">
+<figure class="p-white"><x-img src="enroll-field-states.png" alt="A First Name field and a button in four states: default with a gray border; focused, with a navy border and a dashed outline around both; error, with a red border, the message Use letters only. and a red Remove Attachment button; and disabled, grayed out." cols="2" class="tile"><figcaption>Focus, error and disabled states meet WCAG 2.1 AA contrast.</figcaption></figure>
+<figure class="p-f7"><x-img src="enroll-color-tokens-actions.png" alt="Four color token cards from the design system: action/cta #00884D, action/destructive #A21E1F, action/cta-text #00663A and action/disabled #DBE0E5, each listing its contrast ratio against the page, white, black and the brand colors, with a pass or fail rating for each." cols="2"><figcaption>Accessibility rules live in the system, so new screens inherit them.</figcaption></figure>
 </div>
 </section>
 
-<section class="section" aria-labelledby="s-rollout">
+<section class="section side" aria-labelledby="s-rollout">
 <div class="section-text">
 <h2 id="s-rollout">Rolling it out</h2>
 <p>I present designs directly to the state marketplaces and turn their feedback and policy requirements into product decisions. Alongside Maine's version, there's an unbranded reference version the other states can adopt with their own branding. DC, the platform's largest deployment, is next, with its migration planned for 2026–2027.</p>
 <p><a href="https://www.figma.com/proto/Fq6XKsasazcH6utUxp9IEp/Enroll-Demo">Open the prototype in Figma <span aria-hidden="true">→</span></a></p>
 </div>
-<div class="figs">
-<x-video name="enroll-prototype" label="20–30 second looping screen recording of the prototype (MP4, muted, under 5 MB)." caption="The new employer flow, from the interactive prototype."></x-video>
+<div class="video-phone">
+<x-video name="enroll-prototype" label="Screen recording of the new employer flow on a phone: Personal Information is filled in, then Business Information scrolls down to its office location, a communication preference is chosen, and the Complete screen confirms the account." caption="The new employer flow, from the interactive prototype."></x-video>
 </div>
 </section>
