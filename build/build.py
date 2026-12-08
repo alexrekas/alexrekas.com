@@ -37,7 +37,7 @@ DOCS = ROOT / "docs"
 SRC_IMAGES = [BUILD / "img-src", ROOT / "_source" / "source-bundle" / "images"]
 OUT_IMG = DOCS / "assets" / "img"
 SITE_URL = "https://alexrekas.com"
-PREVIEW = True  # set False at launch: removes noindex
+PREVIEW = False  # launched: no noindex, site at the domain root
 # Where the site lives on its host. Only used by 404.html, which GitHub serves at any missing path.
 BASE_PATH = "/alexrekas.com/" if PREVIEW else "/"
 
