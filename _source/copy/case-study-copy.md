@@ -34,7 +34,7 @@ Enroll App runs the health insurance marketplaces for Washington, DC, Maine and 
 **New employer sign-up**
 Small businesses used to set up coverage on one long page: their own details, the company's details, office locations and notice preferences, all ending in a red Confirm button. I split it into three short steps, Personal Information, Business Information and Communication, with a progress rail that always shows where you are and what's left.
 
-Each step asks about one thing, and Continue only unlocks once the required fields are done, so nobody reaches the end and finds a list of errors. Owners often need to stop and find a document like their FEIN, so Save & Exit lets them leave and pick up where they left off next time they log in. The last screen says plainly what happens next: a confirmation email once the account is approved.
+Each step asks about one thing, and Continue only unlocks once the required fields are done, so nobody reaches the end and finds a list of errors. Owners often need to stop and find a document like their FEIN, so Save & Exit lets them leave and pick up where they left off next time they log in. The last screen says plainly what happens next: a confirmation email once the account is confirmed.
 
 *Images:* Personal Information (filled in) · Business Information with office location · Communication preferences · Complete screen · Before and after: the old single page beside the new first step
 
@@ -42,6 +42,11 @@ Each step asks about one thing, and Continue only unlocks once the required fiel
 A large share of marketplace users only have a phone, and the old app didn't work on one. Every step of the new flow was designed at phone width first, then expanded for desktop. Fields stack in a single column, the main action stays at the bottom of each step, and nothing needs horizontal scrolling.
 
 *Images:* Three phones: Personal Information, Business Information, Communication
+
+**The flow in motion**
+The prototype walks a new employer through every step on a phone. Continue stays gray until a step's required fields are filled, then turns green. Business Information is the longest step, so it scrolls within the step instead of splitting into extra screens, and the bar under the header fills in as each step is done.
+
+*Images:* The prototype recording · Link: Open the prototype in Figma
 
 **Eligibility results**
 When an application is finished, the results screen tells people what they qualify for: whether they can shop for plans, and whether they qualify for tax credits or other financial help. In the old version, elements on the screen competed for attention, and the most valuable information sat low on the page or was hidden in an accordion. I reorganized the screen so the results come first, rewrote it in plain language and ended it with one clear next step, so people know what they qualify for and what to do about it.
@@ -61,7 +66,7 @@ The audit found federal accessibility violations, so patching screens one at a t
 **Rolling it out**
 I present designs directly to the state marketplaces and turn their feedback and policy requirements into product decisions. Alongside Maine's version, there's an unbranded reference version the other states can adopt with their own branding. DC, the platform's largest deployment, is next, with its migration planned for 2026–2027.
 
-*Images:* The prototype recording (20–30 seconds) · Link: Open the prototype in Figma
+
 
 ---
 
@@ -85,6 +90,13 @@ Not everyone fits the main path. Guests can screen without an account, and anyon
 
 *Images:* Home (last screening and Begin) · Symptoms question · Review and attest · Guest check-in
 
+**Fast or thorough**
+I pushed to give each attestation question its own screen. Answering one thing at a time is harder to rush, so employers would get more accurate answers. Management wanted the whole check-in on three screens, so people could get through it quickly on their way into work.
+
+It was a real trade-off: a check-in people would actually finish every morning, against a slower one that might report more accurately. The three-screen version is what we built, shown here from sign-in to Good to Go.
+
+*Images:* Check-in prototype recording
+
 **A result you can't misread**
 A check-in is only useful if the answer is obvious from across a lobby. Good to Go fills the screen in green with a checkmark and a QR code to show at the door. Do Not Enter fills it in red with an X, then turns to what to do next: CDC resources and a self-isolation date worked out for them.
 
@@ -103,7 +115,7 @@ Managers aren't always at a desk, so the same Overview works on a phone: alerts 
 **A brand for an anxious moment**
 WorkRadar needed to feel calm and trustworthy at a time of real public anxiety. I created the name, logo, color palette and visual language from scratch, outside IdeaCrew's existing design system. The chevron in the wordmark points inward: a return to the workplace, to normalcy, to each other. OK Green and Stop Red carry the two results, so the brand and the product speak the same language.
 
-*Images:* Brand board · Check-in prototype recording
+*Images:* Brand board
 
 ---
 

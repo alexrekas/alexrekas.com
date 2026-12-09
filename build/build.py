@@ -261,6 +261,21 @@ def asset_v(rel):
     p = BUILD / "static" / rel.lstrip("/")
     return hashlib.sha1(p.read_bytes()).hexdigest()[:8] if p.exists() else "0"
 
+def person_ld():
+    """Structured data so search engines can connect the site, the name and the LinkedIn profile."""
+    data = {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Alex Rekas",
+        "url": f"{SITE_URL}/",
+        "jobTitle": "Product Designer and Design Lead",
+        "address": {"@type": "PostalAddress", "addressLocality": "Richmond", "addressRegion": "VA", "addressCountry": "US"},
+        "sameAs": ["https://www.linkedin.com/in/alexrekas"],
+        "knowsAbout": ["Product design", "UX design", "Interaction design", "Design systems",
+                       "Accessibility (WCAG 2.1 AA, Section 508)", "Usability evaluation", "Prototyping", "Brand identity"],
+    }
+    return '<script type="application/ld+json">' + json.dumps(data, separators=(",", ":")) + "</script>\n"
+
 def head(meta):
     url = meta["url"]
     title = meta["title"]
@@ -270,6 +285,7 @@ def head(meta):
     e = lambda s: html.escape(s, quote=True)
     robots = '<meta name="robots" content="noindex">\n' if PREVIEW or meta.get("noindex") else ""
     canonical = f"{SITE_URL}{url}"
+    ld = person_ld() if url in ("/", "/about/", "/resume/") else ""
     # page-specific scripts: the accessibility lens on case studies, plus any listed in metadata
     extra = (["lens.js"] if meta.get("template") == "case" else []) + meta.get("scripts", [])
     extra_tags = "".join(f'\n<script src="/assets/js/{n}?v={asset_v("assets/js/" + n)}" defer></script>' for n in extra)
@@ -281,7 +297,7 @@ def head(meta):
 <title>{e(full_title)}</title>
 <meta name="description" content="{e(desc)}">
 {robots}<link rel="canonical" href="{canonical}">
-<meta property="og:type" content="website">
+{ld}<meta property="og:type" content="website">
 <meta property="og:site_name" content="Alex Rekas">
 <meta property="og:title" content="{e(full_title)}">
 <meta property="og:description" content="{e(desc)}">

@@ -474,7 +474,7 @@ html[data-lens="achroma"] .case picture img, html[data-lens="achroma"] .case vid
 .case .match picture img { width: 100%; height: 100%; object-fit: contain; background: var(--panel, var(--tile)); }
 .case .match.cover picture img { object-fit: cover; }
 .r-1x1 { --r: 1; } .r-3x2 { --r: 3 / 2; } .r-4x5 { --r: 4 / 5; } .r-138 { --r: 1.38; } .r-148 { --r: 1.48; }
-.r-114 { --r: 1.14; } .r-091 { --r: 0.91; } .r-231 { --r: 2.31; } .r-065 { --r: 0.65; }
+.r-114 { --r: 1.14; } .r-088 { --r: 0.879; } .r-082 { --r: 0.82; } .r-091 { --r: 0.91; } .r-231 { --r: 2.31; } .r-065 { --r: 0.65; }
 .p-white { --panel: #FFFFFF; } .p-f2 { --panel: #F2F2F2; } .p-f7 { --panel: #F7FAFD; } .p-dark { --panel: #1E2024; } .p-black { --panel: #000000; } .p-cfm { --panel: #1C1C1C; }
 
 /* A section whose only image is narrow: text on the left, image on the right */
@@ -495,3 +495,6 @@ html[data-lens="achroma"] .case picture img, html[data-lens="achroma"] .case vid
 /* Phone-sized screen recordings */
 .video-phone { max-width: 340px; }
 @media (max-width: 860px) { .video-phone { max-width: 300px; } }
+
+/* Screenshots framed in the standard browser chrome outside a .shot tile */
+.case .frame-browser picture img { border-radius: 0; background: none; }

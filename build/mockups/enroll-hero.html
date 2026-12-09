@@ -1,0 +1,22 @@
+<!doctype html><meta charset="utf-8">
+<style>
+html,body{margin:0}
+body{width:var(--w);height:var(--h);background:#1E2024;position:relative;overflow:hidden}
+.laptop{position:absolute;filter:drop-shadow(0 30px 40px rgba(0,0,0,.55))}
+.laptop img{display:block;width:100%}
+.phone2{position:absolute;filter:drop-shadow(0 30px 45px rgba(0,0,0,.6))}
+.phone2 img{display:block;width:100%}
+.phone{position:absolute;padding:9px;border-radius:44px;background:#0A0A0B;
+  box-shadow:0 0 0 1.5px #3A3D43,0 0 0 3px #141518,0 34px 70px rgba(0,0,0,.6)}
+.phone .scr{position:relative;border-radius:35px;overflow:hidden}
+.phone img{display:block;width:100%}
+.island{position:absolute;top:9px;left:50%;transform:translateX(-50%);width:31%;height:22px;border-radius:12px;background:#0A0A0B}
+</style>
+<div class="laptop"><img src="laptop.png"></div>
+<div class="phone"><div class="scr"><img src="enroll-phone-screen.png"><span class="island"></span></div></div>
+<script>
+const L=JSON.parse(new URLSearchParams(location.search).get('l'));
+document.body.style.setProperty('--w',L.w+'px');document.body.style.setProperty('--h',L.h+'px');
+Object.assign(document.querySelector('.laptop').style,{left:L.lx+'px',top:L.ly+'px',width:L.lw+'px'});
+Object.assign(document.querySelector('.phone').style,{left:L.px+'px',top:L.py+'px',width:(L.pw-18)+'px'});
+</script>
