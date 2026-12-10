@@ -29,7 +29,7 @@ Featured projects run about 450–650 words, like his main case studies. Smaller
 - Services: Product design, Accessibility, Research, Design system
 
 **Overview**
-Enroll App runs the health insurance marketplaces for Washington, DC, Maine and Massachusetts. It's where people apply for coverage, find out what help they qualify for, and pick a plan, and where small businesses set up coverage for their employees. The app was built on Bootstrap 3 with no real mobile support, and an accessibility audit found problems serious enough to stop some people with disabilities from enrolling at all. I was design lead on a $1M+ modernization that moved the platform to Bootstrap 4 and 5, and I led the redesign of the enrollment experience on top of it: mobile-first, WCAG 2.1 AA and Section 508 compliant, and built on a new Figma design system. The redesign is live in Maine's Individual Market, and DC's migration is planned for 2026–2027.
+Enroll App runs the health insurance marketplaces for Washington, DC, Maine and Massachusetts. It's where people apply for coverage, find out what help they qualify for, and pick a plan, and where small businesses set up coverage for their employees. The app was built on Bootstrap 3 with no real mobile support, and an accessibility audit found problems serious enough to stop some people with disabilities from enrolling at all. I was design lead on a $1M+ modernization that moved the platform to Bootstrap 4 and 5, and I led the redesign of the enrollment experience on top of it: 685 screens covering the entire application, mobile-first, WCAG 2.1 AA and Section 508 compliant, and built on a new Figma design system. The redesign is live in Maine's Individual Market, and DC's migration is planned for 2027.
 
 **New employer sign-up**
 Small businesses used to set up coverage on one long page: their own details, the company's details, office locations and notice preferences, all ending in a red Confirm button. I split it into three short steps, Personal Information, Business Information and Communication, with a progress rail that always shows where you are and what's left.
@@ -39,7 +39,7 @@ Each step asks about one thing, and Continue only unlocks once the required fiel
 *Images:* Personal Information (filled in) · Business Information with office location · Communication preferences · Complete screen · Before and after: the old single page beside the new first step
 
 **Phone first**
-A large share of marketplace users only have a phone, and the old app didn't work on one. Every step of the new flow was designed at phone width first, then expanded for desktop. Fields stack in a single column, the main action stays at the bottom of each step, and nothing needs horizontal scrolling.
+About a third of the people using the app in Maine are on a phone. The old app technically worked on one, but screens didn't resize properly, so getting through an application was a struggle. Every step of the new flow was designed at phone width first, then expanded for desktop. Fields stack in a single column, the main action stays at the bottom of each step, and nothing needs horizontal scrolling.
 
 *Images:* Three phones: Personal Information, Business Information, Communication
 
@@ -64,7 +64,7 @@ The audit found federal accessibility violations, so patching screens one at a t
 *Images:* Close-ups of focus, error and disabled field states · Color and type tokens
 
 **Rolling it out**
-I present designs directly to the state marketplaces and turn their feedback and policy requirements into product decisions. Alongside Maine's version, there's an unbranded reference version the other states can adopt with their own branding. DC, the platform's largest deployment, is next, with its migration planned for 2026–2027.
+I present designs to the state marketplaces weekly and turn their feedback and policy requirements into product decisions. Alongside Maine's version, there's an unbranded reference version the other states can adopt with their own branding. DC, the platform's largest deployment, is next, with its migration planned for 2027.
 
 
 
@@ -81,19 +81,19 @@ I present designs directly to the state marketplaces and turn their feedback and
 - Services: Product design, Brand, Mobile, Dashboard
 
 **Overview**
-WorkRadar was designed to help employers decide when it was safe to bring people back to the office during COVID-19. Employees and guests answered a short daily health check-in, and managers saw their team's check-ins, facility status and staffing on one dashboard. I designed the employee app, the manager dashboard and the brand, from first concept through interactive prototype, in 2020–2021. It reached evaluation with a regional bank, then was shelved as restrictions eased.
+WorkRadar was designed to help employers decide when it was safe to bring people back to the office during COVID-19. Employees and guests answered a short daily health check-in, and the person responsible for workplace safety saw check-ins, facility status and staffing on one dashboard. I designed the employee app, the manager dashboard and the brand, from first concept through interactive prototype, in 2020–2021. It reached evaluation with a regional bank, then was shelved as restrictions eased.
 
 **Daily check-in**
 Every morning, employees answer two questions before coming in: have they been in close contact with someone with COVID-19 since their last screening, and do they have any of the listed symptoms. The questions are plain yes-or-no, based on CDC attestation guidance, and a summary lets people review and attest before they submit.
 
-Not everyone fits the main path. Guests can screen without an account, and anyone not working that day can say so and pick a reason, so managers aren't left guessing about missing check-ins. I also wrote a user guide for each role, employees, guests and managers, ahead of rollout.
+Not everyone fits the main path. Guests can screen without an account, and anyone not working that day can say so and pick a reason, so the safety lead isn't left guessing about missing check-ins. I also wrote a user guide for each role, employees, guests and managers, ahead of rollout.
 
 *Images:* Home (last screening and Begin) · Symptoms question · Review and attest · Guest check-in
 
 **Fast or thorough**
 I pushed to give each attestation question its own screen. Answering one thing at a time is harder to rush, so employers would get more accurate answers. Management wanted the whole check-in on three screens, so people could get through it quickly on their way into work.
 
-It was a real trade-off: a check-in people would actually finish every morning, against a slower one that might report more accurately. The three-screen version is what we built, shown here from sign-in to Good to Go.
+Others at the company cared most about completion rates. My case was that completion wasn't really at risk: the check-in was required to come in to work, so anyone who wanted to work would finish it. What could suffer was accuracy, and accurate answers were the whole point, since they were the basis for safety decisions. I'd take a slightly longer form over a less reliable one. It wasn't my call, and the three-screen version is what we built, shown here from sign-in to Good to Go.
 
 *Images:* Check-in prototype recording
 
@@ -103,12 +103,16 @@ A check-in is only useful if the answer is obvious from across a lobby. Good to 
 *Images:* Good to Go and Do Not Enter side by side
 
 **Management dashboard**
-Managers needed to know at a glance whether anything needed their attention and whether each facility could stay open. The Overview leads with alerts ranked by severity, then four cards: attestation, facility status, employees by status and employees out. Each shows today's counts and a three-week trend projected a week ahead, against the closure threshold.
+The safety lead needed to know at a glance whether anything needed attention and whether each facility could stay open. The Overview leads with alerts ranked by severity, then four cards: attestation, facility status, employees by status and employees out. Each shows today's counts and a three-week trend projected a week ahead, against the closure threshold.
+
+The trend looks one week ahead because that's as far as the public COVID data could predict reliably. Alerts are ranked by severity because closing a branch, even for a day, meant real lost revenue, so the first thing a safety lead needed to know was whether any location was at risk.
+
+A check-in asks about someone's health, so the plan was to keep access narrow: only the safety lead would see individual answers, and branches would simply be told when someone couldn't come in that day, likely automatically. A branch manager might see who was cleared to work, but not why someone wasn't. We hadn't finalized permissions before the project was shelved.
 
 *Images:* The Overview (alerts and four status cards) in a browser frame
 
 **On the go**
-Managers aren't always at a desk, so the same Overview works on a phone: alerts come first, and each card collapses to its status bar, with counts and trends a tap away.
+Safety leads aren't always at a desk, so the same Overview works on a phone: alerts come first, and each card collapses to its status bar, with counts and trends a tap away.
 
 *Images:* Phone overview
 
@@ -117,11 +121,17 @@ WorkRadar needed to feel calm and trustworthy at a time of real public anxiety. 
 
 *Images:* Brand board
 
+**What we tested**
+Before the bank evaluation, our team ran test check-ins on each other to get real data into the system. Nobody struggled with the check-in, though five people who built it is a friendly sample. The bigger lesson was on the other side: the dashboard didn't yet bring the most important information up front.
+
+**Looking back**
+WorkRadar was a fun change from the health insurance work I usually do. It lasted only a few months, and we made good progress. Banks were interested, but as COVID eased they were cautious about buying, and talks with a company that wanted to buy the product and resell it never turned into a deal. I sometimes wonder how it would have gone if we could have built and shipped it faster with the AI tools I use today.
+
 ---
 
-## 3. Vitae 27
+## 3. Vitae
 
-**Tagline:** One system for three state marketplace brands, built by directing an AI agent
+**Tagline:** One design system for three state brands
 
 **Facts**
 - Years: 2026–present
@@ -130,10 +140,10 @@ WorkRadar needed to feel calm and trustworthy at a time of real public anxiety. 
 - Services: Product design, AI-assisted building, Accessibility
 
 **Overview**
-Vitae 27 is how IdeaCrew's Enroll platform themes three state brands, DC, Maine and Massachusetts, from one codebase. I built it by directing an AI coding agent: I made the design decisions and reviewed every result, and the agent wrote the code. One token set switches between the three brands in light and dark mode, and every change is checked for accessibility automatically before it reaches a state's marketplace.
+Vitae is the design system built to let IdeaCrew's Enroll platform serve three state brands, DC, Maine and Massachusetts, from one codebase. One token set switches between the brands in light and dark mode, and every change is checked for accessibility before it reaches a state's marketplace. I designed the system and built it by directing an AI coding agent: I made the design decisions and reviewed every result, and the agent wrote the code. The name comes from vitae, Latin for life, which felt right for a design system at a healthcare technology company.
 
 **One system, three brands**
-Each state has its own brand, but they all run the same product. Maintaining three sets of components would mean every fix happening three times, and the states slowly drifting apart. Instead, the brands differ only in their tokens for color, type and spacing. A fix made once shows up in every market, in light and dark mode.
+Each state has its own brand, but they all run the same product. Maintaining three sets of components would mean every fix happening three times, and the states slowly drifting apart. Instead, the brands differ only in their tokens for color, type and spacing. A fix made once shows up in every market, in light and dark mode. Today that's 37 components driven by 879 design tokens, serving three state brands and an unbranded Enroll reference brand, each in light and dark mode. I'd built the system it replaced, by hand, in 2021. That version copied every component for each brand: its Button set alone held 1,025 variants, 205 for each of five brand versions. In Vitae, buttons have 60 variants that every brand shares through variable modes. Across the UI components, hard-coded colors went from 187 to zero, and components with a built-in focus state from 4 to 22. Because everything runs on tokens, I can design a screen once for one state and switch it to another state's brand in a click or two.
 
 *Images:* One component in each brand, light and dark (a 3×2 grid) · Semantic color roles side by side · Client settings side by side
 
@@ -143,7 +153,7 @@ The system runs in one line from Figma to Storybook to the Rails components engi
 *Images:* A Figma component beside its Storybook page
 
 **Accessibility on every change**
-WCAG 2.1 AA checks and visual-regression tests run automatically in CI. If a change breaks contrast, focus states or layout in any brand, it's caught before it reaches a state. That turns accessibility from a review step into something the system enforces on its own.
+WCAG 2.1 AA checks and visual-regression tests run automatically in CI. Every change runs 1,648 contrast checks: 206 color pairings in all eight brand and mode combinations, at 4.5:1 for text and 3:1 for focus rings, borders and icons. Each of the 111 Storybook stories is also compared against approved screenshots. If a change breaks contrast, focus states or layout in any brand, it's caught before it reaches a state. That turns accessibility from a review step into something the system enforces on its own.
 
 *Images:* A CI run with checks passing · A visual-regression diff catching a change
 
@@ -153,7 +163,7 @@ The agent was fast, but it filled gaps with assumptions instead of checking the 
 My judgment mattered most where a check can't decide. In dark mode, the agent's blue turned the buttons almost gray. Of the options, I chose #24487A because it held up in a group of buttons, even though another looked better on its own. I kept bright green for call-to-action buttons only, and rather than add a border to make it work, we found the closest green to the logo that passes contrast with white text: #00884D.
 
 **What's next**
-Vitae 27 now lives in IdeaCrew's own repository, where it will be the foundation for every Enroll market. The goal is to go live in 2027.
+Vitae now lives in IdeaCrew's own repository, where it will be the foundation for every Enroll market. I'll own the system: any proposed change goes through IdeaCrew's architecture review board and me, so nothing reaches a state without a design review. So far, only our lead developer has seen it. I'm presenting it to the review board in early 2027, which is where the first real feedback from engineers will come from. The goal is to go live in 2027.
 
 ---
 
@@ -226,18 +236,21 @@ Long pages packed sections tightly together, with little space between a heading
 
 *Images:* Annotated long pages
 
+**High priority: the most-visited content was hardest to reach**
+On the Public Health Law site, vaccination information was the most visited content, yet the landing page had no direct link to it. A carousel and general modules took the space instead. I recommended putting the most-visited pages on the landing page, and moving the newsletter sign-up into the navigation as a simple form.
+
+*Images:* The Public Health Law landing page with callouts
+
 **Moderate priority: heavy modules**
 On the About page, the office directory's heavy styling competed with the content it was meant to support, and numbers set as images would be hard to update.
 
 *Images:* Annotated About page
 
-**Low priority: small polish**
-A CSS error left gaps in rounded card corners: a one-line fix with an outsized effect on how polished the site feels.
-
-*Images:* Close-ups of the card corners
 
 **Outcome**
-I wasn't involved in implementation, so I can't confirm which recommendations were adopted. On cdc.gov today, many of the patterns I flagged, especially content density and visual hierarchy, appear to have been addressed. The full evaluation is available on request.
+I wasn't involved in implementation, so I can't say which recommendations CDC adopted. The full evaluation is available on request.
+
+A heuristic evaluation is an expert review without users. The next step would be short usability tests on the three landing pages, plus a look at analytics and site search, to confirm the high-priority findings and catch what an expert review misses.
 
 
 ---
@@ -254,7 +267,7 @@ I wasn't involved in implementation, so I can't confirm which recommendations we
 - Services: Brand identity, Art direction, Brand system
 
 **Overview**
-TakeCare is Marriott International's employee health and wellness brand, and engagement was slipping as its workforce grew younger and more global. Working with the agency Perphic, I helped lead a full rebrand: logo, visual identity, photography direction and a brand system for every program under it. Marriott then brought the team back for more internal branding work.
+TakeCare is Marriott International's employee health and wellness brand, and engagement was slipping as its workforce grew younger and more global. Working with the agency Perphic, I led most of the design work on a full rebrand: logo, visual identity, photography direction and a brand system for every program under it. Marriott then brought the team back for more internal branding work.
 
 **The mark**
 The old logo, a green and blue starburst with the tagline "Go.Be.Happy.", read as corporate. The new identity trades that for a lifestyle brand's warmth, putting the weight on "Care." Its three dots stand for TakeCare's three pillars, Me, You+Me and We, and read as an ellipsis: more to come. Lockups work on their own and alongside the Marriott International wordmark, horizontally and stacked.

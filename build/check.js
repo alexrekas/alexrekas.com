@@ -36,7 +36,7 @@ function allPages() {
     for (const e of fs.readdirSync(d, { withFileTypes: true })) {
       const p = path.join(d, e.name);
       if (e.isDirectory()) { if (e.name !== "assets") walk(p); }
-      else if (e.name.endsWith(".html")) {
+      else if (e.name.endsWith(".html") && !/^google[0-9a-f]+\.html$/.test(e.name)) {
         let rel = path.relative(DOCS, p).replace(/\\/g, "/");
         rel = rel === "index.html" ? "" : rel.replace(/index\.html$/, "");
         out.push(rel);
@@ -133,7 +133,7 @@ function allPages() {
   server.close();
   // HTML validity: browsers forgive broken markup, so check it explicitly
   try {
-    require("child_process").execFileSync(path.join(__dirname, "node_modules", ".bin", "html-validate"), ["--config", path.join(__dirname, ".htmlvalidate.json"), path.join(DOCS, "**", "*.html")], { stdio: "pipe" });
+    require("child_process").execFileSync(path.join(__dirname, "node_modules", ".bin", "html-validate"), ["--config", path.join(__dirname, ".htmlvalidate.json"), ...allPages().map((p) => path.join(DOCS, p.endsWith(".html") ? p : p + "index.html"))], { stdio: "pipe" });
     console.log("✓ HTML validates");
   } catch (e) {
     problems++;

@@ -1,0 +1,62 @@
+<!--{
+  "url": "/portfolio/vitae/",
+  "template": "case",
+  "title": "Vitae",
+  "description": "Vitae: how IdeaCrew's Enroll platform themes three state brands from one codebase. Alex Rekas built it by directing an AI coding agent, making the design decisions and reviewing every result.",
+  "share": "assets/share/default.jpg",
+  "intro": "Vitae is the design system built to let IdeaCrew's Enroll platform serve three state brands, DC, Maine and Massachusetts, from one codebase. One token set switches between the brands in light and dark mode, and every change is checked for accessibility before it reaches a state's marketplace. I designed the system and built it by directing an AI coding agent: I made the design decisions and reviewed every result, and the agent wrote the code. The name comes from vitae, Latin for life, which felt right for a design system at a healthcare technology company.",
+  "role": "Design Lead",
+  "company": "IdeaCrew",
+  "team": "Just me, directing an AI coding agent. No engineers worked on the build.",
+  "services": ["Product design", "AI-assisted building", "Accessibility"],
+  "years": "2026–present",
+  "hero": "vitae-hero.png",
+  "hero_alt": "Three phones side by side showing the same Sign In screen in three state brands: Massachusetts Health Connector for Business, DC Health Link in the middle, and coverME.gov.",
+  "next": {"title": "RegSearch", "url": "/portfolio/regsearch/"}
+}-->
+<section class="section" aria-labelledby="s-brands">
+<div class="section-text">
+<h2 id="s-brands">One system, three brands</h2>
+<p>Each state has its own brand, but they all run the same product. Maintaining three sets of components would mean every fix happening three times, and the states slowly drifting apart. Instead, the brands differ only in their tokens for color, type and spacing. A fix made once shows up in every market, in light and dark mode. Today that's 37 components driven by 879 design tokens, serving three state brands and an unbranded Enroll reference brand, each in light and dark mode. I'd built the system it replaced, by hand, in 2021. That version copied every component for each brand: its Button set alone held 1,025 variants, 205 for each of five brand versions. In Vitae, buttons have 60 variants that every brand shares through variable modes. Across the UI components, hard-coded colors went from 187 to zero, and components with a built-in focus state from 4 to 22. Because everything runs on tokens, I can design a screen once for one state and switch it to another state's brand in a click or two.</p>
+</div>
+<div class="figs">
+<figure><x-img src="vitae-modals-3x2.png" alt="The same two modals in the Massachusetts, DC and Maine brands, light mode on top and dark mode below: a Submit your application? confirmation with Go back and Submit application buttons, and a Discard your changes? warning with Go back and Discard changes buttons. The brand colors and typeface change between states; the warning and destructive colors stay the same."><figcaption>One token set, three brands, light and dark.</figcaption></figure>
+<figure><x-img src="vitae-color-roles.png" alt="Semantic color roles compared across MA Health Connector, DC Health Link and CoverME.gov. The brand roles, used for brand backgrounds, borders, focus and active fields, are teal for Massachusetts, navy for DC and slate blue for Maine, and field borders, hover borders, headings and selected backgrounds are tinted to match. Body text, secondary text, strong borders, the focus ring and the page background are the same in all three."><figcaption>Brands differ only in their tokens.</figcaption></figure>
+<figure><x-img src="vitae-client-settings.png" alt="A table comparing client-setting tokens across MA Health Connector, DC Health Link and CoverME.gov. For example, only Massachusetts shows the official-website banner, only Maine shows the County field and the Clear Choice plan filter, DC asks for the quadrant in address line 1 and shows a system-use notice, and each brand has its own help line, tagline and .gov domain."><figcaption>Behavior and copy differences are tokens too, so one codebase serves all three.</figcaption></figure>
+</div>
+</section>
+
+<section class="section" aria-labelledby="s-pipeline">
+<div class="section-text">
+<h2 id="s-pipeline">From Figma to production</h2>
+<p>The system runs in one line from Figma to Storybook to the Rails components engineers ship. I directed the agent to build that pipeline and the components in it. My job was the part that needs a designer: deciding what each component should do, writing the rules and reviewing every result against the Figma source before it shipped.</p>
+</div>
+<figure><x-img src="vitae-architecture.png" alt="Diagram of the Vitae pipeline: Figma variables for each brand feed one token set, then Storybook and the Rails components engineers ship. Every change is checked for WCAG 2.1 AA contrast and focus and for visual regressions in each brand before it reaches the three state marketplaces: Massachusetts Health Connector for Business, DC Health Link and CoverME.gov."><figcaption>One source, checked on every change, shipped to three states.</figcaption></figure>
+<figure><x-img src="vitae-storybook-ramps.png" alt="The Vitae Storybook page Client ramps · EA: primary, secondary and tertiary color ramps, each swatch labeled with its token name and CSS variable, and a Source line linking back to the Vitae variables in Figma."><figcaption>Figma is the source; Storybook shows what ships.</figcaption></figure>
+</section>
+
+<section class="section" aria-labelledby="s-a11y">
+<div class="section-text">
+<h2 id="s-a11y">Accessibility on every change</h2>
+<p>WCAG 2.1 AA checks and visual-regression tests run automatically in CI. Every change runs 1,648 contrast checks: 206 color pairings in all eight brand and mode combinations, at 4.5:1 for text and 3:1 for focus rings, borders and icons. Each of the 111 Storybook stories is also compared against approved screenshots. If a change breaks contrast, focus states or layout in any brand, it's caught before it reaches a state. That turns accessibility from a review step into something the system enforces on its own.</p>
+</div>
+<div class="pair match r-114">
+<figure class="p-black"><x-img src="vitae-ci-run.png" alt="The build-and-check job of a GitHub Actions run, succeeded in 13 minutes 12 seconds, with every step marked complete: building tokens for all themes, a version gate, a WCAG AA contrast gate, design-source, Rails parity, Code Connect and Figma link gates, publishing to Figma Dev Mode and Chromatic, and a story gate that renders every Vitae story and runs axe WCAG 2.1 A/AA checks in all clients and modes." cols="2"><figcaption>Every change is checked before it ships.</figcaption></figure>
+<figure class="p-dark"><x-img src="vitae-visual-diff.png" alt="A visual-regression report for the Progress step card in the Massachusetts brand, shown three ways. Baseline: light teal markers for the upcoming Employees and Review and submit steps. Now: those markers are a darker grey and the completed Business Information link is underlined. Difference: the changed progress rail, link underline and two markers are highlighted in red." cols="2"><figcaption>Visual changes get flagged before they reach a state.</figcaption></figure>
+</div>
+</section>
+
+<section class="section" aria-labelledby="s-agent">
+<div class="section-text">
+<h2 id="s-agent">Directing the agent</h2>
+<p>The agent was fast, but it filled gaps with assumptions instead of checking the source. It told me our buttons had 4px and 8px corners; production used 6px, and I had just moved them to pills. It turned a guideline, aim for one call to action per page, into an automated check that failed pages that genuinely needed two. The instruction I gave most often became: look first. Check the production code, the Figma file or Lookbook before deciding how Enroll looks or behaves.</p>
+<p>My judgment mattered most where a check can't decide. In dark mode, the agent's blue turned the buttons almost gray. Of the options, I chose #24487A because it held up in a group of buttons, even though another looked better on its own. I kept bright green for call-to-action buttons only, and rather than add a border to make it work, we found the closest green to the logo that passes contrast with white text: #00884D.</p>
+</div>
+</section>
+
+<section class="section" aria-labelledby="s-next">
+<div class="section-text">
+<h2 id="s-next">What's next</h2>
+<p>Vitae now lives in IdeaCrew's own repository, where it will be the foundation for every Enroll market. I'll own the system: any proposed change goes through IdeaCrew's architecture review board and me, so nothing reaches a state without a design review. So far, only our lead developer has seen it. I'm presenting it to the review board in early 2027, which is where the first real feedback from engineers will come from. The goal is to go live in 2027.</p>
+</div>
+</section>

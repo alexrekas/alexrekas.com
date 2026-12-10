@@ -147,7 +147,7 @@ Two iPhones side by side, front-facing with a slight fan: **OK To Enter (all gre
 
 **Case study shots:** Home; symptoms question; review and attest; the two result screens; dashboard (Attestation and Public Health panels); employee table with filters; phone overview; brand board; check-in recording.
 
-### Vitae 27
+### Vitae
 
 **Work tile: three phones fanned out, one per state brand.** The same Enroll screen in DC, Maine and Massachusetts colors, front-facing, overlapping, the middle one forward. One shared layout with three different color identities is the whole idea, and it's visually striking.
 

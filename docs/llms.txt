@@ -1,10 +1,10 @@
 # Alex Rekas
 
-> Product designer and design lead in Richmond, VA, working remotely or hybrid. 13+ years designing digital products across healthcare, government, enterprise software and brand work.
+> Product designer and design lead in Richmond, VA, working remotely or hybrid. 13+ years designing digital products, from enterprise software to brand work.
 
 Alex has led design at IdeaCrew since 2020 on Enroll App, the platform behind the health insurance marketplaces for Washington, DC, Maine and Massachusetts, and presents designs directly to the states that run them. Before that, Alex designed enterprise software at Distributed Solutions and worked as a contract designer for clients including Marriott and the CDC.
 
-Alex works embedded with engineers, from audits and research through prototypes and handoff, and builds accessibility in from the start. Alex prototypes every day in Claude and Figma Make, and directs AI coding agents to take designs from Figma into production-ready components, making the design calls and reviewing every result.
+Alex works side by side with engineers, from the first questions and edge cases through the build, with accessibility built in by default. Alex prototypes every day in Claude and Figma Make, and directs AI coding agents to take designs from Figma into production-ready components, making the design calls and reviewing every result.
 
 Alex is drawn to software where the rules are complicated and the stakes are real, and the same problems show up well beyond health insurance: fintech, B2B SaaS and workplace tools.
 
@@ -22,10 +22,10 @@ Contact: ar@alexrekas.com
 
 - [Enroll App](https://alexrekas.com/portfolio/enroll-app/): Alex Rekas led the mobile-first, WCAG 2.1 AA and Section 508 compliant redesign of the enrollment experience behind state health insurance marketplaces, now live in Maine's Individual Market.
 - [WorkRadar](https://alexrekas.com/portfolio/workradar/): A daily health check-in and management dashboard for returning to the office during COVID-19, designed by Alex Rekas from concept through interactive prototype, including the brand.
-- [Vitae 27](https://alexrekas.com/portfolio/vitae-27/): How IdeaCrew's Enroll platform themes three state brands from one codebase. Alex Rekas built it by directing an AI coding agent, making the design decisions and reviewing every result.
+- [Vitae](https://alexrekas.com/portfolio/vitae/): How IdeaCrew's Enroll platform themes three state brands from one codebase. Alex Rekas built it by directing an AI coding agent, making the design decisions and reviewing every result.
 - [RegSearch](https://alexrekas.com/portfolio/regsearch/): Alex Rekas redesigned a legacy, Internet Explorer–only federal procurement regulations tool into a responsive research product with a reading pane three times larger.
 - [CDC Heuristic Evaluation](https://alexrekas.com/portfolio/cdc/): Alex Rekas ran a two-week heuristic evaluation of three CDC websites, rating every issue by severity.
-- [TakeCare](https://alexrekas.com/portfolio/takecare/): With the agency Perphic, Alex Rekas helped lead a full rebrand of Marriott International's employee health and wellness brand: logo, identity, photography direction and a brand system.
+- [TakeCare](https://alexrekas.com/portfolio/takecare/): With the agency Perphic, Alex Rekas led most of the design work on a full rebrand of Marriott International's employee health and wellness brand: logo, identity, photography direction and a brand system.
 - [Major CRE Firm](https://alexrekas.com/portfolio/cre-crm/): Alex Rekas mapped a debt-transaction workflow into an enterprise CRM through stakeholder interviews, interactive wireframes and a prioritized backlog.
 - [CrossFit Metropolis](https://alexrekas.com/portfolio/crossfit-metropolis/): Alex Rekas redesigned a New York City gym's website around the workout of the day, a simple sign-up path and professional photography.
 

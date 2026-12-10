@@ -15,7 +15,7 @@ I'm Alex Rekas, a product designer rebuilding my portfolio site, alexrekas.com. 
    - **Upscaling and re-exports:** older images that are the right content but too small.
    - **Digging through archives:** things I may or may not still have.
 2. **Order by dependency.** For example, the WorkRadar OK to Enter and STOP screens are used on the case study page and the Work tile, so export them first. The same goes for the upscaled RegSearch screen, which the Work tile and hero both need.
-3. **Within that, order by priority:** Priority 1 is the four featured projects (Enroll App, WorkRadar, RegSearch and CDC), the four homepage cards and the Work page tiles. Priority 2 is Vitae 27, TakeCare, the CRE project, IdeaCrew Rebrand and CrossFit. Priority 3 is older work.
+3. **Within that, order by priority:** Priority 1 is the four featured projects (Enroll App, WorkRadar, RegSearch and CDC), the four homepage cards and the Work page tiles. Priority 2 is Vitae, TakeCare, the CRE project, IdeaCrew Rebrand and CrossFit. Priority 3 is older work.
 4. **Each task is a checkbox** with: what to make (specific enough that I don't have to come back and ask), the source (which file, app or screen), the export size, the filename to send it as, and a rough time estimate.
 5. **End with a "send to Claude" checklist:** every filename, so I can tick them off as I hand files over. My site Claude will place them, frame them and check them.
 6. **Flag anything that needs a decision or permission** before I spend time on it. For example: client-owned photos, screenshots of an employer's CI, or a slot to remove if I can't find the material.
@@ -46,7 +46,7 @@ All four homepage cards are done (Enroll App renders, and photos for WorkRadar, 
 
 ## The inventory
 
-Status key: **Review** = made before the Vitae 27 progress-step update, re-export with the new step indicator; **Add** = empty slot; **Replace** = the current image is the wrong kind, make something new; **Sharper copy** = the right image, export it again bigger. Slots marked "Staged", "Done", "Keep" or "Claude does it" (re-crops my site Claude will handle) are left out of both this list and the PDF.
+Status key: **Review** = made before the Vitae progress-step update, re-export with the new step indicator; **Add** = empty slot; **Replace** = the current image is the wrong kind, make something new; **Sharper copy** = the right image, export it again bigger. Slots marked "Staged", "Done", "Keep" or "Claude does it" (re-crops my site Claude will handle) are left out of both this list and the PDF.
 
 
 ## Not for me (my site Claude handles these)
