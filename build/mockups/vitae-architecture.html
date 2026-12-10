@@ -1,0 +1,42 @@
+<!doctype html><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+html,body{margin:0}
+body{background:#1E2024;width:1200px;box-sizing:border-box;padding:56px 64px 60px;font-family:'IBM Plex Sans',sans-serif;color:#EDEDEE}
+.k{font:500 13px/1 'IBM Plex Mono',monospace;letter-spacing:.06em;text-transform:uppercase;color:#A6A8AD;margin:0 0 14px}
+.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:44px;position:relative}
+.flow::before{content:"";position:absolute;left:8%;right:8%;top:62px;height:3px;background:#6B7079}
+.st{position:relative;z-index:1;background:#2A2D33;border:2px solid #6B7079;border-radius:12px;padding:20px 20px 22px;min-height:168px;box-sizing:border-box}
+.st h3{margin:0 0 8px;font-size:21px;font-weight:600}
+.st p{margin:0;font-size:16px;line-height:1.4;color:#C9CBCF}
+.st.src{background:#EDEDEE;border-color:#EDEDEE;color:#15171A}.st.src p{color:#3a3d43}
+.arrow{position:absolute;z-index:2;top:52px;width:0;height:0;border-left:13px solid #6B7079;border-top:11px solid transparent;border-bottom:11px solid transparent}
+.gate{margin:40px 0 0;display:grid;grid-template-columns:minmax(0,1fr);position:relative}
+.gate .bar{background:#8FB4FF;color:#0F1012;border-radius:12px;padding:18px 22px;display:flex;gap:28px;align-items:center;flex-wrap:wrap}
+.gate .bar b{font-size:19px;font-weight:600}
+.gate .bar span{font-size:16px;font-weight:500}
+.down{position:absolute;left:calc(100% - 117px);top:-40px;width:3px;height:40px;background:#6B7079}
+.out{margin:40px 0 0;display:grid;grid-template-columns:repeat(3,1fr);gap:44px;position:relative}
+.out::before{content:"";position:absolute;left:50%;top:-40px;width:3px;height:22px;background:#6B7079}
+.out::after{content:"";position:absolute;left:15.3%;right:15.3%;top:-18px;height:3px;background:#6B7079}
+.m{position:relative;background:#2A2D33;border:2px solid #6B7079;border-radius:12px;padding:16px 18px;text-align:center}
+.m::before{content:"";position:absolute;left:50%;top:-20px;width:3px;height:18px;background:#6B7079}
+.m b{display:block;font-size:19px;font-weight:600}
+.m span{font-size:15px;color:#A6A8AD}
+</style>
+<body>
+<p class="k">One source, three state marketplaces</p>
+<div class="flow">
+  <div class="st src"><h3>Figma</h3><p>Variables for each brand, in light and dark mode. The design source of truth.</p></div>
+  <div class="st"><h3>Tokens</h3><p>One token set. Brands differ only in color, type, spacing and client settings.</p></div>
+  <div class="st"><h3>Storybook</h3><p>Every component, shown in every brand and mode, checked against Figma.</p></div>
+  <div class="st"><h3>Rails components</h3><p>What engineers ship. A fix made once reaches every market.</p></div>
+  <i class="arrow" style="left:calc(25% - 2px)"></i><i class="arrow" style="left:calc(50% + 9px)"></i><i class="arrow" style="left:calc(75% + 20px)"></i>
+</div>
+<div class="gate"><i class="down"></i><div class="bar"><b>Checked on every change</b><span>WCAG 2.1 AA contrast and focus</span><span>Visual regression in each brand</span><span>Fails before it reaches a state</span></div></div>
+<div class="out">
+  <div class="m"><b>Massachusetts</b><span>Health Connector for Business</span></div>
+  <div class="m"><b>Washington, DC</b><span>DC Health Link</span></div>
+  <div class="m"><b>Maine</b><span>CoverME.gov</span></div>
+</div>
+</body>
