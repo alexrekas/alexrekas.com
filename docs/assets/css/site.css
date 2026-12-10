@@ -298,6 +298,9 @@ mark.review { display: inline-block; margin-top: 6px; font-size: 12px; line-heig
 .narrow-tall { max-width: 480px; }
 .square-mid { max-width: 760px; }
 .native-960 { max-width: 960px; }
+/* an image shown at its native width, smaller than the column, sits centered with its caption */
+.case figure.center picture img { margin-inline: auto; }
+.case figure.center figcaption { text-align: center; }
 
 /* work filters (shown only when JavaScript runs) */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 32px; }
@@ -380,16 +383,16 @@ html[data-lens="achroma"] .case picture img, html[data-lens="achroma"] .case vid
 .lens-button {
   display: inline-flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px 0 14px; border-radius: 999px; cursor: pointer;
   font: 500 14px/1 var(--sans); color: var(--text); border: 1px solid rgba(255,255,255,.1);
-  background: rgba(30,32,36,.62); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
+  background: rgba(30,32,36,.9); -webkit-backdrop-filter: blur(24px) saturate(160%); backdrop-filter: blur(24px) saturate(160%);
   box-shadow: 0 10px 30px rgba(0,0,0,.4);
 }
 .lens-button svg { width: 18px; height: 18px; color: var(--muted); }
-.lens-button:hover { background: rgba(46,48,53,.75); }
+.lens-button:hover { background: rgba(46,48,53,.95); }
 .lens-button.is-active { border-color: var(--accent); }
 .lens-button.is-active svg { color: var(--accent); }
 .lens-panel {
   width: min(320px, calc(100vw - 32px)); padding: 18px 16px 16px; border-radius: 22px; border: 1px solid rgba(255,255,255,.09);
-  background: rgba(30,32,36,.72); -webkit-backdrop-filter: blur(40px) saturate(160%); backdrop-filter: blur(40px) saturate(160%);
+  background: rgba(30,32,36,.9); -webkit-backdrop-filter: blur(40px) saturate(160%); backdrop-filter: blur(40px) saturate(160%);
   box-shadow: 0 24px 60px rgba(0,0,0,.5);
 }
 .lens-panel[hidden] { display: none; }

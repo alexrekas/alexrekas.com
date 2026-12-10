@@ -81,12 +81,12 @@ I present designs directly to the state marketplaces and turn their feedback and
 - Services: Product design, Brand, Mobile, Dashboard
 
 **Overview**
-WorkRadar helped employers decide when it was safe to bring people back to the office during COVID-19. Employees and guests answered a short daily health check-in, and managers saw their team's check-ins, facility status and staffing on one dashboard. I designed the employee app, the manager dashboard and the brand, from first concept through interactive prototype, in 2020–2021. It reached evaluation with a regional bank, then was shelved as restrictions eased.
+WorkRadar was designed to help employers decide when it was safe to bring people back to the office during COVID-19. Employees and guests answered a short daily health check-in, and managers saw their team's check-ins, facility status and staffing on one dashboard. I designed the employee app, the manager dashboard and the brand, from first concept through interactive prototype, in 2020–2021. It reached evaluation with a regional bank, then was shelved as restrictions eased.
 
 **Daily check-in**
 Every morning, employees answer two questions before coming in: have they been in close contact with someone with COVID-19 since their last screening, and do they have any of the listed symptoms. The questions are plain yes-or-no, based on CDC attestation guidance, and a summary lets people review and attest before they submit.
 
-Not everyone fits the main path. Guests can screen without an account, and anyone not working that day can say so and pick a reason, so managers aren't left guessing about missing check-ins. I also wrote a user guide for each role, employees, guests and managers, to support rollout.
+Not everyone fits the main path. Guests can screen without an account, and anyone not working that day can say so and pick a reason, so managers aren't left guessing about missing check-ins. I also wrote a user guide for each role, employees, guests and managers, ahead of rollout.
 
 *Images:* Home (last screening and Begin) · Symptoms question · Review and attest · Guest check-in
 
