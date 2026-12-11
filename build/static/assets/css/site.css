@@ -498,6 +498,15 @@ html[data-lens="achroma"] .case picture img, html[data-lens="achroma"] .case vid
 /* Phone-sized screen recordings */
 .video-phone { max-width: 340px; }
 @media (max-width: 860px) { .video-phone { max-width: 300px; } }
+/* Beside text: half the width each, text centered vertically. The recordings are padded with their own
+   background, so the video fills the column as the tile with the phone centered. On phones, crop back to the phone. */
+.section.side:has(> .video-phone) { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: center; }
+.section.side > .video-phone { max-width: none; }
+@media (max-width: 860px) {
+  .section.side:has(> .video-phone) { grid-template-columns: minmax(0, 1fr); }
+  .section.side > .video-phone video { aspect-ratio: 3 / 5; object-fit: cover; max-width: 360px; margin-inline: auto; }
+}
+
 
 /* Screenshots framed in the standard browser chrome outside a .shot tile */
 .case .frame-browser picture img { border-radius: 0; background: none; }
