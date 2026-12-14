@@ -20,7 +20,7 @@ Contact: ar@alexrekas.com
 
 ## Case studies
 
-- [Enroll App](https://alexrekas.com/portfolio/enroll-app/): Alex Rekas led the mobile-first, WCAG 2.1 AA and Section 508 compliant redesign of the enrollment experience behind state health insurance marketplaces, now live in Maine's Individual Market.
+- [Enroll App](https://alexrekas.com/portfolio/enroll-app/): Alex Rekas led the modernization of the enrollment experience behind three state health insurance marketplaces, live in Maine since 2024 and designed to meet WCAG 2.1 AA and Section 508, plus a phone-first next version built on Vitae.
 - [WorkRadar](https://alexrekas.com/portfolio/workradar/): A daily health check-in and management dashboard for returning to the office during COVID-19, designed by Alex Rekas from concept through interactive prototype, including the brand.
 - [Vitae](https://alexrekas.com/portfolio/vitae/): How IdeaCrew's Enroll platform themes three state brands from one codebase. Alex Rekas built it by directing an AI coding agent, making the design decisions and reviewing every result.
 - [RegSearch](https://alexrekas.com/portfolio/regsearch/): Alex Rekas redesigned a legacy, Internet Explorer–only federal procurement regulations tool into a responsive research product with a reading pane three times larger.

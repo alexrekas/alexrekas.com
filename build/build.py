@@ -345,7 +345,9 @@ def case_study(meta, body):
     return (
         '<article class="case">'
         f'<header class="case-intro"><h1>{meta["h1"] if "h1" in meta else meta["title"]}</h1>'
-        f'<div class="case-head"><p class="lede">{meta["intro"]}</p>'
+        '<div class="case-head"><div class="lede-group">'
+        + "".join(f'<p class="lede">{p}</p>' for p in meta["intro"].split("\n\n"))
+        + '</div>'
         f'<dl class="meta">{"".join(rows)}</dl></div></header>'
         f"{hero}{body}{next_html}</article>"
     )

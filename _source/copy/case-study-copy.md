@@ -20,7 +20,7 @@ Featured projects run about 450–650 words, like his main case studies. Smaller
 
 ## 1. Enroll App
 
-**Tagline:** Health coverage enrollment, rebuilt mobile-first
+**Tagline:** Modernizing enrollment for three state marketplaces
 
 **Facts**
 - Years: 2020–present
@@ -29,42 +29,53 @@ Featured projects run about 450–650 words, like his main case studies. Smaller
 - Services: Product design, Accessibility, Research, Design system
 
 **Overview**
-Enroll App runs the health insurance marketplaces for Washington, DC, Maine and Massachusetts. It's where people apply for coverage, find out what help they qualify for, and pick a plan, and where small businesses set up coverage for their employees. The app was built on Bootstrap 3 with no real mobile support, and an accessibility audit found problems serious enough to stop some people with disabilities from enrolling at all. I was design lead on a $1M+ modernization that moved the platform to Bootstrap 4 and 5, and I led the redesign of the enrollment experience on top of it: 685 screens covering the entire application, mobile-first, WCAG 2.1 AA and Section 508 compliant, and built on a new Figma design system. The redesign is live in Maine's Individual Market, and DC's migration is planned for 2027.
+Enroll App runs the health insurance marketplaces for Washington, DC, Maine and Massachusetts. It's where people apply for coverage, find out what help they qualify for, and pick a plan, and where small businesses set up coverage for their employees. The app was built on Bootstrap 3 with no real mobile support, and an accessibility audit found problems serious enough to stop some people with disabilities from enrolling at all. I was design lead on a $1M+ modernization that moved Maine's version to Bootstrap 4: 685 screens covering the entire application, responsive, designed to meet WCAG 2.1 AA and Section 508, and built on a new Figma design system. It's been live in Maine's Individual Market since November 2024.
+
+For what comes next, I've designed a phone-first version on Vitae, the design system I built, which is likely to launch with DC's migration in 2027. The screens on this page are from that version. The hardest problems usually come from regulation: the rules keep changing, and every extra step can cost someone their coverage.
+
+**Designing for a new federal rule**
+A 2025 federal law will require marketplaces to verify people's eligibility before they can get financial help with their premiums. Starting in August 2027, people renewing for 2028 coverage will need to be verified first, and that often means uploading documents and waiting for staff to review them. Every stop is a chance for someone to leave and not come back; the federal government itself expects enrollment to drop by more than 300,000 people a year.
+
+One state has already seen both sides of that trade-off. When people repeatedly reported life changes so they could enroll before anyone checked, the state began reviewing every special enrollment request by hand. That stopped the abuse, but honest applicants now wait longer, so we added an alert telling them their request is being reviewed.
+
+My job was to keep the application as short as possible around that new step. We explored a separate mini-application first, then landed on something simpler: people see last year's answers already filled in for both years and only change what's different. If they need to be verified, they get an email when it's done, and anyone who comes back early sees a screen explaining what they're waiting for and what happens next. The new flow goes live in 2027, so there are no results yet.
+
+**Eligibility results**
+When an application is finished, the results screen tells people what they qualify for: whether they can shop for plans, and whether they qualify for tax credits or other financial help. The redesign kept what the screen says and changed how it's organized. The green button is always the most important next step. For most people that's continuing to plans, so it sits directly under the results. When we need documents first, sending them becomes the green button and shopping moves to a secondary one, because the documents are what unlock financial help. Less common actions, like disputing a result, are grouped under Other actions at the bottom of the page: still there and labeled, but out of the way of the path most people take.
+
+*Images:* Results screen on phone and desktop · The next step after results (plan choice or confirmation)
+
+**Accessible by default**
+The audit found federal accessibility violations, so patching screens one at a time wasn't going to work. I built WCAG 2.1 AA and Section 508 requirements into the design system's foundations: color, type, components and every interaction state. Focus, error and disabled states all meet contrast requirements, so any new screen built from the system starts out with accessible color, type and interaction states instead of being fixed later.
+
+The state's IT department checks the live site for accessibility regularly, with tools like ANDI that show what a screen reader actually gets. The color contrast failures in the latest audit were all on the state's public website, which IdeaCrew doesn't maintain. What it found in the app was in the code: error and status messages that appeared on screen but weren't announced to screen readers, and focus that stayed on the button instead of moving to the field with the error. Those got fixed page by page, so the same pattern kept turning up somewhere else. A design system in Figma can't control how a screen gets built, which is a big part of why I built Vitae: the accessible patterns live in the components engineers ship, from alerts that screen readers announce to focus that moves to an error when it blocks the next step.
+
+*Images:* Close-ups of focus, error and disabled field states · Color and type tokens
+
+**Help on every screen**
+People applying for coverage are often stressed, short on time or reading in a second language. Every screen carries a help line with a TTY number, so help is never more than a glance away, and the next version adds a language switch for English, Español and Français. An "I don't have an SSN" option keeps people without one from getting stuck at a required field, instead of abandoning the application.
+
+*Images:* Help line, TTY and languages in the footer · The "I don't have an SSN" option
 
 **New employer sign-up**
-Small businesses used to set up coverage on one long page: their own details, the company's details, office locations and notice preferences, all ending in a red Confirm button. I split it into three short steps, Personal Information, Business Information and Communication, with a progress rail that always shows where you are and what's left.
+In DC, small businesses still set up coverage on one long page: their own details, the company's details, office locations and notice preferences, all ending in a red Confirm button. As a concept for the next version, I split it into three short steps, Personal Information, Business Information and Communication, with a progress rail that always shows where you are and what's left, then a Review step to check every answer before the account is confirmed.
 
-Each step asks about one thing, and Continue only unlocks once the required fields are done, so nobody reaches the end and finds a list of errors. Owners often need to stop and find a document like their FEIN, so Save & Exit lets them leave and pick up where they left off next time they log in. The last screen says plainly what happens next: a confirmation email once the account is confirmed.
+Each step asks about one thing. Owners often need to stop and find a document like their FEIN, so Save & Exit lets them leave and pick up where they left off next time they log in. The last screen says plainly what happens next: a confirmation email once the account is confirmed.
 
 *Images:* Personal Information (filled in) · Business Information with office location · Communication preferences · Complete screen · Before and after: the old single page beside the new first step
 
 **Phone first**
-About a third of the people using the app in Maine are on a phone. The old app technically worked on one, but screens didn't resize properly, so getting through an application was a struggle. Every step of the new flow was designed at phone width first, then expanded for desktop. Fields stack in a single column, the main action stays at the bottom of each step, and nothing needs horizontal scrolling.
+About a third of the people using the app in Maine are on a phone. The original app technically worked on one, but screens didn't resize properly, so getting through an application was a struggle. The Bootstrap 4 version fixed that: it's responsive, though it was designed for desktop first. The next version starts at phone width instead: every step is designed for a phone, then expanded for desktop. Fields stack in a single column, the main action stays at the bottom of each step, and nothing needs horizontal scrolling.
 
-*Images:* Three phones: Personal Information, Business Information, Communication
+*Images:* Four phones: Personal Information, Business Information, Communication, Review
 
 **The flow in motion**
-The prototype walks a new employer through every step on a phone. Continue stays gray until a step's required fields are filled, then turns green. Business Information is the longest step, so it scrolls within the step instead of splitting into extra screens, and the bar under the header fills in as each step is done.
+The prototype walks a new employer through every step on a phone. Business Information is the longest step, so it scrolls within the step instead of splitting into extra screens, and the bar under the header fills in as each step is done. The last step, Review, lists every answer with an Edit link for each section, so people can check everything before they confirm.
 
 *Images:* The prototype recording · Link: Open the prototype in Figma
 
-**Eligibility results**
-When an application is finished, the results screen tells people what they qualify for: whether they can shop for plans, and whether they qualify for tax credits or other financial help. In the old version, elements on the screen competed for attention, and the most valuable information sat low on the page or was hidden in an accordion. I reorganized the screen so the results come first, rewrote it in plain language and ended it with one clear next step, so people know what they qualify for and what to do about it.
-
-*Images:* Results screen on phone and desktop · The next step after results (plan choice or confirmation)
-
-**Help on every screen**
-People applying for coverage are often stressed, short on time or reading in a second language. Every screen carries a language switch for English, Español and Français, and a help line with a TTY number, so help is never more than a glance away. An "I don't have an SSN" option keeps people without one from getting stuck at a required field, instead of abandoning the application.
-
-*Images:* Help line, TTY and languages in the footer · The "I don't have an SSN" option
-
-**Accessible by default**
-The audit found federal accessibility violations, so patching screens one at a time wasn't going to work. I built WCAG 2.1 AA and Section 508 requirements into the design system's foundations: color, type, components and every interaction state. Focus, error and disabled states all meet contrast requirements, so any new screen built from the system starts out accessible instead of being fixed later.
-
-*Images:* Close-ups of focus, error and disabled field states · Color and type tokens
-
 **Rolling it out**
-I present designs to the state marketplaces weekly and turn their feedback and policy requirements into product decisions. Alongside Maine's version, there's an unbranded reference version the other states can adopt with their own branding. DC, the platform's largest deployment, is next, with its migration planned for 2027.
+I present designs to the state marketplaces weekly and turn their feedback and policy requirements into product decisions. Enroll doesn't get formal user testing, so changes come from the support tickets the state receives and the errors its staff run into. Alongside Maine's version, there's an unbranded reference version the other states can adopt with their own branding. DC, the platform's largest deployment, is next, with its move to Bootstrap 5 already designed and planned for 2027, and Massachusetts is expected to follow about a year later.
 
 
 
@@ -148,12 +159,12 @@ Each state has its own brand, but they all run the same product. Maintaining thr
 *Images:* One component in each brand, light and dark (a 3×2 grid) · Semantic color roles side by side · Client settings side by side
 
 **From Figma to production**
-The system runs in one line from Figma to Storybook to the Rails components engineers ship. I directed the agent to build that pipeline and the components in it. My job was the part that needs a designer: deciding what each component should do, writing the rules and reviewing every result against the Figma source before it shipped.
+The system runs in one line from Figma to Storybook to the HTML and CSS engineers ship. I directed the agent to build that pipeline and the components in it. My job was the part that needs a designer: deciding what each component should do, writing the rules and reviewing every result against the Figma source before it shipped.
 
 *Images:* A Figma component beside its Storybook page
 
 **Accessibility on every change**
-WCAG 2.1 AA checks and visual-regression tests run automatically in CI. Every change runs 1,648 contrast checks: 206 color pairings in all eight brand and mode combinations, at 4.5:1 for text and 3:1 for focus rings, borders and icons. Each of the 111 Storybook stories is also compared against approved screenshots. If a change breaks contrast, focus states or layout in any brand, it's caught before it reaches a state. That turns accessibility from a review step into something the system enforces on its own.
+WCAG 2.1 AA checks and visual-regression tests run automatically in CI. Every change runs 1,648 contrast checks: 206 color pairings in all eight brand and mode combinations, at 4.5:1 for text and 3:1 for focus rings, borders and icons. Each of the 111 Storybook stories is also compared against approved screenshots. If a change breaks contrast, focus states or layout in any brand, it's caught before it reaches a state. That turns accessibility from a review step into something the system enforces on its own. Some problems aren't visual, so they're handled inside the components themselves. Error alerts interrupt a screen reader right away, while info, success and warning messages wait for a pause, and loading spinners, search result counts and upload progress announce themselves too. When an error blocks the next step, Vitae's guidance is to move focus to the alert, as the log-in pattern does. Both answer findings that kept coming back in the state's accessibility audits of the live site.
 
 *Images:* A CI run with checks passing · A visual-regression diff catching a change
 

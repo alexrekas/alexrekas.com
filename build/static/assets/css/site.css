@@ -137,6 +137,7 @@ figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--m
 /* intro left, project facts right */
 .case-head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 32px 64px; align-items: start; }
 .lede { font-size: 19px; color: #D4D6DA; margin: 0; }
+.lede-group .lede + .lede { margin-top: 1em; }
 .meta { margin: 0; display: grid; row-gap: 14px; }
 .meta > div { display: grid; grid-template-columns: 96px minmax(0, 1fr); column-gap: 20px; align-items: baseline; }
 .meta dd { margin: 0; }
@@ -152,6 +153,7 @@ figcaption { margin-top: 12px; font-size: 15px; line-height: 1.5; color: var(--m
 .section-text p { font-size: 19px; line-height: 1.6; color: var(--text-2); }
 .figs { display: flex; flex-direction: column; gap: 40px; }
 .pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 460px), 1fr)); gap: 40px; }
+.pair.stack { grid-template-columns: minmax(0, 1fr); }
 .triple { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); gap: 24px; }
 
 .next-project { padding-top: 128px; }
@@ -510,3 +512,9 @@ html[data-lens="achroma"] .case picture img, html[data-lens="achroma"] .case vid
 
 /* Screenshots framed in the standard browser chrome outside a .shot tile */
 .case .frame-browser picture img { border-radius: 0; background: none; }
+
+/* before/after maps: numbered markers tie parts of one image to another */
+.mapped { position: relative; }
+.step-mark { position: absolute; left: -14px; z-index: 1; transform: translateY(-50%); width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--bg); font: 600 14px/28px var(--font-mono, ui-monospace, monospace); text-align: center; box-shadow: 0 0 0 3px var(--bg); }
+.step-band { position: absolute; left: -2px; z-index: 1; width: 4px; border-radius: 2px; background: var(--accent); }
+@media (max-width: 860px) { .step-mark { left: -10px; width: 24px; height: 24px; line-height: 24px; font-size: 13px; } }

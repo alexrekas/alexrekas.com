@@ -2,9 +2,9 @@
   "url": "/portfolio/enroll-app/",
   "template": "case",
   "title": "Enroll App",
-  "description": "Enroll App: Alex Rekas led the mobile-first, WCAG 2.1 AA and Section 508 compliant redesign of the enrollment experience behind state health insurance marketplaces, now live in Maine's Individual Market.",
+  "description": "Enroll App: Alex Rekas led the modernization of the enrollment experience behind three state health insurance marketplaces, live in Maine since 2024 and designed to meet WCAG 2.1 AA and Section 508, plus a phone-first next version built on Vitae.",
   "share": "assets/share/default.jpg",
-  "intro": "Enroll App runs the health insurance marketplaces for Washington, DC, Maine and Massachusetts. It's where people apply for coverage, find out what help they qualify for, and pick a plan, and where small businesses set up coverage for their employees. The app was built on Bootstrap 3 with no real mobile support, and an accessibility audit found problems serious enough to stop some people with disabilities from enrolling at all. I was design lead on a $1M+ modernization that moved the platform to Bootstrap 4 and 5, and I led the redesign of the enrollment experience on top of it: 685 screens covering the entire application, mobile-first, WCAG 2.1 AA and Section 508 compliant, and built on a new Figma design system. The redesign is live in Maine's Individual Market, and DC's migration is planned for 2027.",
+  "intro": "Enroll App runs the health insurance marketplaces for Washington, DC, Maine and Massachusetts. It's where people apply for coverage, find out what help they qualify for, and pick a plan, and where small businesses set up coverage for their employees. The app was built on Bootstrap 3 with no real mobile support, and an accessibility audit found problems serious enough to stop some people with disabilities from enrolling at all. I was design lead on a $1M+ modernization that moved Maine's version to Bootstrap 4: 685 screens covering the entire application, responsive, designed to meet WCAG 2.1 AA and Section 508, and built on a new Figma design system. It's been live in Maine's Individual Market since November 2024.\n\nFor what comes next, I've designed a phone-first version on Vitae, the design system I built, which is likely to launch with DC's migration in 2027. The screens on this page are from that version. The hardest problems usually come from regulation: the rules keep changing, and every extra step can cost someone their coverage.",
   "role": "Design Lead",
   "company": "IdeaCrew",
   "team": "Only designer at a roughly 70-person company that builds Enroll; I report to the lead developer and meet with the states weekly.",
@@ -14,79 +14,37 @@
   "hero_alt": "The redesigned Personal Information step on a laptop, with a five-step progress rail on the left, and the same step on a phone in front of it.",
   "next": {"title": "WorkRadar", "url": "/portfolio/workradar/"}
 }-->
-<section class="section" aria-labelledby="s-employer">
+<section class="section" aria-labelledby="s-rule">
 <div class="section-text">
-<h2 id="s-employer">New employer sign-up</h2>
-<p>Small businesses used to set up coverage on one long page: their own details, the company's details, office locations and notice preferences, all ending in a red Confirm button. I split it into three short steps, Personal Information, Business Information and Communication, with a progress rail that always shows where you are and what's left.</p>
-<p>Each step asks about one thing, and Continue only unlocks once the required fields are done, so nobody reaches the end and finds a list of errors. Owners often need to stop and find a document like their FEIN, so Save &amp; Exit lets them leave and pick up where they left off next time they log in. The last screen says plainly what happens next: a confirmation email once the account is confirmed.</p>
-</div>
-<div class="figs">
-<figure><x-img src="enroll-context-photo.jpg" alt="A small business owner at a kitchen table, typing on a laptop that shows the Enroll App Employee Roster screen, with a coffee mug, reading glasses and papers beside it."><figcaption>A small business owner adding employees on the Employee Roster screen.</figcaption></figure>
-<div class="pair">
-<x-shot src="enroll-employer-personal.png" alt="Step one, Personal Information: first and last name, date of birth, email and phone, with Cancel and Continue to Business Info buttons." frame="browser" cols="2" caption="Step one asks only for the account holder's details.">
-<x-shot src="enroll-employer-business.png" alt="Step two, Business Information: legal name, DBA, FEIN, entity kind and office location fields." frame="browser" cols="2" caption="Legal name, FEIN, entity type and office locations get a step of their own.">
+<h2 id="s-rule">Designing for a new federal rule</h2>
+<p>A 2025 federal law will require marketplaces to verify people's eligibility before they can get financial help with their premiums. Starting in August 2027, people renewing for 2028 coverage will need to be verified first, and that often means uploading documents and waiting for staff to review them. Every stop is a chance for someone to leave and not come back; the federal government itself expects enrollment to drop by more than 300,000 people a year.</p>
+<p>One state has already seen both sides of that trade-off. When people repeatedly reported life changes so they could enroll before anyone checked, the state began reviewing every special enrollment request by hand. That stopped the abuse, but honest applicants now wait longer, so we added an alert telling them their request is being reviewed.</p>
+<p>My job was to keep the application as short as possible around that new step. We explored a separate mini-application first, then landed on something simpler: people see last year's answers already filled in for both years and only change what's different. If they need to be verified, they get an email when it's done, and anyone who comes back early sees a screen explaining what they're waiting for and what happens next. The new flow goes live in 2027, so there are no results yet.</p>
 </div>
 <div class="pair">
-<x-shot src="enroll-employer-communication.png" alt="Step three, Communication: radio buttons for electronic, paper, or both electronic and paper notices." frame="browser" cols="2" caption="Employers choose electronic, paper or both for official notices.">
-<x-shot src="enroll-employer-complete.png" alt="The Complete screen, congratulating the employer and saying an email will follow once the account is confirmed, with a Return Home button." frame="browser" cols="2" caption="A clear finish: an email follows once the account is confirmed.">
+<figure><x-img src="enroll-renewal-income-phone.png" alt="The renewal review on a phone: the Income section lists each household member's 2027 income, then the same amounts again under 2028 Expected Income, already filled in." cols="2"><figcaption>Last year's answers, filled in for both years.</figcaption></figure>
+<figure><x-img src="enroll-renewal-confirm-phone.png" alt="Further down the same review: the question Is all the information listed above accurate for both 2027 and 2028?, with Yes, I confirm the information above is accurate selected, and No, I need to update the information." cols="2"><figcaption>One question: is it all still accurate?</figcaption></figure>
 </div>
-<figure>
-<div class="pair before-after match r-138">
-<div class="p-f2"><p class="kicker">Before</p><x-img src="Enroll-NewEmployer-old.png" alt="The old employer form: Personal Information, Employer Information, office location, phone and notice preferences on one long page, ending in a red Confirm button." cols="2"></div>
-<div class="p-white"><p class="kicker">After</p><x-img src="enroll-employer-personal.png" alt="The redesigned first step: Personal Information only, with a progress rail for the three steps." class="tile" cols="2"></div>
-</div>
-<figcaption>One long form became three focused steps.</figcaption>
-</figure>
-</div>
-</section>
 
-<section class="section" aria-labelledby="s-phone">
-<div class="section-text">
-<h2 id="s-phone">Phone first</h2>
-<p>About a third of the people using the app in Maine are on a phone. The old app technically worked on one, but screens didn't resize properly, so getting through an application was a struggle. Every step of the new flow was designed at phone width first, then expanded for desktop. Fields stack in a single column, the main action stays at the bottom of each step, and nothing needs horizontal scrolling.</p>
-</div>
-<div class="figs">
-<figure><x-img src="enroll-employer-mobile-steps.png" alt="Three phones showing the Personal Information, Business Information and Communication steps, each labeled Step 1, 2 or 3 of 3, with fields stacked in a single column."><figcaption>The same three steps, designed for phone first.</figcaption></figure>
-</div>
-</section>
-
-<section class="section side" aria-labelledby="s-motion">
-<div class="section-text">
-<h2 id="s-motion">The flow in motion</h2>
-<p>The prototype walks a new employer through every step on a phone. Continue stays gray until a step's required fields are filled, then turns green. Business Information is the longest step, so it scrolls within the step instead of splitting into extra screens, and the bar under the header fills in as each step is done.</p>
-<p><a href="https://www.figma.com/proto/Fq6XKsasazcH6utUxp9IEp/Enroll-Demo">Open the prototype in Figma <span aria-hidden="true">→</span></a></p>
-</div>
-<div class="video-phone">
-<x-video name="enroll-prototype" label="Screen recording of the new employer flow on a phone: Personal Information is filled in, then Business Information scrolls down to its office location, a communication preference is chosen, and the Complete screen confirms the account." caption="The new employer flow, from the interactive prototype."></x-video>
-</div>
 </section>
 
 <section class="section" aria-labelledby="s-results">
 <div class="section-text">
 <h2 id="s-results">Eligibility results</h2>
-<p>When an application is finished, the results screen tells people what they qualify for: whether they can shop for plans, and whether they qualify for tax credits or other financial help. In the old version, elements on the screen competed for attention, and the most valuable information sat low on the page or was hidden in an accordion. I reorganized the screen so the results come first, rewrote it in plain language and ended it with one clear next step, so people know what they qualify for and what to do about it.</p>
+<p>When an application is finished, the results screen tells people what they qualify for: whether they can shop for plans, and whether they qualify for tax credits or other financial help. The redesign kept what the screen says and changed how it's organized. The green button is always the most important next step. For most people that's continuing to plans, so it sits directly under the results. When we need documents first, sending them becomes the green button and shopping moves to a secondary one, because the documents are what unlock financial help. Less common actions, like disputing a result, are grouped under Other actions at the bottom of the page: still there and labeled, but out of the way of the path most people take.</p>
 </div>
 <div class="pair">
-<figure><x-img src="enroll-eligibility-phone.png" alt="The Eligibility Results step on a phone: a Qualifies for a Plan with Financial Assistance heading listing Chris Smith and Emily Smith, then Next Steps with a green Continue to Shop for Plans button and a Return to Account Home button." cols="2"><figcaption>Results first, in plain language.</figcaption></figure>
+<figure><x-img src="enroll-eligibility-phone.png" alt="The Eligibility Results step on a phone: a Qualifies for a Plan with Financial Assistance heading listing Chris Smith and Emily Smith, then Next Steps with a green Continue to Shop for Plans button and a Return to Account Home button." cols="2"><figcaption>The results, then one green next step.</figcaption></figure>
 <figure><x-img src="enroll-household-phone.png" alt="The next step on a phone, Step 1 of 4: Household. A Who needs health coverage? list with Chris Smith and Emily Smith checked, then a green Continue to Choose a Plan button and a Return Home button." cols="2"><figcaption>One clear next step.</figcaption></figure>
 </div>
-</section>
-
-<section class="section" aria-labelledby="s-help">
-<div class="section-text">
-<h2 id="s-help">Help on every screen</h2>
-<p>People applying for coverage are often stressed, short on time or reading in a second language. Every screen carries a language switch for English, Español and Français, and a help line with a TTY number, so help is never more than a glance away. An “I don't have an SSN” option keeps people without one from getting stuck at a required field, instead of abandoning the application.</p>
-</div>
-<div class="pair match r-148">
-<figure class="p-dark"><x-img src="enroll-help-footer.png" alt="The bottom of an Enroll App screen on a phone: a footer with the help line and TTY number, a Get Help button, and a language row reading English, Español and Français." cols="2"></figure>
-<figure class="p-dark"><x-img src="enroll-ssn-phone.png" alt="The Personal Information step on a phone: the Social Security No. field is grayed out and no longer required because the I don't have an SSN box is checked, with Previous and Continue to Marketplace buttons below." cols="2"></figure>
-</div>
+<x-shot src="enroll-eligibility-documents.png" alt="Eligibility Results on desktop when documents are needed: Mary and Luke Adams qualify for help paying for coverage; a blue notice lists the citizenship and income documents to send; Continue to Send Documents is the green button, with Continue to Shop for Plans and Return to Account Home as outline buttons; Other Actions sits closed at the bottom." frame="browser" caption="When documents are needed, sending them becomes the green button; Other actions stays closed at the bottom.">
 </section>
 
 <section class="section" aria-labelledby="s-access">
 <div class="section-text">
 <h2 id="s-access">Accessible by default</h2>
-<p>The audit found federal accessibility violations, so patching screens one at a time wasn't going to work. I built WCAG 2.1 AA and Section 508 requirements into the design system's foundations: color, type, components and every interaction state. Focus, error and disabled states all meet contrast requirements, so any new screen built from the system starts out accessible instead of being fixed later.</p>
+<p>The audit found federal accessibility violations, so patching screens one at a time wasn't going to work. I built WCAG 2.1 AA and Section 508 requirements into the design system's foundations: color, type, components and every interaction state. Focus, error and disabled states all meet contrast requirements, so any new screen built from the system starts out with accessible color, type and interaction states instead of being fixed later.</p>
+<p>The state's IT department checks the live site for accessibility regularly, with tools like ANDI that show what a screen reader actually gets. The color contrast failures in the latest audit were all on the state's public website, which IdeaCrew doesn't maintain. What it found in the app was in the code: error and status messages that appeared on screen but weren't announced to screen readers, and focus that stayed on the button instead of moving to the field with the error. Those got fixed page by page, so the same pattern kept turning up somewhere else. A design system in Figma can't control how a screen gets built, which is a big part of why I built Vitae: the accessible patterns live in the components engineers ship, from alerts that screen readers announce to focus that moves to an error when it blocks the next step.</p>
 </div>
 <div class="pair match r-4x5">
 <figure class="p-white"><x-img src="enroll-field-states.png" alt="A First Name field and a button in four states: default with a gray border; focused, with a navy border and a dashed outline around both; error, with a red border, the message Use letters only. and a red Remove Attachment button; and disabled, grayed out." cols="2" class="tile"><figcaption>Focus, error and disabled states meet WCAG 2.1 AA contrast.</figcaption></figure>
@@ -94,9 +52,59 @@
 </div>
 </section>
 
+<section class="section" aria-labelledby="s-help">
+<div class="section-text">
+<h2 id="s-help">Help on every screen</h2>
+<p>People applying for coverage are often stressed, short on time or reading in a second language. Every screen carries a help line with a TTY number, so help is never more than a glance away, and the next version adds a language switch for English, Español and Français. An “I don't have an SSN” option keeps people without one from getting stuck at a required field, instead of abandoning the application.</p>
+</div>
+<div class="pair match r-148">
+<figure class="p-dark"><x-img src="enroll-help-footer.png" alt="The bottom of an Enroll App screen on a phone: a footer with the help line and TTY number, a Get Help button, and a language row reading English, Español and Français." cols="2"></figure>
+<figure class="p-dark"><x-img src="enroll-ssn-phone.png" alt="The Personal Information step on a phone: the Social Security No. field is grayed out and no longer required because the I don't have an SSN box is checked, with Previous and Continue to Marketplace buttons below." cols="2"></figure>
+</div>
+</section>
+
+<section class="section" aria-labelledby="s-employer">
+<div class="section-text">
+<h2 id="s-employer">New employer sign-up</h2>
+<p>In DC, small businesses still set up coverage on one long page: their own details, the company's details, office locations and notice preferences, all ending in a red Confirm button. As a concept for the next version, I split it into three short steps, Personal Information, Business Information and Communication, with a progress rail that always shows where you are and what's left, then a Review step to check every answer before the account is confirmed.</p>
+<p>Each step asks about one thing. Owners often need to stop and find a document like their FEIN, so Save &amp; Exit lets them leave and pick up where they left off next time they log in. The last screen says plainly what happens next: a confirmation email once the account is confirmed.</p>
+</div>
+<div class="figs">
+<figure><x-img src="enroll-context-photo.jpg" alt="A small business owner at a kitchen table, typing on a laptop that shows the Enroll App Employee Roster screen, with a coffee mug, reading glasses and papers beside it."><figcaption>A small business owner adding employees on the Employee Roster screen.</figcaption></figure>
+<figure>
+<div class="pair before-after">
+<div><p class="kicker">Before: DC today, one page</p><div class="mapped"><span class="step-band" style="top:17.9%;height:15.6%" aria-hidden="true"></span><span class="step-band" style="top:35%;height:46.4%" aria-hidden="true"></span><span class="step-band" style="top:82%;height:12%" aria-hidden="true"></span><span class="step-mark" style="top:25.7%" aria-hidden="true">1</span><span class="step-mark" style="top:58.2%" aria-hidden="true">2</span><span class="step-mark" style="top:88%" aria-hidden="true">3</span><x-img src="enroll-employer-old-full.png" alt="The whole DC Health Link employer form on one page, marked in three parts: 1, Personal Information; 2, Employer Information with office location and phone; 3, notice preference, a reCAPTCHA and a red Confirm button." cols="2"></div></div>
+<div><p class="kicker">After: three steps</p><div class="mapped"><span class="step-mark" style="top:14.9%" aria-hidden="true">1</span><span class="step-mark" style="top:50%" aria-hidden="true">2</span><span class="step-mark" style="top:85.1%" aria-hidden="true">3</span><x-img src="enroll-employer-steps-stack.png" alt="The same questions as three steps, marked to match: 1, Personal Information with five fields; 2, Business Information with legal name, DBA, FEIN, entity kind and office location; 3, Communication, a choice of electronic, paper or both." cols="2"></div></div>
+</div>
+<figcaption>Each part of the old page became its own step.</figcaption>
+</figure>
+</div>
+</section>
+
+<section class="section" aria-labelledby="s-phone">
+<div class="section-text">
+<h2 id="s-phone">Phone first</h2>
+<p>About a third of the people using the app in Maine are on a phone. The original app technically worked on one, but screens didn't resize properly, so getting through an application was a struggle. The Bootstrap 4 version fixed that: it's responsive, though it was designed for desktop first. The next version starts at phone width instead: every step is designed for a phone, then expanded for desktop. Fields stack in a single column, the main action stays at the bottom of each step, and nothing needs horizontal scrolling.</p>
+</div>
+<div class="figs">
+<figure><x-img src="enroll-employer-mobile-steps.png" alt="Four phones showing the Personal Information, Business Information, Communication and Review steps, labeled Step 1 to 4 of 4, with fields stacked in a single column and Continue at the bottom of each step."><figcaption>The same steps, plus Review, designed for phone first.</figcaption></figure>
+</div>
+</section>
+
+<section class="section side" aria-labelledby="s-motion">
+<div class="section-text">
+<h2 id="s-motion">The flow in motion</h2>
+<p>The prototype walks a new employer through every step on a phone. Business Information is the longest step, so it scrolls within the step instead of splitting into extra screens, and the bar under the header fills in as each step is done. The last step, Review, lists every answer with an Edit link for each section, so people can check everything before they confirm.</p>
+<p><a href="https://www.figma.com/proto/Fq6XKsasazcH6utUxp9IEp/Enroll-Demo">Open the prototype in Figma <span aria-hidden="true">→</span></a></p>
+</div>
+<div class="video-phone">
+<x-video name="enroll-prototype" label="Screen recording of the new employer flow on a phone: Personal Information is filled in, then Business Information scrolls down to its office location, a communication preference is chosen, and the Complete screen confirms the account." caption="The new employer flow, from the interactive prototype."></x-video>
+</div>
+</section>
+
 <section class="section" aria-labelledby="s-rollout">
 <div class="section-text">
 <h2 id="s-rollout">Rolling it out</h2>
-<p>I present designs to the state marketplaces weekly and turn their feedback and policy requirements into product decisions. Alongside Maine's version, there's an unbranded reference version the other states can adopt with their own branding. DC, the platform's largest deployment, is next, with its migration planned for 2027.</p>
+<p>I present designs to the state marketplaces weekly and turn their feedback and policy requirements into product decisions. Enroll doesn't get formal user testing, so changes come from the support tickets the state receives and the errors its staff run into. Alongside Maine's version, there's an unbranded reference version the other states can adopt with their own branding. DC, the platform's largest deployment, is next, with its move to Bootstrap 5 already designed and planned for 2027, and Massachusetts is expected to follow about a year later.</p>
 </div>
 </section>
