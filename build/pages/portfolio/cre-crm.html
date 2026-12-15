@@ -2,6 +2,7 @@
   "url": "/portfolio/cre-crm/",
   "template": "case",
   "title": "Major CRE Firm",
+  "hook": "Designing a workflow nobody on the team knew",
   "description": "Major CRE Firm: Alex Rekas mapped a debt-transaction workflow into an enterprise CRM through stakeholder interviews, interactive wireframes and a prioritized backlog.",
   "share": "assets/share/default.jpg",
   "intro": "A major commercial real estate firm had just acquired a company that specialized in debt transactions, and needed that business's workflow inside its custom CRM, which was never built for it. Over five months with the consultancy Main Digital, I learned the debt process through interviews with stakeholders and the development team, then turned it into interactive wireframes and a prioritized backlog the team could build from.",
@@ -15,7 +16,21 @@
 <h2 id="s-learn">Learning a process nobody knew</h2>
 <p>No one on the platform side had worked with debt transactions before, so the first job was understanding them. I interviewed the acquired company's stakeholders about how deals actually move, and the existing development team about what the CRM could already do. Every requirement went into one working document, so the business and the developers were reading from the same list.</p>
 </div>
-<figure class="native-960"><x-img src="cre-requirements.png" alt="A spreadsheet of debt-workflow requirements with columns for each requirement, notes and status."><figcaption>Requirements for the debt workflow, gathered into one working document.</figcaption></figure>
+<figure class="req">
+<div class="req-scroll" role="region" aria-labelledby="req-cap" tabindex="0">
+<table class="req-table">
+<thead><tr><th scope="col">Backlog item</th><th scope="col">User story</th><th scope="col">Acceptance criteria</th><th scope="col">Change</th><th scope="col">Size</th></tr></thead>
+<tbody>
+<tr class="req-epic"><th scope="rowgroup" colspan="5"><span class="req-kind">Epic</span> Add/Modify Global Navigation<span class="req-epic-story">As a debt user, I want to be able to easily navigate through the site so that I can quickly find what I need.</span></th></tr>
+<tr><td>Merge nav links to create “Contacts, Companies, &amp; Properties” section</td><td>As a debt user, I want to quickly understand where to go to add a new contact, a new company (any type), and/or a new property so that I can proceed to create that/those records.</td><td>In global navigation, instead of separate sections for “Clients” and “Properties” links, there is one new section labeled “Contacts, Companies, &amp; Properties”.</td><td>Existing: label change</td><td>S–M</td></tr>
+<tr><td>Move top nav to left slide-out</td><td>As a user, I want site navigation/access to key content to be centralized in one location so that I can quickly find what I am looking for. This streamlining of navigation will also set the foundation to make mobile-friendly.</td><td><span class="req-none" aria-hidden="true">—</span><span class="visually-hidden">None</span></td><td>Existing: modify</td><td>M</td></tr>
+<tr class="req-epic"><th scope="rowgroup" colspan="5"><span class="req-kind">Epic</span> Enhance Search Functionality</th></tr>
+<tr><td>Add lender search to Search tool</td><td>As a system user, I want to be able to easily search for a lender so that I can quickly pull up their profile.</td><td>Lender company records appear in global search and “companies” search results (and advanced search areas).</td><td>Existing</td><td>S?</td></tr>
+</tbody>
+</table>
+</div>
+<figcaption id="req-cap">An excerpt from the requirements document: every backlog item tied to its epic, a user story, acceptance criteria and a size.</figcaption>
+</figure>
 </section>
 
 <section class="section" aria-labelledby="s-wire">
@@ -38,7 +53,7 @@
 
 <section class="section" aria-labelledby="s-outcome">
 <div class="section-text">
-<h2 id="s-outcome">Outcome</h2>
+<h2 id="s-outcome">Handoff</h2>
 <p>The client came away with a clear integration plan: a prioritized backlog backed by interactive wireframes, ready for development to build the debt workflow into the existing CRM.</p>
 </div>
 <figure><x-img src="cre-debt-home.png" alt="The debt home screen: Reminders and Leaderboard cards across the top, the leaderboard showing 17.23m in total debt and a 34% conversion rate on a donut chart; Contacts and Quick Links cards below; and a collapsed Deals and Cross Reference drawer along the bottom."><figcaption>The debt home screen: reminders, contacts, pipeline and a deals drawer in one place.</figcaption></figure>

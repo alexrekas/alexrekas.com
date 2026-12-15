@@ -134,6 +134,22 @@ def parse_attrs(s):
 
 
 # ---------------------------------------------------------------- expansions
+STATUS = {"rework": ("Proposed rework", "status"), "live": ("Live", "status live")}
+
+
+def status_tag(s):
+    """Small pill that says whether a screen is live or part of a proposed rework."""
+    if not s:
+        return ""
+    label, cls = STATUS[s]
+    return f'<span class="{cls}">{label}</span>'
+
+
+def caption_html(a):
+    tag, cap = status_tag(a.get("status")), a.get("caption", "")
+    return f"<figcaption>{tag}{cap}</figcaption>" if tag or cap else ""
+
+
 def render_shot(a):
     """A raw screenshot presented on the standard tile, in a browser or phone frame.
 
@@ -141,7 +157,7 @@ def render_shot(a):
     The frame is drawn in CSS, so every case study gets identical framing.
     """
     frame = a.get("frame", "browser")
-    img = render_img({k: v for k, v in a.items() if k not in ("frame", "caption")})
+    img = render_img({k: v for k, v in a.items() if k not in ("frame", "caption", "status")})
     if frame == "browser":
         inner = ('<div class="frame-browser"><div class="frame-bar" aria-hidden="true">'
                  '<span></span><span></span><span></span><i></i></div>' + img + "</div>")
@@ -149,7 +165,7 @@ def render_shot(a):
         inner = f'<div class="frame-phone">{img}</div>'
     else:
         inner = f'<div class="frame-none">{img}</div>'
-    cap = f"<figcaption>{a['caption']}</figcaption>" if a.get("caption") else ""
+    cap = caption_html(a)
     return f'<figure class="shot shot-{frame}"><div class="shot-tile">{inner}</div>{cap}</figure>'
 
 
@@ -192,7 +208,7 @@ def render_video(a):
         f'<source src="/assets/video/{name}.mp4" type="video/mp4">'
         + (f'<track kind="captions" src="/assets/video/{name}.vtt" srclang="en" label="English" default>' if track.exists() else "")
         + "</video>"
-        + (f"<figcaption>{caption}</figcaption>" if caption else "")
+        + caption_html(a)
         + "</figure>"
     )
 
@@ -321,6 +337,24 @@ def head(meta):
 """
 
 
+def facts_html(facts):
+    """Key facts under the intro: [["Nov 2024", "live in Maine"], ...]."""
+    if not facts:
+        return ""
+    items = "".join(f'<div><dt>{label}</dt><dd>{value}</dd></div>' for value, label in facts)
+    return f'<dl class="facts">{items}</dl>'
+
+
+def quote_html(q):
+    """An attributed quote under the intro: {"text": "...", "name": "...", "title": "..."}.
+    Only real, approved quotes go here, word for word."""
+    if not q:
+        return ""
+    title = f'<span class="quote-title">{q["title"]}</span>' if q.get("title") else ""
+    return (f'<figure class="quote"><blockquote><p>{q["text"]}</p></blockquote>'
+            f'<figcaption><span class="quote-name">{q["name"]}</span>{title}</figcaption></figure>')
+
+
 def case_study(meta, body):
     rows = []
     pairs = meta.get("rows") or [(l, meta.get(l.lower())) for l in ("Role", "Company", "Team", "Services", "Years")]
@@ -332,7 +366,8 @@ def case_study(meta, body):
         rows.append(f"<div><dt>{label}</dt><dd>{v}</dd></div>")
     hero = ""
     if meta.get("hero"):
-        hero = f'<figure class="hero"><x-img src="{meta["hero"]}" alt="{html.escape(meta["hero_alt"], quote=True)}" eager></figure>'
+        hero = (f'<figure class="hero"><x-img src="{meta["hero"]}" alt="{html.escape(meta["hero_alt"], quote=True)}" eager>'
+                + caption_html({"status": meta.get("hero_status")}) + "</figure>")
     elif meta.get("hero_todo"):
         hero = f'<figure class="hero"><x-todo>{meta["hero_todo"]}</x-todo></figure>'
     nxt = meta.get("next")
@@ -344,9 +379,13 @@ def case_study(meta, body):
         )
     return (
         '<article class="case">'
-        f'<header class="case-intro"><h1>{meta["h1"] if "h1" in meta else meta["title"]}</h1>'
-        '<div class="case-head"><div class="lede-group">'
+        + (f'<header class="case-intro has-hook"><p class="eyebrow">{meta["title"]}</p><h1>{meta["hook"]}</h1>'
+           if meta.get("hook") else
+           f'<header class="case-intro"><h1>{meta["h1"] if "h1" in meta else meta["title"]}</h1>')
+        + '<div class="case-head"><div class="lede-group">'
         + "".join(f'<p class="lede">{p}</p>' for p in meta["intro"].split("\n\n"))
+        + facts_html(meta.get("facts"))
+        + quote_html(meta.get("quote"))
         + '</div>'
         f'<dl class="meta">{"".join(rows)}</dl></div></header>'
         f"{hero}{body}{next_html}</article>"
