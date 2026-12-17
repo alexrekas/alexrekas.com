@@ -500,3 +500,59 @@ BEN is a bench I designed and built in a week at the end of college, after years
 A beach-vacation Adirondack chair started the idea; a college studio on the Netherlands gave it a style. De Stijl stripped form down to essentials and let parts appear to float. An outer frame steadies the bench, physically and visually, while the seat floats inside it.
 
 *Images:* The bench in use · De Stijl inspiration · Sketches and studies · The outline turned into a logo
+
+---
+
+## 15. Shaftland (DRAFT, not yet approved)
+
+**Tagline:** A driver shaft fitting that's honest about what it knows
+
+**Facts**
+- Years: 2026
+- Company: Personal project
+- Role: Product designer
+- Services: Product design, Research, Data, AI prototyping
+
+**Overview**
+Shaftland is a concept for comparing driver shafts across every brand, not just the ones a shop happens to carry. I've been through fittings where the fitter had three shafts to try, and read about others I never got to hit, because each store stocks different brands. There's also no shared standard for flex or stiffness, so comparing shafts across brands is apples to oranges, and most online fitters only recommend their own. It was also a chance to do more expressive visual design than healthcare work usually allows. Shaftland compares 606 shaft models from ten brands, using measured stiffness for the shafts that have it, and scores how well each fits the way you swing. I designed it end to end, from the research and scoring method to the design system and graphics, and directed AI tools to build a working prototype. It's a concept with sample fitting data, not a product for sale.
+
+**Four levels of accuracy**
+What a fitting can know depends on what you give it, so Shaftland says how much it knows. A short interview gives a first read (Basic). Launch monitor data adds measured speed, launch and spin (Good). Swing video shows how you load the shaft at transition, which matters most for fit (Better). Both together give the most complete picture (Best). Scores at the lower levels are shown as ranges, like ~93 (88–98), and anything the current level can't see says so instead of guessing.
+
+*Images:* Home page hero · Accuracy screen with the four levels
+
+**Your current shaft is the baseline**
+Every result is compared with the shaft you swing now, at your driver's length, tip trim and head weight, because the same shaft plays stiffer or softer depending on how it's built. The example golfer swings 112 mph with a quick transition, fights a hook, and plays a Regular-flex 56-gram shaft. Next to it, the top fits are about 30% stiffer and twist about half as much, and the compare page shows that difference instead of just saying it.
+
+*Images:* "What shaft are you swinging now?" · Compare page: specs table and torque chart
+
+**ShaftScore**
+Each shaft gets one score out of 100 for how well it fits the swing: stiffness profile against how you load it, weight, launch and spin, and stability. Price never changes the score. Preferences, like a weight you like, can reorder the list, and filters, like a budget or what your local shop carries, hide shafts, but neither changes a score. Shafts within three points are called a tie, because at that point feel should decide, not a number.
+
+*Images:* Fit cards with scores and ranges · ShaftScore breakdown
+
+**Measured, not labeled**
+Makers publish weight, torque and a flex label, but not a stiffness profile you can compare across brands. Golf Shaft Reviews measures shafts the same way for every brand, so the example's top fits and current shaft use its measured stiffness and torque curves, credited wherever they appear. Measuring mattered: for most shafts the published torque matched within about 0.1°, but the Project X shafts measured 0.6° to 1° higher than listed. Shafts without measurements are scored from published specs with wider ranges, and a measured shaft wins any close call.
+
+*Images:* Fit card bend charts (where each shaft is stiffer or softer) · Stiffness by zone and bend profile
+
+**Where you hit it**
+Shaftland asks where you hit it on the face, picking every zone that applies on the driver face itself, and reads smash factor when a launch monitor provides it. Strike pattern is part of the fit, not a footnote: a shaft's weight, length and balance change how consistently you find the center, and off-center strikes change spin and curve. Very inconsistent contact widens the score ranges instead of hiding behind a single number. Shaftland also asks for the adapter setting, since a closed or upright setting can cause the same hook a shaft gets blamed for.
+
+*Images:* The tappable strike face with its 3×3 buttons · "A new shaft won't fix that" note
+
+**One animated hero, then line drawings**
+The look is a dark, gridded interface with one blue, inspired by Pinecone's site. The home page hero is drawn live in ASCII characters: a shaft assembling from bits, scanned from tip to butt with its measured stiffness. Every other illustration is a one-color line drawing with mono labels, in the spirit of Making Software: ball flights, a driver face you tap to mark your strikes, and a club bending more for an aggressive transition than a smooth one. I tried ASCII for those too, and it didn't hold up at small sizes, so the characters stayed where they had room to work. The graphics are code, so they loop, fill any screen and stay sharp, and each shows what that screen is asking about.
+
+*Images:* Hero animation (video) · Gallery of the interview tiles: flight, miss, strike, tempo
+
+**Building it with AI**
+I don't hand-code, so the prototype was built with Figma Make, with Claude for the research, the shaft catalog, the measured-data files and the ASCII graphics. My job was the decisions: what to ask, how to score, what to show and what to leave out. Each round I reviewed every screen at desktop and phone widths and wrote the next set of fixes. (Process details to come when the project is finished.) Make followed short, literal instructions much better than a long design document, so the restyle only worked once it came as a stylesheet and small steps.
+
+*Images:* Before and after of the same screen (early light version vs. the final dark one)
+
+**Decisions and open items**
+- Decided Dec 17: images only for now, no link to the prototype until it has its own subdomain and concept labeling.
+- Decided Dec 17: credit "Golf Shaft Reviews" only, with a link, no personal name.
+- Open: the process section's numbers (fixes, time) wait until the project is finished.
+- Decided Dec 17: the overview includes "It was also a chance to do more expressive visual design than healthcare work usually allows."
