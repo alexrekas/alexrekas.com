@@ -514,10 +514,14 @@ A beach-vacation Adirondack chair started the idea; a college studio on the Neth
 - Services: Product design, Research, Data, AI prototyping
 
 **Overview**
-Shaftland is a concept for comparing driver shafts across every brand, not just the ones a shop happens to carry. I've been through fittings where the fitter had three shafts to try, and read about others I never got to hit, because each store stocks different brands. There's also no shared standard for flex or stiffness, so comparing shafts across brands is apples to oranges, and most online fitters only recommend their own. It was also a chance to do more expressive visual design than healthcare work usually allows. Shaftland compares 606 shaft models from ten brands, using measured stiffness for the shafts that have it, and scores how well each fits the way you swing. I designed it end to end, from the research and scoring method to the design system and graphics, and directed AI tools to build a working prototype. It's a concept with sample fitting data, not a product for sale.
+Shaftland is a concept for comparing driver shafts across every brand, not just the ones a shop happens to carry. I've been through fittings where the fitter had three shafts to try, and read about others I never got to hit, because each store stocks different brands. There's also no shared standard for flex or stiffness, so comparing shafts across brands is apples to oranges, and brand-run online fitters only recommend their own shafts. It was also a chance to do more expressive visual design than healthcare work usually allows. Shaftland compares 606 shaft models from ten brands, using measured stiffness for the shafts that have it, and scores how well each fits the way you swing. I designed it end to end, from the research and scoring method to the design system and graphics, and directed AI tools to build a working prototype. It's a concept with sample fitting data, not a product for sale.
+
+**What's already out there**
+Before designing anything, I went through a dozen fitting tools and guides. Brand-run online fitters ask a few questions and recommend only their own shafts. The tools with real measured data, like S3's Shaft Explorer and Wishon's Shaft Selector, are built for professional fitters. The classic fitting interview, from swing speed and tempo to the miss you fight, still ends where the GolfWorks primer does: data eliminates, feel decides. Nothing for golfers combined an interview, launch monitor data, swing video, their current shaft as the baseline and measured data across brands, with an honest read on how accurate the result is.
+That became the flow: your current driver, a short interview, an optional step to add data or video, then results and a side-by-side comparison. The scoring leans on published work: Golf Shaft Reviews' measurements, Tom Wishon on how the transition loads a shaft, and John Novosel's Tour Tempo on timing.
 
 **Four levels of accuracy**
-What a fitting can know depends on what you give it, so Shaftland says how much it knows. A short interview gives a first read (Basic). Launch monitor data adds measured speed, launch and spin (Good). Swing video shows how you load the shaft at transition, which matters most for fit (Better). Both together give the most complete picture (Best). Scores at the lower levels are shown as ranges, like ~93 (88–98), and anything the current level can't see says so instead of guessing.
+What a fitting can know depends on what you give it, so Shaftland says how much it knows. A short interview gives a first read (Basic). Launch monitor data adds measured speed, launch and spin (Good). Swing video shows how you load the shaft at transition, which matters most for fit (Better). Both together give the most complete picture (Best). Scores at the lower levels are shown as ranges, like ~92 (86–98), and anything the current level can't see says so instead of guessing.
 
 *Images:* Home page hero · Accuracy screen with the four levels
 
@@ -527,7 +531,7 @@ Every result is compared with the shaft you swing now, at your driver's length, 
 *Images:* "What shaft are you swinging now?" · Compare page: specs table and torque chart
 
 **ShaftScore**
-Each shaft gets one score out of 100 for how well it fits the swing: stiffness profile against how you load it, weight, launch and spin, and stability. Price never changes the score. Preferences, like a weight you like, can reorder the list, and filters, like a budget or what your local shop carries, hide shafts, but neither changes a score. Shafts within three points are called a tie, because at that point feel should decide, not a number.
+Each shaft gets one score out of 100 for how well it fits the swing: stiffness profile against how you load it, weight, launch and spin, and stability. Price never changes the score. Preferences, like a weight you like, can reorder the list, and filters, like a budget or what your local shop carries, hide shafts, but neither changes a score. You can also sort by price, which only changes the order. Shafts within three points are called a tie, because at that point feel should decide, not a number.
 
 *Images:* Fit cards with scores and ranges · ShaftScore breakdown
 
@@ -539,20 +543,39 @@ Makers publish weight, torque and a flex label, but not a stiffness profile you 
 **Where you hit it**
 Shaftland asks where you hit it on the face, picking every zone that applies on the driver face itself, and reads smash factor when a launch monitor provides it. Strike pattern is part of the fit, not a footnote: a shaft's weight, length and balance change how consistently you find the center, and off-center strikes change spin and curve. Very inconsistent contact widens the score ranges instead of hiding behind a single number. Shaftland also asks for the adapter setting, since a closed or upright setting can cause the same hook a shaft gets blamed for.
 
-*Images:* The tappable strike face with its 3×3 buttons · "A new shaft won't fix that" note
+*Images:* Live drawing: the tappable strike face with its 3×3 buttons (pick as many zones as apply) · Screenshot of the same question on a phone
+
+**What I got wrong first**
+Some of the best decisions came from getting something wrong first.
+- **Tempo isn't force.** I first treated tempo as how hard you swing. It's timing: Tour Tempo measures it in video frames, about 3 to 1 for good players. What loads the shaft is the transition, so that became its own question.
+- **A shaft does change where you hit it.** An early version told golfers a new shaft wouldn't fix their strike. Weight, length and balance all move it, so strike became part of the fit.
+- **No false winners.** Ranking a 92 above a 91 implied precision the data doesn't have, so shafts within three points are shown as a tie.
+- **Ask, but don't sort people.** Age, gender and handicap only help set a starting estimate when speed isn't known. Age and gender never pick a flex: a Senior or Ladies flex only comes up when the swing data points there.
+
+**Accessible from the start**
+Accessibility shapes all my other work, so it was built in from the start rather than checked at the end. The driver face you tap has the same nine zones as buttons beside it, so it works with a keyboard and screen readers. Touch targets are at least 44 pixels, and required fields are marked with an asterisk and announced as required. Charts never rely on color alone: each shaft has its own marker shape, and your current shaft is a dashed line. The drawings show a still frame when reduced motion is turned on. On phones, the wide specs table becomes one card per shaft, and the strike face grows to fill the screen.
 
 **One animated hero, then line drawings**
 The look is a dark, gridded interface with one blue, inspired by Pinecone's site. The home page hero is drawn live in ASCII characters: a shaft assembling from bits, scanned from tip to butt with its measured stiffness. Every other illustration is a one-color line drawing with mono labels, in the spirit of Making Software: ball flights, a driver face you tap to mark your strikes, and a club bending more for an aggressive transition than a smooth one. I tried ASCII for those too, and it didn't hold up at small sizes, so the characters stayed where they had room to work. The graphics are code, so they loop, fill any screen and stay sharp, and each shows what that screen is asking about.
 
-*Images:* Hero animation (video) · Gallery of the interview tiles: flight, miss, strike, tempo
+*Images:* Hero animation (video) · Live drawing: the five miss tiles and the large flight view · Live drawing: the three transition tiles, with a Replay button
 
 **Building it with AI**
-I don't hand-code, so the prototype was built with Figma Make, with Claude for the research, the shaft catalog, the measured-data files and the ASCII graphics. My job was the decisions: what to ask, how to score, what to show and what to leave out. Each round I reviewed every screen at desktop and phone widths and wrote the next set of fixes. (Process details to come when the project is finished.) Make followed short, literal instructions much better than a long design document, so the restyle only worked once it came as a stylesheet and small steps.
+(DRAFT, Dec 18)
+I don't hand-code, so I built the prototype by directing AI tools. Figma Make built the app. Claude did the research legwork, compiled the shaft catalog and the measured-data files, and drew the ASCII hero and the line drawings as code. My job was the decisions: what to ask, how to score, what to show and what to leave out.
+
+The work ran in review rounds. Each round, every screen was checked at desktop and phone widths, and I turned what we found into the next set of numbered fixes, 87 in all. The biggest lesson was how to talk to the tool: Make followed short, literal instructions far better than a long design document, so the dark restyle only took once it arrived as a stylesheet and a few small steps. Make also runs on credits, so the graphics became one shared file that a single fix could swap in, and the finished code was exported to a private repository, where changes no longer cost credits.
 
 *Images:* Before and after of the same screen (early light version vs. the final dark one)
 
+**What's next**
+Shaftland hasn't been tested with golfers yet. The first round would check whether golfers understand score ranges and ties, and whether the interview really takes about three minutes. After that: more measured shafts, since seven is a small set, and accounts, so golfers can save a fitting and add launch data or video later. If a store is ever added, it brings the same pressure Shaftland exists to avoid, selling what's in stock, so the guardrails come first: the ranking never sees prices, margins or stock, and results stay free and complete without buying anything.
+
 **Decisions and open items**
+- Decided Dec 18: keep the four new sections (What's already out there, What I got wrong first, Accessible from the start, What's next) and the live strike and transition drawings.
 - Decided Dec 17: images only for now, no link to the prototype until it has its own subdomain and concept labeling.
 - Decided Dec 17: credit "Golf Shaft Reviews" only, with a link, no personal name.
-- Open: the process section's numbers (fixes, time) wait until the project is finished.
+- Dec 18: process section drafted (87 fixes, short literal instructions, Make credits, code export). Credit numbers dropped (Dec 18).
+- Dec 18: case study refreshed from the latest Make build (Fixes 47–78): new screenshots and hero video, a line about sorting by price. A "Your data stays with you" section was drafted and cut (Dec 18). Later: user accounts to save fitting results.
+- Dec 18: two figures are live drawings (same code as the prototype) instead of screenshots: the strike face, the miss tiles, the tempo tiles (in What I got wrong first) and the transition tiles. They need shaftland-lines.js, shaftland-live.js and the live CSS when the page goes into the repo.
 - Decided Dec 17: the overview includes "It was also a chance to do more expressive visual design than healthcare work usually allows."
