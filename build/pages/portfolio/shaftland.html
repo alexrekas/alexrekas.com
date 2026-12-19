@@ -1,0 +1,139 @@
+<!--{
+  "url": "/portfolio/shaftland/",
+  "template": "case",
+  "title": "Shaftland",
+  "hook": "A driver shaft fitting that's honest about what it knows",
+  "description": "Shaftland: a concept for comparing driver shafts across every brand, scored on how they fit your swing, using measured stiffness where it exists. Designed by Alex Rekas, who directed AI tools to build the prototype.",
+  "share": "assets/share/default.jpg",
+  "intro": "Shaftland is a concept for comparing driver shafts across every brand, not just the ones a shop happens to carry. I've been through fittings where the fitter had three shafts to try, and read about others I never got to hit, because each store stocks different brands. There's also no shared standard for flex or stiffness, so comparing shafts across brands is apples to oranges, and brand-run online fitters only recommend their own shafts. It was also a chance to do more expressive visual design than healthcare work usually allows.\n\nShaftland compares 606 shaft models from ten brands, using measured stiffness for the shafts that have it, and scores how well each fits the way you swing. I designed it end to end, from the research and scoring method to the design system and graphics, and directed AI tools to build a working prototype. It's a concept with sample fitting data, not a product for sale.",
+  "facts": [["606", "Shaft models"], ["10", "Brands"], ["7", "Shafts with measured stiffness"], ["4", "Accuracy levels"]],
+  "role": "Product designer",
+  "company": "Personal project",
+  "services": ["Product design", "Research", "Data", "AI prototyping"],
+  "years": "2026",
+  "scripts": ["shaftland-lines.js", "shaftland-live.js"],
+  "next": {"title": "Enroll App", "url": "/portfolio/enroll-app/"}
+}-->
+<x-video name="shaftland-hero" label="Screen recording of the Shaftland home page: in a dark field of scattered 0s and 1s, characters assemble into a driver shaft, a blue scan runs from tip to butt while labels show the measured stiffness of each zone, and the shaft dissolves back into bits." caption="The home page hero, drawn live in ASCII characters. A 16-second loop, recorded from the prototype."></x-video>
+
+<section class="section" aria-labelledby="s-landscape">
+<div class="section-text">
+<h2 id="s-landscape">What's already out there</h2>
+<p>Before designing anything, I went through a dozen fitting tools and guides. Brand-run online fitters ask a few questions and recommend only their own shafts. The tools with real measured data, like S3's Shaft Explorer and Wishon's Shaft Selector, are built for professional fitters. The classic fitting interview, from swing speed and tempo to the miss you fight, still ends where the GolfWorks primer does: data eliminates, feel decides. Nothing for golfers combined an interview, launch monitor data, swing video, their current shaft as the baseline and measured data across brands, with an honest read on how accurate the result is.</p>
+<p>That became the flow: your current driver, a short interview, an optional step to add data or video, then results and a side-by-side comparison. The scoring leans on published work: Golf Shaft Reviews' measurements, Tom Wishon on how the transition loads a shaft, and John Novosel's Tour Tempo on timing.</p>
+</div>
+</section>
+
+<section class="section" aria-labelledby="s-levels">
+<div class="section-text">
+<h2 id="s-levels">Four levels of accuracy</h2>
+<p>What a fitting can know depends on what you give it, so Shaftland says how much it knows. A short interview gives a first read (Basic). Launch monitor data adds measured speed, launch and spin (Good). Swing video shows how you load the shaft at transition, which matters most for fit (Better). Both together give the most complete picture (Best). Scores at the lower levels are shown as ranges, like ~92 (86–98), and anything the current level can't see says so instead of guessing.</p>
+</div>
+<x-shot src="shaftland-accuracy.png" alt="The accuracy screen: Basic is filled in on a four-step bar of Basic, Good, Better and Best, under the heading Want a more accurate fit?, with two cards side by side for adding launch monitor data and adding swing video, each with a line drawing: a launch monitor reading ball speed, launch and spin, and a strip of swing video frames." frame="browser" status="concept" caption="After the interview, the accuracy screen shows what each extra input would add.">
+</section>
+
+<section class="section" aria-labelledby="s-baseline">
+<div class="section-text">
+<h2 id="s-baseline">Your current shaft is the baseline</h2>
+<p>Every result is compared with the shaft you swing now, at your driver's length, tip trim and head weight, because the same shaft plays stiffer or softer depending on how it's built. The example golfer swings 112 mph with a quick transition, fights a hook, and plays a Regular-flex 56-gram shaft. Next to it, the top fits are about 30% stiffer and twist about half as much, and the compare page shows that difference instead of just saying it.</p>
+</div>
+<x-shot src="shaftland-current-shaft.png" alt="Step 2a, What shaft are you swinging now?: the search field holds Project X Denali Frost Red 50 5.5 (Regular), with Regular flex and the 55g weight class selected, and a Your comparison baseline panel showing 56.2 g measured." frame="browser" status="concept" caption="The interview starts with the shaft you swing now.">
+<x-shot src="shaftland-compare-charts.png" alt="Four charts on the compare page: the measured bend profile of Ventus Black 7 against the dashed Denali Frost Red, stiffness by zone for tip, mid and butt, overall stiffness on one scale from 12 to 21, and a torque profile where the dashed current shaft runs far above the three fits." frame="browser" status="concept" caption="On the compare page, the current shaft is marked on every chart.">
+</section>
+
+<section class="section" aria-labelledby="s-score">
+<div class="section-text">
+<h2 id="s-score">ShaftScore</h2>
+<p>Each shaft gets one score out of 100 for how well it fits the swing: stiffness profile against how you load it, weight, launch and spin, and stability. Price never changes the score. Preferences, like a weight you like, can reorder the list, and filters, like a budget or what your local shop carries, hide shafts, but neither changes a score. You can also sort by price, which only changes the order. Shafts within three points are called a tie, because at that point feel should decide, not a number.</p>
+</div>
+<x-shot src="shaftland-fits.png" alt="Shafts to try first, for the example 112 mph golfer: under the heading Tied: 3 shafts within 3 points, three fit cards for Ventus Black 7 at about 92, Tour AD VF-7 at about 91 and Diamana WB 73 at about 91, each with a score range, a chart of where it's stiffer or softer than the other two, and a one-line reason; below, the golfer's current Denali Frost Red scores about 51." frame="browser" status="concept" caption="Three shafts within three points are called a tie. The golfer's current shaft is scored the same way, at about 51.">
+</section>
+
+<section class="section" aria-labelledby="s-measured">
+<div class="section-text">
+<h2 id="s-measured">Measured, not labeled</h2>
+<p>Makers publish weight, torque and a flex label, but not a stiffness profile you can compare across brands. <a href="https://www.golfshaftreviews.info/">Golf Shaft Reviews</a> measures shafts the same way for every brand, so the example's top fits and current shaft use its measured stiffness and torque curves, credited wherever they appear. Measuring mattered: for most shafts the published torque matched within about 0.1°, but the Project X shafts measured 0.6° to 1° higher than listed. Shafts without measurements are scored from published specs with wider ranges, and a measured shaft wins any close call.</p>
+</div>
+<x-shot src="shaftland-compare-specs.png" alt="The specs table on the compare page, with listed and measured weight and torque side by side for Ventus Black 7, Tour AD VF-7, Diamana WB 73 and the current Denali Frost Red 50, plus launch, spin, price, status and source links, and a credit line for Golf Shaft Reviews with measurement dates." frame="browser" status="concept" caption="Listed and measured specs side by side, with the measurement dates.">
+</section>
+
+<section class="section" aria-labelledby="s-strike">
+<div class="section-text">
+<h2 id="s-strike">Where you hit it</h2>
+<p>Shaftland asks where you hit it on the face, picking every zone that applies on the driver face itself, and reads smash factor when a launch monitor provides it. Strike pattern is part of the fit, not a footnote: a shaft's weight, length and balance change how consistently you find the center, and off-center strikes change spin and curve. Very inconsistent contact widens the score ranges instead of hiding behind a single number. Shaftland also asks for the adapter setting, since a closed or upright setting can cause the same hook a shaft gets blamed for.</p>
+</div>
+<figure class="shot shot-browser shot-live"><div class="shot-tile"><div class="frame-browser live-app"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span><i></i></div><div class="live-body" data-live="strike">
+<p class="live-q">Where do you usually hit it on the face?</p>
+<p class="live-hint">Tap the face or the buttons. Pick every area you hit often.</p>
+<div class="live-strike"><div class="live-face" aria-hidden="true"></div>
+<div class="live-zones" role="group" aria-label="Where you hit it on the face"><button type="button" data-zone="high-toe" aria-pressed="true">High toe</button><button type="button" data-zone="high-center" aria-pressed="false">High center</button><button type="button" data-zone="high-heel" aria-pressed="false">High heel</button><button type="button" data-zone="mid-toe" aria-pressed="true">Toe</button><button type="button" data-zone="mid-center" aria-pressed="false">Center</button><button type="button" data-zone="mid-heel" aria-pressed="false">Heel</button><button type="button" data-zone="low-toe" aria-pressed="false">Low toe</button><button type="button" data-zone="low-center" aria-pressed="false">Low center</button><button type="button" data-zone="low-heel" aria-pressed="false">Low heel</button></div></div>
+</div></div></div><figcaption><span class="status">Live</span>Try it: this is the same drawing code the prototype runs.</figcaption></figure>
+<x-shot src="shaftland-phone-strike.png" alt="The same strike question on a phone, with the driver face above the nine zone buttons." frame="phone" status="concept" sizes="(min-width: 700px) 300px, 70vw" caption="On a phone, the face sits above the buttons.">
+</section>
+
+<section class="section" aria-labelledby="s-changed">
+<div class="section-text">
+<h2 id="s-changed">What I got wrong first</h2>
+<p>Some of the best decisions came from getting something wrong first.</p>
+<ul>
+<li><strong>Tempo isn't force.</strong> I first treated tempo as how hard you swing. It's timing: Tour Tempo measures it in video frames, about 3 to 1 for good players. What loads the shaft is the transition, so that became its own question.</li>
+<li><strong>A shaft does change where you hit it.</strong> An early version told golfers a new shaft wouldn't fix their strike. Weight, length and balance all move it, so strike became part of the fit.</li>
+<li><strong>No false winners.</strong> Ranking a 92 above a 91 implied precision the data doesn't have, so shafts within three points are shown as a tie.</li>
+<li><strong>Ask, but don't sort people.</strong> Age, gender and handicap only help set a starting estimate when speed isn't known. Age and gender never pick a flex: a Senior or Ladies flex only comes up when the swing data points there.</li>
+</ul>
+</div>
+<figure class="shot shot-browser shot-live"><div class="shot-tile"><div class="frame-browser live-app"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span><i></i></div><div class="live-body" data-live="tempo">
+<p class="live-q">How would you describe your tempo?</p>
+<p class="live-hint">All three start together. Back and down are counted in video frames at 30 per second.</p>
+<div class="live-tiles">
+<div class="live-tile"><div data-tempo="slow" aria-hidden="true"></div><p>Slow</p><small>28:7 frames · 4:1</small></div>
+<div class="live-tile"><div data-tempo="smooth" aria-hidden="true"></div><p>Smooth</p><small>27:9 frames · 3:1</small></div>
+<div class="live-tile"><div data-tempo="rushed" aria-hidden="true"></div><p>Rushed</p><small>18:9 frames · 2:1</small></div>
+</div><button type="button" class="live-replay">Replay</button>
+</div></div></div><figcaption><span class="status">Live</span>Tempo is timing, not force. The ratios follow John Novosel's Tour Tempo.</figcaption></figure>
+</section>
+
+<section class="section" aria-labelledby="s-a11y">
+<div class="section-text">
+<h2 id="s-a11y">Accessible from the start</h2>
+<p>Accessibility shapes all my other work, so it was built in from the start rather than checked at the end. The driver face you tap has the same nine zones as buttons beside it, so it works with a keyboard and screen readers. Touch targets are at least 44 pixels, and required fields are marked with an asterisk and announced as required. Charts never rely on color alone: each shaft has its own marker shape, and your current shaft is a dashed line. The drawings show a still frame when reduced motion is turned on. On phones, the wide specs table becomes one card per shaft, and the strike face grows to fill the screen.</p>
+</div>
+</section>
+
+<section class="section" aria-labelledby="s-ascii">
+<div class="section-text">
+<h2 id="s-ascii">One animated hero, then line drawings</h2>
+<p>The look is a dark, gridded interface with one blue, inspired by Pinecone's site. The home page hero is drawn live in ASCII characters: a shaft assembling from bits, scanned from tip to butt with its measured stiffness. Every other illustration is a one-color line drawing with mono labels, in the spirit of Making Software: ball flights, a driver face you tap to mark your strikes, and a club bending more for an aggressive transition than a smooth one. I tried ASCII for those too, and it didn't hold up at small sizes, so the characters stayed where they had room to work. The graphics are code, so they loop, fill any screen and stay sharp, and each shows what that screen is asking about.</p>
+</div>
+<figure class="shot shot-browser shot-live"><div class="shot-tile"><div class="frame-browser live-app"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span><i></i></div><div class="live-body" data-live="miss">
+<p class="live-q">What's your typical miss?</p>
+<p class="live-hint">Pick a tile to see its ball flight.</p>
+<div class="live-miss" role="group" aria-label="Typical miss"><button type="button" data-miss="hook" aria-pressed="true"><span class="live-mini" aria-hidden="true"></span>Hook</button><button type="button" data-miss="draw" aria-pressed="false"><span class="live-mini" aria-hidden="true"></span>Draw</button><button type="button" data-miss="straight" aria-pressed="false"><span class="live-mini" aria-hidden="true"></span>Straight</button><button type="button" data-miss="fade" aria-pressed="false"><span class="live-mini" aria-hidden="true"></span>Fade</button><button type="button" data-miss="slice" aria-pressed="false"><span class="live-mini" aria-hidden="true"></span>Slice</button></div>
+<div class="live-flight" aria-hidden="true"></div>
+<p class="live-flight-cap">Right-handed ball flight, viewed from above</p>
+</div></div></div><figcaption><span class="status">Live</span>Each answer tile draws its own ball flight, and the large view redraws for the one you pick.</figcaption></figure>
+<figure class="shot shot-browser shot-live"><div class="shot-tile"><div class="frame-browser live-app"><div class="frame-bar" aria-hidden="true"><span></span><span></span><span></span><i></i></div><div class="live-body" data-live="transition">
+<p class="live-q">How do you start the downswing?</p>
+<p class="live-hint">Shown face-on for a right-handed golfer. The dashed line is where a rigid shaft would be.</p>
+<div class="live-tiles">
+<div class="live-tile"><div data-transition="aggressive" aria-hidden="true"></div><p>Aggressive</p><small>No pause, the most bend</small></div>
+<div class="live-tile"><div data-transition="moderate" aria-hidden="true"></div><p>Moderate</p><small>A short pause, some bend</small></div>
+<div class="live-tile"><div data-transition="smooth" aria-hidden="true"></div><p>Smooth</p><small>A pause at the top, a slight bend</small></div>
+</div><button type="button" class="live-replay">Replay</button>
+</div></div></div><figcaption><span class="status">Live</span>The transition tiles: how much the shaft bows as the downswing starts. An illustration, not a measurement.</figcaption></figure>
+</section>
+
+<section class="section" aria-labelledby="s-ai">
+<div class="section-text">
+<h2 id="s-ai">Building it with AI</h2>
+<p>I don't hand-code, so I built the prototype by directing AI tools. Figma Make built the app. Claude did the research legwork, compiled the shaft catalog and the measured-data files, and drew the ASCII hero and the line drawings as code. My job was the decisions: what to ask, how to score, what to show and what to leave out.</p>
+<p>The work ran in review rounds. Each round, every screen was checked at desktop and phone widths, and I turned what we found into the next set of numbered fixes, 87 in all. The biggest lesson was how to talk to the tool: Make followed short, literal instructions far better than a long design document, so the dark restyle only took once it arrived as a stylesheet and a few small steps. Make also runs on credits, so the graphics became one shared file that a single fix could swap in, and the finished code was exported to a private repository, where changes no longer cost credits.</p>
+</div>
+</section>
+
+<section class="section" aria-labelledby="s-next">
+<div class="section-text">
+<h2 id="s-next">What's next</h2>
+<p>Shaftland hasn't been tested with golfers yet. The first round would check whether golfers understand score ranges and ties, and whether the interview really takes about three minutes. After that: more measured shafts, since seven is a small set, and accounts, so golfers can save a fitting and add launch data or video later. If a store is ever added, it brings the same pressure Shaftland exists to avoid, selling what's in stock, so the guardrails come first: the ranking never sees prices, margins or stock, and results stay free and complete without buying anything.</p>
+</div>
+</section>

@@ -27,6 +27,7 @@ Contact: ar@alexrekas.com
 - [CDC Heuristic Evaluation](https://alexrekas.com/portfolio/cdc/): Alex Rekas ran a two-week heuristic evaluation of three CDC websites, rating every issue by severity.
 - [TakeCare](https://alexrekas.com/portfolio/takecare/): With the agency Perphic, Alex Rekas led most of the design work on a full rebrand of Marriott International's employee health and wellness brand: logo, identity, photography direction and a brand system.
 - [Major CRE Firm](https://alexrekas.com/portfolio/cre-crm/): Alex Rekas mapped a debt-transaction workflow into an enterprise CRM through stakeholder interviews, interactive wireframes and a prioritized backlog.
+- [Shaftland](https://alexrekas.com/portfolio/shaftland/): A concept by Alex Rekas for comparing driver shafts across every brand, scored on how they fit your swing using measured stiffness where it exists, with an honest accuracy level. Alex designed it end to end and directed AI tools to build the prototype.
 - [CrossFit Metropolis](https://alexrekas.com/portfolio/crossfit-metropolis/): Alex Rekas redesigned a New York City gym's website around the workout of the day, a simple sign-up path and professional photography.
 
 ## Optional

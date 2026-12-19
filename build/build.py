@@ -134,7 +134,7 @@ def parse_attrs(s):
 
 
 # ---------------------------------------------------------------- expansions
-STATUS = {"rework": ("Proposed rework", "status"), "live": ("Live", "status live")}
+STATUS = {"rework": ("Proposed rework", "status"), "live": ("Live", "status live"), "concept": ("Concept · sample data", "status")}
 
 
 def status_tag(s):

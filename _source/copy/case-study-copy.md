@@ -503,7 +503,7 @@ A beach-vacation Adirondack chair started the idea; a college studio on the Neth
 
 ---
 
-## 15. Shaftland (DRAFT, not yet approved)
+## 15. Shaftland (approved Dec 19, live)
 
 **Tagline:** A driver shaft fitting that's honest about what it knows
 
@@ -561,7 +561,6 @@ The look is a dark, gridded interface with one blue, inspired by Pinecone's site
 *Images:* Hero animation (video) · Live drawing: the five miss tiles and the large flight view · Live drawing: the three transition tiles, with a Replay button
 
 **Building it with AI**
-(DRAFT, Dec 18)
 I don't hand-code, so I built the prototype by directing AI tools. Figma Make built the app. Claude did the research legwork, compiled the shaft catalog and the measured-data files, and drew the ASCII hero and the line drawings as code. My job was the decisions: what to ask, how to score, what to show and what to leave out.
 
 The work ran in review rounds. Each round, every screen was checked at desktop and phone widths, and I turned what we found into the next set of numbered fixes, 87 in all. The biggest lesson was how to talk to the tool: Make followed short, literal instructions far better than a long design document, so the dark restyle only took once it arrived as a stylesheet and a few small steps. Make also runs on credits, so the graphics became one shared file that a single fix could swap in, and the finished code was exported to a private repository, where changes no longer cost credits.
@@ -572,6 +571,7 @@ The work ran in review rounds. Each round, every screen was checked at desktop a
 Shaftland hasn't been tested with golfers yet. The first round would check whether golfers understand score ranges and ties, and whether the interview really takes about three minutes. After that: more measured shafts, since seven is a small set, and accounts, so golfers can save a fitting and add launch data or video later. If a store is ever added, it brings the same pressure Shaftland exists to avoid, selling what's in stock, so the guardrails come first: the ranking never sees prices, margins or stock, and results stay free and complete without buying anything.
 
 **Decisions and open items**
+- Approved Dec 19: page live at /portfolio/shaftland/, linked from the Work page, status "Concept · sample data", no prototype link.
 - Decided Dec 18: keep the four new sections (What's already out there, What I got wrong first, Accessible from the start, What's next) and the live strike and transition drawings.
 - Decided Dec 17: images only for now, no link to the prototype until it has its own subdomain and concept labeling.
 - Decided Dec 17: credit "Golf Shaft Reviews" only, with a link, no personal name.

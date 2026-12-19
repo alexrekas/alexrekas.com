@@ -562,3 +562,37 @@ html[data-lens="achroma"] .case picture img, html[data-lens="achroma"] .case vid
 .step-mark { position: absolute; left: -14px; z-index: 1; transform: translateY(-50%); width: 28px; height: 28px; border-radius: 50%; background: var(--accent); color: var(--bg); font: 600 14px/28px var(--font-mono, ui-monospace, monospace); text-align: center; box-shadow: 0 0 0 3px var(--bg); }
 .step-band { position: absolute; left: -2px; z-index: 1; width: 4px; border-radius: 2px; background: var(--accent); }
 @media (max-width: 860px) { .step-mark { left: -10px; width: 24px; height: 24px; line-height: 24px; font-size: 13px; } }
+
+/* ---------- live Shaftland drawings (case study) ---------- */
+.live-app { background: #0B0B0C; color: #E7E5E4; --accent: #7089FF; --page: #0B0B0C; --current: #E6FF4A; }
+.live-body { padding: clamp(16px, 3vw, 32px); }
+.live-q { margin: 0 0 4px; font-size: clamp(18px, 2.2vw, 24px); font-weight: 500; color: #F5F5F4; }
+.live-hint { margin: 0 0 16px; font-size: 13px; color: #A8A29E; }
+.live-strike { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 20px; align-items: center; }
+.live-face { aspect-ratio: 720 / 460; cursor: pointer; }
+.live-zones { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+.live-zones button, .live-replay {
+  min-height: 44px; padding: 6px 8px; border: 1px solid #3A3A3D; border-radius: 0; background: #141416;
+  color: #E7E5E4; font: 500 13px/1.2 inherit; font-family: inherit; cursor: pointer;
+}
+.live-zones button[aria-pressed="true"] { background: #1F45FF; border-color: #1F45FF; color: #fff; }
+.live-zones button:focus-visible, .live-replay:focus-visible { outline: 2px solid #7089FF; outline-offset: 2px; }
+.live-tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.live-tile { border: 1px solid #2A2A2D; padding: 10px 10px 12px; text-align: center; }
+.live-tile > div { aspect-ratio: 252 / 128; }
+.live-tile p { margin: 8px 0 0; font-size: 14px; font-weight: 500; color: #F5F5F4; }
+.live-tile small { display: block; margin-top: 2px; font-size: 12px; color: #A8A29E; }
+.live-replay { margin-top: 12px; padding-inline: 16px; }
+@media (max-width: 640px) {
+  .live-strike { grid-template-columns: 1fr; }
+  .live-tiles { grid-template-columns: 1fr; }
+}
+.live-miss { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 8px; }
+.live-miss button { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 10px 6px 12px; border: 1px solid #2A2A2D; background: #0B0B0C; color: #E7E5E4; font: 500 14px/1.2 inherit; font-family: inherit; cursor: pointer; }
+.live-miss button[aria-pressed="true"] { border-color: #7089FF; background: #121a3a; }
+.live-miss button:focus-visible { outline: 2px solid #7089FF; outline-offset: 2px; }
+.live-mini { width: 100%; aspect-ratio: 320 / 260; pointer-events: none; }
+.live-flight { width: min(100%, 420px); aspect-ratio: 320 / 260; margin: 18px auto 0; }
+.live-flight-cap { margin: 4px 0 0; text-align: center; font-size: 13px; color: #A8A29E; }
+@media (max-width: 640px) { .live-miss { gap: 4px; } .live-miss button { padding: 6px 2px 8px; font-size: 12px; } }
+.live-tile > [data-tempo] { aspect-ratio: 300 / 230; }
